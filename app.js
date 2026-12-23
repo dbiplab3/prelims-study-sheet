@@ -1,0 +1,163 @@
+/* Views and state. Study content lives in polity.js, more.js and deep.js.
+   News, news questions and reading articles live in news.json, which the daily agent updates. */
+(async()=>{
+/* news.json is data: escape every string before it reaches the page, and allow https links only. */
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),safe=v=>typeof v==='string'?esc(v):Array.isArray(v)?v.map(safe):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,safe(x)])):v;
+let D;try{const r=await fetch('news.json',{cache:'no-cache'});if(!r.ok)throw 0;D=safe(await r.json())}catch{D={updated:'',lead:'',stories:[],questions:[],articles:[],failed:1}}
+const url=u=>/^https:\/\//.test(u)?u:'#news',MON='January February March April May June July August September October November December'.split(' '),day=s=>{const[y,m,d]=s.split('-');return `${d?+d+' ':''}${MON[m-1]} ${y}`};
+const newest=(a,b)=>b.on.localeCompare(a.on),W=D.stories.sort(newest).map(n=>({...n,d:day(n.on),src:n.src.map(([a,b])=>[a,url(b)])})),R=D.articles.sort(newest).map(r=>({...r,d:day(r.on),u:url(r.u)}));
+const LI=W.findIndex(n=>n.id===D.lead);if(LI>0)W.unshift(...W.splice(LI,1));Q.push(...D.questions);
+const NONE='<p class="lead">The news could not be loaded. Check your connection and reload the page.</p>';
+const $=s=>document.querySelector(s),main=$('#main'),KEY='polity-sheet-1',by=id=>Q.find(q=>q.id===id),top_=id=>T.find(t=>t.id===id),tn=id=>top_(id).n,sub=id=>SUB.find(s=>s.id===id);
+const YEARS=SUB[0].c.map((_,i)=>2012+i),sum=a=>a.reduce((x,y)=>x+y,0);
+const none=()=>({t:'',y:'',s:'',x:'',z:''}),base=()=>({ans:{},saved:[],cur:'m1',f:none(),sub:'pol',pat:'his',rs:'',ru:'',read:[],notes:{},mock:null});
+let S=base(),pick=null,armed=false,all=false,hold='',last;
+const load=d=>{S={...base(),...d};S.f={...none(),...S.f};if(!by(S.cur))S.cur='m1'};
+try{load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const done=q=>q.id in S.ans,right=q=>S.ans[q.id]===q.a,marks=(r,w)=>(r*2-w*2/3).toFixed(2).replace('-','−');
+const subOf=q=>top_(q.t).s;
+const bub=(q,i)=>{const c=done(q)?(right(q)?'ok':'no'):'';return `<button class="bub ${c}" data-go="${q.id}" aria-label="${tn(q.t)}, question ${i+1}, ${c==='ok'?'correct':c==='no'?'incorrect':'not answered'}"><span>${i+1}</span></button>`};
+const item=n=>`<article><p class="note">${n.d}</p><a href="#news-${n.id}">${n.h}</a><p>${n.sum}</p></article>`;
+const newsList=a=>`<div class="list">${a.map(item).join('')}</div>`;
+const fresh=W.filter(n=>!n.old),old=W.filter(n=>n.old);
+const lead=()=>!W.length?NONE:`<div class="lead2"><div class="big"><p>${W[0].d}</p><a href="#news-${W[0].id}">${W[0].h}</a><p style="margin-top:12px">${W[0].sum}</p><ul>${W[0].facts.slice(0,3).map(f=>`<li>${f}</li>`).join('')}</ul></div><div class="side">${fresh.slice(1,4).map(item).join('')}</div></div>`;
+const daysLeft=()=>{const n=new Date();return Math.round((new Date(2027,4,23)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5)};
+
+function rows(){$('#rows').innerHTML=T.filter(t=>t.s===S.sub).map(t=>`<div class="row"><a href="#topic-${t.id}">${t.n}</a><div class="bubs">${Q.filter(q=>q.t===t.id).map(bub).join('')}</div></div>`).join('');
+document.querySelectorAll('[data-sub]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sub===S.sub))}
+function sheet(){const d=Q.filter(done),r=d.filter(right).length,dl=daysLeft();main.innerHTML=`<div class="band pink"><div class="in top"><div>
+<h1>Study what UPSC keeps asking</h1><p class="lead">Practise by topic, follow the news that matters and read with a purpose, across all of General Studies Paper 1.</p>
+<div class="score"><div><strong>${d.length} of ${Q.length}</strong>answered</div><div><strong>${r}</strong>correct</div><div><strong>${marks(r,d.length-r)}</strong>marks</div>${dl>0?`<div><strong>${dl}</strong>days to Prelims 2027</div>`:''}</div>
+<div class="acts"><button class="btn" data-start>${d.length?'Continue practice':'Start practice'}</button><button class="btn alt" data-mock>Take a 20-question mock</button></div>
+${W.length?`<p class="latest">Latest: <a href="#news-${W[0].id}">${W[0].h}</a></p>`:''}</div>
+<div class="sheet"><div class="tabs" role="group" aria-label="Subject">${SUB.map(s=>`<button data-sub="${s.id}">${s.n}</button>`).join('')}</div><div id="rows"></div></div></div></div>
+<div class="band"><div class="in"><h2>Key news now</h2>${lead()}<p style="margin-top:22px"><a href="#news">See all news breakdowns</a></p></div></div>
+<div class="band pink"><div class="in two"><div><h2>Fifteen years of papers, counted</h2><p style="margin-top:10px">History and culture, Economy, Environment and Polity gave ${Math.round(100*sum(['his','eco','env','pol'].map(k=>sum(sub(k).c)))/sum(SUB.map(s=>sum(s.c))))}% of the questions from 2012 to 2026.</p><div class="acts"><a class="btn alt" href="#pattern">See the pattern</a></div></div>
+<div><h2>Learn the examiner’s moves</h2><p style="margin-top:10px">Eight ways a right-looking statement goes wrong, what reviewers say about recent papers, and a plan to exam day.</p><div class="acts"><a class="btn alt" href="#guide">Open the guide</a></div></div></div></div>
+<div class="band"><div class="in"><p class="note">Marks follow Prelims rules: 2 for a correct answer, minus one-third (0.67) for a wrong one. Progress and notes stay in this browser.</p>${d.length?'<div class="acts"><button class="btn alt" data-reset>Clear my answers</button></div>':''}</div></div>`;rows()}
+
+function topic(id){const t=top_(id);if(!t)return sheet();const qs=Q.filter(q=>q.t===id),ns=W.filter(n=>n.t.includes(id));
+main.innerHTML=`<div class="band pink"><div class="in"><p><a href="#sheet">All topics</a>, ${sub(t.s).n}</p><h1>${t.n}</h1><div class="acts"><button class="btn" data-topic="${id}">Practise this topic</button></div></div></div>
+<div class="band"><div class="in art"><section>${t.h?`<h2>How often it came up</h2><p><strong>${t.h[0]} questions</strong> from 2011 to 2025, <strong>${t.h[1]}</strong> of them since 2021.</p>`:''}<h2>Know these first</h2><ul>${t.k.map(x=>`<li>${x}</li>`).join('')}</ul>
+<h2>Questions</h2>${qs.map((q,i)=>`<div class="row"><span>${q.q}</span><div class="bubs">${bub(q,i)}</div></div>`).join('')}</section>
+<aside><h2>In the news</h2>${ns.length?newsList(ns):'<p>No breakdown is linked to this topic yet.</p>'}</aside></div></div>`}
+
+const why=q=>{const h=top_(q.t).h,z=TR[q.z];return `<p><strong>${z[0]}.</strong> ${z[2]}</p>${h?`<p class="note">Past papers: about ${h[0]} questions on this topic from 2011 to 2025, ${h[1]} of them since 2021.</p>`:''}`};
+const pool=()=>Q.filter(q=>(!S.f.t||q.t===S.f.t||'sub-'+subOf(q)===S.f.t)&&(!S.f.y||q.y===S.f.y)&&(!S.f.z||q.z===S.f.z)&&(!S.f.s||(S.f.s==='new'?!done(q):S.f.s==='wrong'?done(q)&&!right(q):S.f.s==='news'?W.some(n=>!n.old&&n.q.includes(q.id)):S.saved.includes(q.id)))&&(!S.f.x||[q.q,...(q.s||[]),...q.o,q.r].join(' ').toLowerCase().includes(S.f.x.toLowerCase())));
+const opt=(v,n,cur)=>`<option value="${v}"${cur===v?' selected':''}>${n}</option>`;
+const sel=(id,l,body)=>`<label for="${id}">${l}<select id="${id}">${body}</select></label>`;
+function practice(){main.innerHTML=`<div class="band pink"><div class="in"><h1>Practice</h1><div class="filters">
+${sel('ft','Subject or topic',opt('','All subjects',S.f.t)+SUB.map(s=>`<optgroup label="${s.n}">${opt('sub-'+s.id,'All '+s.n,S.f.t)}${T.filter(t=>t.s===s.id).map(t=>opt(t.id,t.n,S.f.t)).join('')}</optgroup>`).join(''))}
+${sel('fy','Question type',[['','All types'],['Direct','Direct'],['Statements','Statements'],['Pairs','Matched pairs'],['Reasoning','Reasoning'],['Case','Case-based']].map(o=>opt(...o,S.f.y)).join(''))}
+${sel('fs','Show',[['','All questions'],['news','Linked to current news'],['new','Not answered'],['wrong','Answered wrong'],['saved','Saved']].map(o=>opt(...o,S.f.s)).join(''))}
+${sel('fz','Examiner’s move',opt('','All moves',S.f.z)+Object.entries(TR).map(([k,v])=>opt(k,v[0],S.f.z)).join(''))}
+<label for="fx">Search<input id="fx" type="search" placeholder="Article 200, inflation, orbit"></label></div></div></div><div class="band"><div class="prac" id="card"></div></div>`;
+$('#fx').value=S.f.x;
+for(const k of 'tyszx')$('#f'+k).addEventListener('input',e=>{S.f[k]=e.target.value;const p=pool();if(!p.some(q=>q.id===S.cur)&&p[0])S.cur=p[0].id;pick=null;hold='';save();card()});
+const p=pool();if(!p.some(q=>q.id===S.cur)&&p[0])S.cur=p[0].id;card()}
+
+function card(){const c=$('#card');if(!c)return;const p=pool();let i=p.findIndex(q=>q.id===S.cur);
+/* hold: a question just answered, retried or unsaved can leave a filtered list, so keep showing it */
+if(i<0&&hold!==S.cur&&p[0])i=0;const q=i<0?(hold===S.cur?by(S.cur):null):p[i];
+if(!q){c.innerHTML=`<h2>No questions match</h2><p class="lead">Change the filters or clear them to see all ${Q.length} questions.</p><div class="acts"><button class="btn" data-clear>Clear filters</button></div>`;return}
+S.cur=q.id;const d=done(q),ch=d?S.ans[q.id]:pick,ns=W.filter(n=>n.q.includes(q.id)),L='ABCD';
+c.innerHTML=`<div class="meta"><span>${i<0?'Outside the current filter':`Question ${i+1} of ${p.length}`}</span><a href="#topic-${q.t}">${tn(q.t)}</a><span>Sample question</span></div>
+<p class="stem">${q.q}</p>${q.s?`<ol class="st">${q.s.map(x=>`<li>${x}</li>`).join('')}</ol>`:''}
+<div role="group" aria-label="Answer options" style="margin-top:14px">${q.o.map((o,n)=>`<button class="opt" data-opt="${n}" aria-pressed="${ch===n}"${d?' disabled':''}><i>${L[n]}</i><span>${o}</span>${d&&n===q.a?'<em>Correct answer</em>':d&&n===ch?'<em>Your answer</em>':''}</button>`).join('')}</div>
+${d?`<div class="why" id="why" tabindex="-1"><h3>${right(q)?'Correct, +2 marks':'Incorrect, −0.67 marks'}</h3><p>${q.w}</p>${why(q)}<p class="note">Check it in: ${q.r}. Expert review pending.</p>${ns.map(n=>`<p>In the news: <a href="#news-${n.id}">${n.h}</a></p>`).join('')}</div>`:''}
+<div class="acts">${d?'<button class="btn" data-step="1">Next question</button><button class="btn alt" data-retry>Try again</button>':`<button class="btn" data-check${pick===null?' disabled':''}>Check answer</button><button class="btn alt" data-step="1">Skip</button>`}
+<button class="btn alt" data-step="-1">Previous</button><button class="btn alt" data-save aria-pressed="${S.saved.includes(q.id)}">${S.saved.includes(q.id)?'Saved':'Save'}</button></div>`}
+
+function pattern(){const total=sum(SUB.map(s=>sum(s.c))),rank=[...SUB].sort((a,b)=>sum(b.c)-sum(a.c)),max=sum(rank[0].c);
+main.innerHTML=`<div class="band pink"><div class="in"><h1>What UPSC asked, 2012 to 2026</h1><p class="lead">General Studies Paper 1, ${total.toLocaleString('en-IN')} questions sorted by subject. Choose a subject to see it year by year.</p>
+<div class="two" style="margin-top:28px"><div role="group" aria-label="Subjects by total questions">${rank.map(s=>`<button class="bar" data-pat="${s.id}"><span>${s.n}</span><i style="width:${100*sum(s.c)/max}%"></i><b>${sum(s.c)}</b></button>`).join('')}</div><div id="yr" aria-live="polite"></div></div></div></div>
+<div class="band"><div class="in" id="tops"></div></div>
+<div class="band pink"><div class="in two"><div><h2>How the questions have changed</h2><ul class="facts"><li>Statement and pair questions rose from 33% of the paper in 2013 to 62% in 2026.</li><li>“How many of the above” had 45 questions in 2023 and was dropped in 2026.</li><li>The 2026 paper had three case-based ethics questions, the first since at least 2015.</li><li>UPSC released its provisional answer key within days for the first time in 2026.</li></ul><div class="acts"><button class="btn" data-mock>Take a 20-question mock</button></div><p class="note" style="margin-top:12px">The mock mixes subjects in about the same share as the 15-year count.</p></div>
+<div><h2>Most-asked topics, 2021 to 2025</h2>${HOT.map(([n,c,t])=>`<div class="row"><a href="#topic-${t}">${n}</a><strong>${c}</strong></div>`).join('')}</div></div></div>
+<div class="band"><div class="in"><h2>Where these numbers come from</h2><p class="lead">UPSC does not publish a subject split, so every count is someone’s judgement. These follow <a href="https://upscyatra.in/prelims-gs-pyq-analysis">UPSCYatra’s classification</a>, which is missing three questions from 2013 and 2014 and has one extra in 2012. We joined its four history and culture rows. The format facts also use <a href="https://github.com/swaadhigam/upsc-prelims-subject-trends">Swaadhigam’s open dataset</a>, which sorts some papers differently: it counts 7 Polity questions in 2026, against 13 here.</p></div></div>`;year()}
+function year(){const s=sub(S.pat)||SUB[0],m=Math.max(...s.c),av=a=>(sum(a)/a.length).toFixed(1);
+document.querySelectorAll('[data-pat]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pat===s.id));
+$('#yr').innerHTML=`<h2>${s.n}</h2><div class="cols" role="img" aria-label="${s.n}, questions per paper: ${s.c.map((v,i)=>YEARS[i]+' '+v).join(', ')}">${s.c.map((v,i)=>`<div>${v}<i style="height:${v/m*78}%"></i><span>’${String(YEARS[i]).slice(2)}</span></div>`).join('')}</div>
+<p style="margin-top:14px"><strong>${av(s.c)} a year</strong> over 15 years, <strong>${av(s.c.slice(-5))} a year</strong> in the last five.</p><p style="margin-top:8px">${s.tip}</p><div class="acts"><button class="btn alt" data-topic="sub-${s.id}">Practise ${s.n}</button></div>`;
+const ts=T.filter(t=>t.s===s.id).sort((a,b)=>(b.h?.[0]??-1)-(a.h?.[0]??-1)),mx=Math.max(...ts.map(t=>t.h?.[0]||0));
+$('#tops').innerHTML=`<h2>${s.n}: which topics came up</h2><p class="lead">Questions from 2011 to 2025, with the last five of those years in brackets.</p><div style="margin-top:18px">${ts.map(t=>`<div class="tp"><a href="#topic-${t.id}">${t.n}</a>${t.h?`<i style="width:${100*t.h[0]/mx}%"></i><b>${t.h[0]} (${t.h[1]})</b>`:'<span class="note">Not counted separately</span><b></b>'}</div>`).join('')}</div>`}
+
+function news(){main.innerHTML=`<div class="band pink"><div class="in"><h1>News that can become a question</h1><p class="lead">Each breakdown gives the facts to remember, both sides of the argument and a Mains question to try.</p>${lead()}</div></div>
+<div class="band"><div class="in"><h2>More from recent months</h2>${newsList(fresh.slice(4,all?999:13))}${!all&&fresh.length>13?'<div class="acts"><button class="btn alt" data-all>Show all stories</button></div>':''}</div></div><div class="band pink"><div class="in"><h2>Landmark rulings to revise</h2>${newsList(old)}</div></div>
+<div class="band"><div class="in"><p class="note">${D.updated?`Last updated on ${day(D.updated)}. `:''}An AI agent looks for exam-relevant news every morning and writes these breakdowns from the sources listed on each one. No person checks them first, so confirm key facts in the source.</p></div></div>`}
+function story(id){const n=W.find(x=>x.id===id);if(!n)return news();const rs=R.filter(r=>r.n===id);main.innerHTML=`<div class="band pink"><div class="in"><p><a href="#news">All news</a></p><h1>${n.h}</h1><p class="lead">${n.d}. ${n.sum}</p></div></div>
+<div class="band"><div class="in art"><section><h2>What happened</h2>${n.what.map(x=>`<p style="margin-bottom:12px">${x}</p>`).join('')}<h2>Both sides</h2><div class="sides"><div><h3>${n.p1}</h3><p>${n.pro}</p></div><div><h3>${n.p2}</h3><p>${n.con}</p></div></div>
+<h2>Try a Mains answer</h2><p class="stem">${n.m}</p><details style="margin-top:12px"><summary>Show a suggested structure</summary><ol>${n.mp.map(x=>`<li>${x}</li>`).join('')}</ol></details></section>
+<aside><h2>Remember for Prelims</h2><ul>${n.facts.map(x=>`<li>${x}</li>`).join('')}</ul><h2>Practise it</h2>${n.q.map(k=>`<p style="margin-bottom:10px"><a href="#practice" data-go="${k}">${by(k)?.q||''}</a></p>`).join('')}
+${rs.length?`<h2>In the reading room</h2>${rs.map(r=>`<p style="margin-bottom:10px"><a href="${r.u}">${r.h}</a><br><span class="note">${r.p}</span></p>`).join('')}`:''}
+<h2>Syllabus topics</h2>${n.t.map(k=>`<p><a href="#topic-${k}">${tn(k)}</a></p>`).join('')}<h2>Sources</h2><p class="note">Written by an AI agent from these sources.</p>${n.src.map(([a,b])=>`<p><a href="${b}">${a}</a></p>`).join('')}</aside></div></div>`}
+
+function reading(){main.innerHTML=`<div class="band pink"><div class="in"><h1>Reading room</h1><p class="lead">${R.length} articles chosen for the exam. Each opens on the publisher’s own site, with a reason to read it and questions to answer as you go.</p>
+<div class="filters">${sel('rs','Subject',opt('','All subjects',S.rs)+SUB.filter(s=>R.some(r=>r.s===s.id)).map(s=>opt(s.id,s.n,S.rs)).join(''))}${sel('ru','Show',opt('','All articles',S.ru)+opt('unread','Unread',S.ru)+opt('notes','With my notes',S.ru))}</div><p id="rc" style="margin-top:14px"></p></div></div>
+<div class="band"><div class="in" id="arts"></div></div>
+<div class="band pink"><div class="in two"><div><h2>Read an editorial in 15 minutes</h2><ol class="facts"><li>Find the main claim and write it in one sentence.</li><li>Note two facts you could use in an answer.</li><li>Write the best argument against it.</li><li>Link it to a syllabus topic and close the tab.</li></ol></div>
+<div><h2>Your daily sources</h2>${DAILY.map(([n,u,w])=>`<div class="row"><span><a href="${u}">${n}</a><br><span class="note">${w}</span></span></div>`).join('')}</div></div></div>`;
+$('#rs').addEventListener('input',e=>{S.rs=e.target.value;save();arts()});$('#ru').addEventListener('input',e=>{S.ru=e.target.value;save();arts()});arts()}
+const count=()=>$('#rc').textContent=`${S.read.length} of ${R.length} read`;
+function arts(){const a=R.filter(r=>(!S.rs||r.s===S.rs)&&(!S.ru||(S.ru==='unread'?!S.read.includes(r.id):(S.notes[r.id]||'').trim())));count();
+$('#arts').innerHTML=a.map(r=>{const x=S.read.includes(r.id);return `<article class="read"><div><p class="note" style="margin:0 0 4px">${r.p}, ${r.k.toLowerCase()}, ${r.d}</p><a href="${r.u}">${r.h}</a><p>${r.g}</p>${r.part?'<p class="note">The full article may need a subscription.</p>':''}${r.n?`<p><a href="#news-${r.n}">Read our breakdown first</a></p>`:''}</div>
+<div><h3>Answer as you read</h3><ul>${r.a.map(q=>`<li>${q}</li>`).join('')}</ul><details${S.notes[r.id]?' open':''}><summary>My notes</summary><label for="n-${r.id}">Notes on this article<textarea id="n-${r.id}" data-note="${r.id}">${esc(S.notes[r.id]||'')}</textarea></label></details><button class="btn alt" data-read="${r.id}" aria-pressed="${x}">${x?'Read':'Mark as read'}</button></div></article>`}).join('')||'<h2>No articles match</h2><p class="lead">Choose another subject or show all articles.</p>'}
+
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const HALF={pol:8,eco:8,env:8,his:8,geo:6,sci:6,int:6};
+const newMock=n=>{S.mock={ids:shuffle(SUB.flatMap(s=>shuffle(Q.filter(q=>subOf(q)===s.id)).slice(0,n===50?HALF[s.id]:s.quota).map(q=>q.id))),ans:{},at:Date.now(),end:0};save()};
+const tricks=a=>{const c={};a.forEach(q=>c[q.z]=(c[q.z]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,3).map(([z,n])=>`<div class="row"><span><strong>${TR[z][0]}</strong><br>${TR[z][2]}</span><strong>${n}</strong></div>`).join('')||'<p>No wrong answers here.</p>'};
+function guide(){const wrong=Q.filter(q=>done(q)&&!right(q));main.innerHTML=`<div class="band pink"><div class="in"><h1>How UPSC sets its traps</h1><p class="lead">Eight moves that catch people who know the topic. The list is our own reading of past question styles and reviewers’ comments. Learn each move, then practise spotting it.</p>
+<div class="list">${Object.entries(TR).filter(([k])=>k!=='fact').map(([k,v])=>`<article><h3>${v[0]}</h3><p>${v[1]}</p><p><strong>Defence:</strong> ${v[2]}</p><button class="lnk" data-trick="${k}">Practise ${Q.filter(q=>q.z===k).length} questions</button></article>`).join('')}</div></div></div>
+${wrong.length?`<div class="band"><div class="in"><h2>The moves catching you most</h2>${tricks(wrong)}</div></div>`:''}
+<div class="band"><div class="in two"><div><h2>What reviewers noticed</h2>${SAID.map(([a,b,c])=>`<div class="pt"><h3>${a}</h3><p>${b}</p><p><strong>So:</strong> ${c}</p></div>`).join('')}</div><div><h2>Where they disagree</h2>${VIEW.map(([a,b,c])=>`<div class="pt"><h3>${a}</h3><p>${b}</p><p><strong>Our view:</strong> ${c}</p></div>`).join('')}</div></div></div>
+<div class="band pink"><div class="in two"><div><h2>When a guess is worth it</h2><p style="margin:10px 0">A right answer earns 2 marks and a wrong one costs 0.67. This is what a guess earns on average:</p>
+<div class="row"><span>No option ruled out</span><strong>0.00</strong></div><div class="row"><span>One option ruled out</span><strong>+0.22</strong></div><div class="row"><span>Two options ruled out</span><strong>+0.67</strong></div><p style="margin-top:14px">Skip blind guesses, and answer when you can firmly rule out two options. You must also score 33% in Paper 2 (CSAT), which a mentor called one of the hardest ever in 2025.</p></div>
+<div><h2>What it took to qualify</h2><p style="margin:10px 0">General category Prelims cut-off, out of 200.</p>${CUT.map(([y,v])=>`<div class="bar cut"><span>${y}</span><i style="width:${v}%"></i><b>${v}</b></div>`).join('')}<p style="margin-top:12px">The lowest was in 2023, a paper widely seen as hard. When the paper is hard, the cut-off can fall too, so do not over-attempt in a panic.</p></div></div></div>
+<div class="band"><div class="in"><h2>A plan to 23 May 2027</h2><div class="list">${PLAN.map(([d,n,x])=>`<article><p class="note">${d}</p><h3>${n}</h3><p>${x}</p></article>`).join('')}</div></div></div>
+<div class="band pink"><div class="in"><h2>What this guide is based on</h2><p class="lead">Most reviewers are coaching institutes that also sell courses, so treat them as informed opinion. This is a selection, not every discussion of every paper.</p><ul class="facts">${EXP.map(([a,b])=>`<li><a href="${b}">${a}</a></li>`).join('')}</ul></div></div>`}
+function mock(){if(!S.mock)newMock();const M=S.mock,qs=M.ids.map(by).filter(Boolean),fin=!!M.end,r=qs.filter(q=>M.ans[q.id]===q.a).length,w=qs.filter(q=>q.id in M.ans).length-r;
+main.innerHTML=`<div class="band pink"><div class="in"><h1>${fin?'Your mock result':'Pattern mock'}</h1>${fin?`<div class="score"><div><strong>${marks(r,w)}</strong>out of ${qs.length*2} marks</div><div><strong>${r}</strong>correct</div><div><strong>${w}</strong>wrong</div><div><strong>${qs.length-r-w}</strong>skipped</div><div><strong>${Math.max(1,Math.round((M.end-M.at)/6e4))} min</strong>taken</div></div>
+<h2 style="margin-top:26px">Where you stand</h2>${SUB.map(s=>{const x=qs.filter(q=>subOf(q)===s.id),k=x.filter(q=>M.ans[q.id]===q.a).length;return x.length?`<div class="row"><span>${s.n}</span><strong>${k} of ${x.length}</strong></div>`:''}).join('')}<h2 style="margin-top:26px">The moves that caught you</h2>${tricks(qs.filter(q=>q.id in M.ans&&M.ans[q.id]!==q.a))}<div class="acts"><button class="btn" data-newmock="20">New 20-question mock</button><button class="btn alt" data-newmock="50">New 50-question mock</button></div>`:`<p class="lead">${qs.length} sample questions in the usual subject mix. At Prelims pace you have ${M.ids.length*1.2} minutes. Answers appear after you submit.</p>${qs.length<50&&!Object.keys(M.ans).length?'<div class="acts"><button class="btn alt" data-newmock="50">Switch to 50 questions</button></div>':''}`}</div></div>
+<div class="band"><div class="prac">${fin?'':'<div class="clock"><span id="left"></span><span id="clock"></span></div>'}${qs.map((q,i)=>`<fieldset class="mq"><legend>${i+1}. ${q.q}</legend>${q.s?`<ol class="st">${q.s.map(x=>`<li>${x}</li>`).join('')}</ol>`:'<div style="height:10px"></div>'}
+${q.o.map((o,n)=>`<label><input type="radio" id="q-${q.id}-${n}" name="q-${q.id}" value="${n}"${M.ans[q.id]===n?' checked':''}${fin?' disabled':''}><span>${o}${fin&&n===q.a?' <strong>(correct answer)</strong>':fin&&M.ans[q.id]===n?' <strong>(your answer)</strong>':''}</span></label>`).join('')}
+${fin?`<div class="why"><h3>${!(q.id in M.ans)?'Skipped':M.ans[q.id]===q.a?'Correct':'Incorrect'}</h3><p>${q.w}</p>${why(q)}<p class="note">Check it in: ${q.r}. Expert review pending.</p></div>`:''}</fieldset>`).join('')}
+${fin?'':'<div class="acts"><button class="btn" data-submit>Submit mock</button></div>'}</div></div>`;tick()}
+function tick(){const c=$('#clock'),M=S.mock;if(!c||!M)return;const s=M.ids.length*72-Math.floor((Date.now()-M.at)/1e3),a=Math.abs(s);c.textContent=`${Math.floor(a/60)}:${String(a%60).padStart(2,'0')} ${s<0?'over time':'left'}`;$('#left').textContent=`${Object.keys(M.ans).length} of ${M.ids.length} answered`}
+setInterval(tick,1000);
+
+const VIEWS={practice,pattern,guide,news,reading,mock};
+function route(){const h=location.hash.slice(1);armed=false;
+if(VIEWS[h])VIEWS[h]();else if(h.startsWith('news-'))story(h.slice(5));else if(h.startsWith('topic-'))topic(h.slice(6));else sheet();
+const a=h.startsWith('news')?'news':h==='mock'?'practice':VIEWS[h]?h:'sheet';document.querySelectorAll('nav a').forEach(x=>x.hash==='#'+a?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
+if(last!==undefined&&last!==h){scrollTo(0,0);main.focus({preventScroll:true})}last=h}
+const go=h=>{if(location.hash==='#'+h){route();scrollTo(0,0)}else location.hash=h};
+document.addEventListener('input',e=>{const n=e.target.dataset?.note;if(n){S.notes[n]=e.target.value;save()}
+else if(e.target.type==='radio'&&S.mock&&!S.mock.end){S.mock.ans[e.target.name.slice(2)]=+e.target.value;save();tick()}});
+document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-go]');if(!b)return;const d=b.dataset;
+if(d.go){e.preventDefault();S.f=none();S.cur=d.go;pick=null;save();go('practice')}
+else if('start' in d){S.f=none();const n=Q.find(q=>!done(q)&&subOf(q)===S.sub)||Q.find(q=>!done(q));if(n)S.cur=n.id;pick=null;save();go('practice')}
+else if(d.topic){S.f={...none(),t:d.topic};const p=pool();S.cur=(p.find(q=>!done(q))||p[0]).id;pick=null;save();go('practice')}
+else if('all' in d){all=true;news()}
+else if(d.sub){S.sub=d.sub;save();rows()}
+else if(d.pat){S.pat=d.pat;save();year()}
+else if('mock' in d){if(!S.mock||S.mock.end)newMock();go('mock')}
+else if(d.newmock){newMock(+d.newmock);go('mock')}
+else if(d.trick){S.f={...none(),z:d.trick};S.cur=pool()[0].id;pick=null;save();go('practice')}
+else if('submit' in d){const left=S.mock.ids.length-Object.keys(S.mock.ans).length;if(left&&!armed){armed=true;b.textContent=`${left} unanswered. Tap again to submit`;return}armed=false;S.mock.end=Date.now();save();mock();scrollTo(0,0);main.focus({preventScroll:true})}
+else if(d.read){const x=S.read.includes(d.read);S.read=x?S.read.filter(i=>i!==d.read):[...S.read,d.read];save();b.textContent=x?'Mark as read':'Read';b.setAttribute('aria-pressed',!x);count()}
+else if('reset' in d){if(!armed){armed=true;b.textContent='Tap again to clear';return}S.ans={};armed=false;save();sheet();$('[data-start]').focus()}
+else if(d.opt){pick=+d.opt;card();$(`[data-opt="${pick}"]`).focus()}
+else if('check' in d){if(pick===null)return;S.ans[S.cur]=pick;hold=S.cur;save();card();$('#why').focus({preventScroll:true});$('#why').scrollIntoView({block:'nearest'})}
+else if('retry' in d){delete S.ans[S.cur];pick=null;hold=S.cur;save();card();$('[data-opt]')?.focus()}
+else if(d.step){const p=pool(),k=+d.step,at=Q.findIndex(q=>q.id===S.cur),i=p.findIndex(q=>q.id===S.cur);let n;
+if(i>=0)n=p[(i+k+p.length)%p.length];else n=k>0?p.find(q=>Q.indexOf(q)>at)||p[0]:[...p].reverse().find(q=>Q.indexOf(q)<at)||p[p.length-1];
+pick=null;hold='';if(n)S.cur=n.id;save();card();$('#card').scrollIntoView({block:'nearest'});$('[data-opt]:not(:disabled)')?.focus({preventScroll:true})}
+else if('save' in d){hold=S.cur;S.saved=S.saved.includes(S.cur)?S.saved.filter(x=>x!==S.cur):[...S.saved,S.cur];save();card();$('[data-save]')?.focus()}
+else if('clear' in d){S.f=none();save();practice()}});
+addEventListener('hashchange',route);
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,pick}));
+const boot=d=>{if(d?.S){load(d.S);pick=d.pick??null}route()};
+hot?.ready?hot.ready(boot):boot(hot?.data);
+})();

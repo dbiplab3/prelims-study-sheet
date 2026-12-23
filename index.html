@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prelims study sheet</title>
+<meta name="claude:search" content="A study site prototype for the UPSC Civil Services Prelims, General Studies Paper 1. People practise original multiple-choice questions in seven subjects, take timed mocks, see which topics were asked over 15 years, learn common question traps, follow a study plan, read news breakdowns and work through a reading room of newspaper articles with notes. It looks like a pink OMR answer sheet. Also: quiz, question bank, current affairs, exam prep app.">
+<meta name="description" content="Free practice for the UPSC Civil Services Prelims: original questions, past-paper patterns, daily news breakdowns and a reading room.">
+<meta property="og:title" content="Prelims study sheet"><meta property="og:description" content="Original UPSC Prelims questions, past-paper patterns and daily news breakdowns."><meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1f0d16);--ink:light-dark(#24101a,#ffeaf1);--soft:light-dark(#684b58,#d9b3c1);--pink:light-dark(#fbd3de,#431a2c);--line:light-dark(#d0517b,#d9678f);--pen:light-dark(#1d3fae,#a9bdff);--onpen:light-dark(#fff,#14102a);--paper:light-dark(#fff,#2b121e);--deep:#8f1746}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0}h1{font-size:clamp(32px,5vw,50px);line-height:1.05;font-weight:700;text-wrap:balance}
+h2{font-size:27px;line-height:1.15}h3{font-size:19px;line-height:1.3}
+a{color:var(--pen)}button,select,input{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer}:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+.band{padding:clamp(24px,4vw,52px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+header{background:var(--deep);color:#fff;padding:6px max(5vw,16px)}
+header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:24px}
+header b{font-size:20px}nav{display:flex;gap:4px}
+nav a{color:#fff;text-decoration:none;padding:10px 12px;min-height:44px;border-bottom:3px solid transparent}
+nav a[aria-current]{border-color:#fff;font-weight:600}header :focus-visible{outline-color:#fff}
+.pink{background:var(--pink)}.lead{max-width:60ch;margin-top:12px}.note{font-size:15px;color:var(--soft)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.sheet{background:var(--paper);border:2px solid var(--line);padding:clamp(12px,2vw,24px)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:3px 0}
+.row:last-child{border:0}.row>a{color:inherit;font-weight:500;padding:9px 0;flex:1;text-underline-offset:4px;text-decoration-color:var(--line)}
+.bubs{display:flex;gap:4px;flex:none}
+.bub{width:44px;height:44px;border:0;background:none;padding:5px}
+.bub span{display:grid;place-items:center;width:34px;height:34px;border:2px solid var(--line);border-radius:50%;font-size:15px;font-weight:600}
+.bub.ok span{background:var(--pen);border-color:var(--pen);color:var(--onpen)}
+.bub.no span{border-color:var(--ink);background:linear-gradient(45deg,transparent 46%,var(--ink) 46% 54%,transparent 54%),linear-gradient(-45deg,transparent 46%,var(--ink) 46% 54%,transparent 54%);color:transparent}
+.btn{display:inline-block;background:var(--pen);color:var(--onpen);border:2px solid var(--pen);padding:9px 20px;min-height:46px;font-weight:600;text-decoration:none;border-radius:24px;font-size:16px}
+.btn.alt{background:none;color:var(--pen)}.btn:disabled{opacity:.45;cursor:default}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}
+.score{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px}.score div{font-size:15px}.score strong{display:block;font-size:32px;line-height:1.1}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:28px 40px;margin-top:22px}
+.list a{font-weight:600;font-size:20px;line-height:1.3}.list p{margin-top:6px}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin-top:20px}
+label{font-size:15px;display:block}select,input{display:block;width:100%;min-height:46px;padding:8px 12px;background:var(--paper);border:2px solid var(--line);border-radius:6px;margin-top:3px}
+.prac{max-width:800px;margin:auto}.meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;color:var(--soft);font-size:15px;margin-bottom:12px}
+.stem{font-size:20px;line-height:1.45;font-weight:500}.st{padding-left:26px;margin:12px 0}.st li{padding:3px 0 3px 4px}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:9px 4px;min-height:56px;font-size:17px}
+.opt i{flex:none;display:grid;place-items:center;width:36px;height:36px;border:2px solid var(--line);border-radius:50%;font-style:normal;font-weight:600}
+.opt[aria-pressed=true] i{background:var(--pen);border-color:var(--pen);color:var(--onpen)}.opt span{flex:1}.opt em{font-style:normal;font-weight:600;font-size:15px}
+.opt:disabled{color:inherit;cursor:default}.why{background:var(--pink);padding:20px;margin-top:22px}.why p{margin-top:8px}
+.art{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}.art h2{margin:30px 0 8px}.art section:first-child h2:first-child,.art aside h2:first-child{margin-top:0}
+.art li{margin:7px 0}.art ul,.art ol{padding-left:22px}.sides{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:20px}
+footer{background:var(--deep);color:#fff}footer p{max-width:75ch}
+@media(max-width:820px){.top,.art{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.row>a{line-height:1.25}.bubs{gap:0}header nav{margin-left:-12px}}
+.latest{border-top:2px solid var(--line);margin-top:20px;padding-top:12px}.latest a{font-weight:600}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}.tabs button{background:none;border:2px solid var(--line);border-radius:22px;min-height:44px;padding:6px 14px}.tabs button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.lead2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:20px}.lead2 .big{background:var(--deep);color:#fff;padding:clamp(20px,3vw,36px)}.big a{color:#fff;font-size:clamp(26px,3.4vw,38px);line-height:1.1;font-weight:700}.big ul{padding-left:20px;margin-top:14px}.big li{margin:6px 0}.big :focus-visible{outline-color:#fff}
+.side article{border-bottom:1px solid var(--line);padding:12px 0}.side article:first-child{padding-top:0}.side a{font-weight:600;font-size:19px;line-height:1.3}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3em;gap:12px;align-items:center;width:100%;border:0;background:none;text-align:left;min-height:44px;padding:4px 0}.bar i{display:block;height:24px;background:var(--line)}.bar[aria-pressed=true] i{background:var(--pen)}.bar[aria-pressed=true]{font-weight:700}.bar b{text-align:right}
+.cols{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:clamp(2px,.6vw,8px);align-items:end;height:250px;margin-top:18px}.cols div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;font-size:14px}.cols i{display:block;background:var(--pen)}.cols span{color:var(--soft);font-size:13px}
+.tp{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr) 5.5em;gap:4px 16px;align-items:center;min-height:44px}.tp i{display:block;height:20px;background:var(--pen)}.tp b{text-align:right}.tp a{padding:9px 0}.pt{margin-top:22px}.pt p{margin-top:6px}.lnk{background:none;border:0;padding:10px 0;min-height:44px;color:var(--pen);text-decoration:underline;font-weight:600}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,64px)}.facts li{margin:9px 0}.facts{padding-left:22px}
+.read{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px 40px;border-bottom:1px solid var(--line);padding:26px 0}.read:first-child{padding-top:0}.read>div>a{font-weight:700;font-size:22px;line-height:1.25}.read p{margin-top:8px}.read ul{margin:6px 0 0;padding-left:20px}
+textarea{font:inherit;font-size:16px;color:inherit;width:100%;min-height:90px;background:var(--paper);border:2px solid var(--line);border-radius:6px;padding:10px;display:block}summary{cursor:pointer;padding:10px 0;color:var(--pen);font-weight:600}
+.mq{border:0;border-bottom:1px solid var(--line);padding:26px 0;margin:0}.mq legend{padding:0;font-size:19px;font-weight:500;line-height:1.45;float:left;width:100%}.mq legend+*{clear:both}.mq label{display:flex;gap:12px;align-items:center;min-height:44px;font-size:17px}.mq input{width:22px;height:22px;min-height:0;margin:0;flex:none;accent-color:var(--pen)}
+.clock{position:sticky;top:0;background:var(--bg);border-bottom:2px solid var(--line);padding:10px 0;display:flex;justify-content:space-between;gap:16px;font-weight:600;z-index:1}
+@media(max-width:820px){.lead2,.two,.read{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){nav a{padding:10px 6px;font-size:16px}header nav{margin-left:-6px;gap:0}.bar{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 2.4em}.cols div{font-size:13px}.cols span{font-size:13px;letter-spacing:-.5px}}
+.bar.cut{grid-template-columns:3em minmax(0,1fr) 3.5em}@media(max-width:600px){.tp{grid-template-columns:minmax(0,1fr) 5.5em}.tp a{grid-column:1/-1;padding:9px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="in"><b>Prelims study sheet</b><nav aria-label="Main"><a href="#sheet">Topics</a><a href="#practice">Practice</a><a href="#pattern">Pattern</a><a href="#guide">Guide</a><a href="#news">News</a><a href="#reading">Reading</a></nav></div></header>
+<main id="main" tabindex="-1" style="outline:0"></main>
+<footer class="band"><div class="in"><p>Prototype. All questions are original and written from the pattern of past papers. They are not official UPSC questions, and the answers have not yet been checked by a subject expert. Not affiliated with UPSC.</p></div></footer>
+<noscript><p class="band">This site needs JavaScript.</p></noscript>
+<script src="polity.js"></script><script src="more.js"></script><script src="deep.js"></script><script src="app.js"></script>
+</body>
+</html>

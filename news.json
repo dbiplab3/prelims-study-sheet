@@ -1,0 +1,712 @@
+{
+ "updated": "2026-12-23",
+ "lead": "seats",
+ "stories": [
+  {
+   "id": "seats",
+   "h": "Lok Sabha can grow to 850 seats under the 107th Amendment",
+   "sum": "The new law raises seats by 50%, freezes state shares until 2051 and clears the way for women’s reservation.",
+   "t": [
+    "parliament",
+    "federal"
+   ],
+   "q": [
+    "p4",
+    "f1"
+   ],
+   "what": [
+    "Parliament passed the Constitution (132nd Amendment) Bill in the first days of December. After state legislatures ratified it, the President gave assent on 12 December and it became the 107th Amendment Act.",
+    "Each state’s Lok Sabha and assembly seats go up by half after the next delimitation, which will use the latest published census (2011). One-third reservation for women then takes effect. An earlier version, the 131st Amendment Bill, was defeated in the Lok Sabha in April."
+   ],
+   "facts": [
+    "Lok Sabha maximum: 850, with up to 815 from states and 35 from Union Territories. It was 550.",
+    "State assembly maximum: 650. It was 500.",
+    "State shares of Lok Sabha seats stay as they are until 2051.",
+    "Ratification by at least half the states: Article 368(2). Manorama Yearbook reports that 21 did so.",
+    "The bill number (132nd) and the Act number (107th) differ. This is an easy trap."
+   ],
+   "p1": "The case for it",
+   "p2": "The case against it",
+   "pro": "Constituencies have grown far beyond their 1970s size. The law adds seats without cutting any state’s share, and women’s reservation no longer waits for the 2027 census.",
+   "con": "Freezing shares until 2051 leaves voters in fast-growing states under-represented. Equal percentage growth also widens the gap in seat numbers between large and small states.",
+   "m": "“Delimitation must balance equal votes with a fair federal bargain.” Discuss in light of the 107th Constitutional Amendment. (250 words)",
+   "mp": [
+    "Define delimitation and cite Articles 81, 82 and 170.",
+    "Trace the freeze: 42nd Amendment (1976), 84th (2001) and now 2051.",
+    "Explain the change to women’s reservation since the 106th Amendment.",
+    "Weigh one person, one vote against states that controlled population growth.",
+    "Suggest a stronger Rajya Sabha, transparent Commission work and wider consultation."
+   ],
+   "src": [
+    [
+     "PRS Legislative Research: bill summary",
+     "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+    ],
+    [
+     "Manorama Yearbook: assent and ratification",
+     "https://www.manoramayearbook.in/current-affairs/india/2026/12/14/president-murmu-assent-to-bills-linked-to-delimitation-women-s-reservation.html"
+    ]
+   ],
+   "on": "2026-12-12"
+  },
+  {
+   "id": "space",
+   "h": "India’s space year: a private rocket reaches orbit",
+   "sum": "Vikram-1, EOS-05 and NVS-03 are the three names to remember from 2026.",
+   "t": [
+    "space"
+   ],
+   "q": [
+    "ss1",
+    "ss2"
+   ],
+   "what": [
+    "On 18 July, Skyroot’s Vikram-1 became the first rocket built by a private Indian company to reach orbit from Indian soil. ISRO launched the EOS-05 imaging satellite on 4 September and the NVS-03 navigation satellite on 30 October.",
+    "The Department of Space also reported moving 83 technologies to industry through 118 agreements."
+   ],
+   "facts": [
+    "EOS-05: India’s first imaging satellite in a geosynchronous orbit, about 36,000 km up.",
+    "NVS-03: third of the second-generation NavIC satellites.",
+    "IN-SPACe: the body that authorises and promotes private space activity.",
+    "Aditya-L1: India’s first space-based solar observatory."
+   ],
+   "p1": "Why opening up helps",
+   "p2": "What still needs work",
+   "pro": "Private firms can take on routine launches and satellites, leaving ISRO free for science and human spaceflight.",
+   "con": "NavIC still has only four working satellites by Deccan Herald’s count. Start-ups also need steady finance, clear liability rules and public orders.",
+   "m": "How has private participation changed India’s space sector? Examine the opportunities and the regulatory gaps. (250 words)",
+   "mp": [
+    "Begin with the 2020 reforms and IN-SPACe.",
+    "Use Vikram-1 as the main example.",
+    "Cover cost, innovation, jobs and strategic gains.",
+    "Discuss liability, debris, data security and finance.",
+    "Close with the need for a full space activities law."
+   ],
+   "src": [
+    [
+     "Deccan Herald: 2026 space review",
+     "https://www.deccanherald.com/science/space/yearender-2026-isro-indian-private-space-sector-push-new-frontiers-4264936"
+    ]
+   ],
+   "on": "2026-12-23"
+  },
+  {
+   "id": "ustrade",
+   "h": "India and the US announce an interim trade deal",
+   "sum": "A 17% additional tariff applies to part of India’s exports. The deal still has to be signed and brought into force.",
+   "t": [
+    "trade",
+    "world"
+   ],
+   "q": [
+    "in4",
+    "et3",
+    "et2"
+   ],
+   "what": [
+    "The two governments announced the “substantial conclusion” of talks on 14 December in Miami, beside the G20 summit. It is described as the first part of a wider Bilateral Trade Agreement.",
+    "India’s negotiator said goods worth $48 billion face no additional tariff and $26.5 billion face 17%. Nearly $12 billion of steel and aluminium faces 25 to 50%. The Diplomat reports that many sector details are still unclear."
+   ],
+   "facts": [
+    "Section 301: the US law used against trade practices it considers unfair.",
+    "Most-favoured-nation: the WTO’s equal-treatment rule.",
+    "India says dairy, meat and poultry are among the sectors it has protected."
+   ],
+   "p1": "The case for the deal",
+   "p2": "Reasons for caution",
+   "pro": "It gives exporters more certainty in India’s major market, keeps generic medicines tariff-free and may leave India slightly ahead of some Asian rivals.",
+   "con": "Few details are public, the US can still use Section 301, and 17% is higher than the rates proposed for some competitors.",
+   "m": "Interim trade agreements offer quick relief but may weaken long-term bargaining power. Examine with reference to India and the United States. (250 words)",
+   "mp": [
+    "State what has been announced and what is pending.",
+    "Set out gains for textiles, medicines and gems.",
+    "Discuss farm interests, standards and Section 301 risk.",
+    "Compare a limited deal with a full trade agreement.",
+    "Suggest export diversification and domestic reform."
+   ],
+   "src": [
+    [
+     "The Diplomat: analysis of the agreement",
+     "https://thediplomat.com/2026/12/agreed-not-settled-decoding-the-india-us-interim-bilateral-trade-agreement/"
+    ]
+   ],
+   "on": "2026-12-14"
+  },
+  {
+   "id": "eci",
+   "h": "Constitution Bench takes up the Election Commissioner law",
+   "sum": "Five judges will decide whether the 2023 selection process protects the Commission’s independence.",
+   "t": [
+    "bodies",
+    "judiciary"
+   ],
+   "q": [
+    "b4",
+    "b1"
+   ],
+   "what": [
+    "A bench led by Justice M. M. Sundresh is examining the 2023 law on appointing the Chief Election Commissioner and Election Commissioners. Two judges had differed in September on whether a larger bench was needed.",
+    "The dispute is about Section 7. It places a Union Cabinet Minister, not the Chief Justice of India, on the three-member selection committee. A coaching institute’s news digest reports that full hearings start on 19 January 2027."
+   ],
+   "facts": [
+    "Article 324: superintendence, direction and control of elections.",
+    "Anoop Baranwal (2023): interim committee of the Prime Minister, Leader of the Opposition and Chief Justice.",
+    "Article 145(3): at least five judges for a substantial question on interpreting the Constitution."
+   ],
+   "p1": "For the 2023 Act",
+   "p2": "Against the 2023 Act",
+   "pro": "Article 324 leaves the process to a law made by Parliament. The Court’s committee was meant to last only until that law was passed.",
+   "con": "Two of the three members come from the government, so it can always outvote the Leader of the Opposition.",
+   "m": "The independence of the Election Commission depends as much on how its members are chosen as on how they are removed. Discuss. (250 words)",
+   "mp": [
+    "Start with Article 324 and free and fair elections as basic structure.",
+    "Compare the committee before and after the 2023 Act.",
+    "Present Parliament’s power to legislate.",
+    "Discuss security of tenure, staff and funds.",
+    "Close with a balanced committee and published reasons."
+   ],
+   "src": [
+    [
+     "Supreme Court Observer: bench and background",
+     "https://www.scobserver.in/reports/eci-appointments-act-2023-sc-constitutes-five-judge-bench-to-hear-challenge/"
+    ],
+    [
+     "KPIAS Academy: digest for 9 December",
+     "https://kpiasacademy.com/upsc-current-affairs-december-9th-2026/"
+    ]
+   ],
+   "on": "2026-12-08"
+  },
+  {
+   "id": "rbi",
+   "h": "RBI raises the repo rate to 6% as inflation crosses its limit",
+   "sum": "The half-point rise was the steepest since September 2022.",
+   "t": [
+    "money"
+   ],
+   "q": [
+    "em1",
+    "em2",
+    "em3"
+   ],
+   "what": [
+    "The Monetary Policy Committee raised the repo rate by 50 basis points, with five of six members in favour. It had already added 25 points in October.",
+    "Retail inflation reached 6.09% in October, above the 6% upper limit. The RBI also raised its growth forecast for 2026-27 to 7.5%."
+   ],
+   "facts": [
+    "Repo 6%, Standing Deposit Facility 5.75%, Marginal Standing Facility and Bank Rate 6.25%.",
+    "RBI’s inflation projection for 2026-27: 5.3%.",
+    "Core inflation leaves out food and fuel. It was 4.5% in October.",
+    "One basis point is 0.01 of a percentage point."
+   ],
+   "p1": "Why raise rates now",
+   "p2": "Why rates may not be enough",
+   "pro": "Price rises have spread beyond food, and strong growth gives the RBI room to act before people start to expect high inflation.",
+   "con": "Food and fuel drive much of the rise, and costlier loans do not grow more vegetables. Small firms and home buyers bear the burden.",
+   "m": "Monetary policy alone cannot control food-led inflation in India. Discuss, suggesting complementary measures. (250 words)",
+   "mp": [
+    "Explain the inflation target and the current breach.",
+    "Show how a repo rise passes through to demand.",
+    "Explain the limits when supply is the cause.",
+    "Add storage, buffer stocks, trade policy and crop planning.",
+    "Close on RBI and government coordination."
+   ],
+   "src": [
+    [
+     "The Statesman: policy report",
+     "https://www.thestatesman.com/business/rbi-monetary-policy-december-2026-repo-rate-raised-by-50-bps-to-6-gdp-forecast-upgraded-1503670520.html"
+    ],
+    [
+     "TaxGuru: summary of the committee’s minutes",
+     "https://taxguru.in/rbi/rbi-raises-repo-rate-6-percent-december-2026-mpc-meeting.html"
+    ]
+   ],
+   "on": "2026-12-04"
+  },
+  {
+   "id": "aravalli",
+   "h": "Expert panel rejects the 100-metre rule for the Aravallis",
+   "sum": "Its method would bring about 2.3 lakh sq km under conservation, against 41,439 sq km before.",
+   "t": [
+    "maps",
+    "biodiversity"
+   ],
+   "q": [
+    "gm2",
+    "eb2"
+   ],
+   "what": [
+    "A committee appointed by the Supreme Court said that height alone is not a sound scientific basis for identifying the hills. It proposed a method that draws on several disciplines.",
+    "The earlier definition covered landforms at least 100 metres above their surroundings. The panel is led by the head of the Indian Council of Forestry Research and Education."
+   ],
+   "facts": [
+    "States: Gujarat, Rajasthan, Haryana and Delhi.",
+    "Highest peak: Guru Shikhar, Mount Abu.",
+    "Services: groundwater recharge and a barrier to desert spread.",
+    "Area under the new method: 2,31,296 sq km."
+   ],
+   "p1": "For a wider definition",
+   "p2": "Practical concerns",
+   "pro": "Low hills, slopes and gaps also hold water and link habitats. A height test would leave most of the system open to mining.",
+   "con": "A very large area needs clear maps, staff and coordination between states. Mining jobs and legal construction also need certainty.",
+   "m": "Why is the scientific definition of a landscape important for its legal protection? Discuss with reference to the Aravallis. (250 words)",
+   "mp": [
+    "Locate the range and list its ecological roles.",
+    "Explain the 100-metre test and the panel’s objection.",
+    "Link definition to mining control and land use.",
+    "Raise livelihoods and enforcement.",
+    "Suggest public maps, no-go zones and joint state action."
+   ],
+   "src": [
+    [
+     "ThePrint: what the panel proposed",
+     "https://theprint.in/feature/aravalli-panel-new-conservation-plan/3115754/"
+    ],
+    [
+     "The Tribune: editorial",
+     "https://www.tribuneindia.com/news/editorials/aravalli-reprieve-sc-panel-favours-ecological-protection"
+    ]
+   ],
+   "on": "2026-12-02"
+  },
+  {
+   "id": "cop31",
+   "h": "COP31 ends in Antalya without a final agreement",
+   "sum": "Countries split over fossil fuels and climate finance.",
+   "t": [
+    "climate",
+    "world"
+   ],
+   "q": [
+    "ec1",
+    "ec2"
+   ],
+   "what": [
+    "The UN climate summit in Türkiye ran two days over but could not agree on its main text. The disputes were over stronger wording on moving away from fossil fuels and new, measurable finance pledges.",
+    "India said it had worked with the BASIC and LMDC groups for an outcome based on equity, finance and adaptation, and that it regretted the lack of consensus."
+   ],
+   "facts": [
+    "UNFCCC: the 1992 convention under which COPs meet. Decisions rest on consensus.",
+    "CBDR-RC: common but differentiated responsibilities and respective capabilities.",
+    "BASIC: Brazil, South Africa, India and China.",
+    "UNEP: current policies could mean 2.8°C of warming this century."
+   ],
+   "p1": "The developing-country view",
+   "p2": "The case for faster cuts",
+   "pro": "Rich countries caused most past emissions. Asking others to act faster without reliable finance goes against equity.",
+   "con": "Climate damage falls hardest on poorer countries. Waiting for a perfect finance deal may cost them more than an early transition.",
+   "m": "Does the failure to reach consensus at COP31 call for reform of global climate negotiations? Critically examine. (250 words)",
+   "mp": [
+    "State the outcome and the two main disputes.",
+    "Explain equity and CBDR-RC.",
+    "Weigh consensus as protection against consensus as veto.",
+    "Note action outside the COP, such as the International Solar Alliance.",
+    "Suggest voting reform, finance tracking and smaller coalitions."
+   ],
+   "src": [
+    [
+     "Deccan Herald (PTI): summit report",
+     "https://www.deccanherald.com/environment/cop31-ends-without-climate-pact-bhupender-yadav-says-india-engaged-till-the-end-4227912"
+    ]
+   ],
+   "on": "2026-11-22"
+  },
+  {
+   "id": "sarnath",
+   "h": "Sarnath becomes India’s 45th World Heritage Site",
+   "sum": "UNESCO also recognised henna traditions as intangible heritage in 2026.",
+   "t": [
+    "culture"
+   ],
+   "q": [
+    "hc1"
+   ],
+   "what": [
+    "UNESCO’s World Heritage Committee added the Ancient Buddhist Site of Sarnath, including Chaukhandi Stupa, at its session in Busan, South Korea.",
+    "The Culture Ministry’s year-end review also lists the recognition of henna traditions and the digitisation of more than 12 lakh manuscripts under the Gyan Bharatam Mission."
+   ],
+   "facts": [
+    "Sarnath: the Buddha’s first sermon, Dhamek Stupa and the Ashokan lion capital.",
+    "World Heritage covers places. Intangible Heritage covers living practices, under a separate 2003 convention.",
+    "Gyan Bharatam Mission: a national survey and digitisation of manuscripts."
+   ],
+   "p1": "What recognition brings",
+   "p2": "What it can cost",
+   "pro": "Listing draws attention, funds and conservation skills, and strengthens India’s cultural ties with Buddhist countries.",
+   "con": "More visitors can crowd the site and push out local people. A listing does not protect a site without steady upkeep.",
+   "m": "UNESCO recognition is the start of heritage conservation, not its end. Comment with Indian examples. (150 words)",
+   "mp": [
+    "Mention Sarnath’s listing in 2026.",
+    "Give the gains in tourism, funds and diplomacy.",
+    "Discuss crowding, encroachment and local livelihoods.",
+    "Close with community-led management plans."
+   ],
+   "src": [
+    [
+     "DD News: Culture Ministry review",
+     "https://ddnews.gov.in/en/sarnath-becomes-indias-45th-unesco-world-heritage-site-henna-traditions-get-global-recognition/"
+    ]
+   ],
+   "on": "2026-07"
+  },
+  {
+   "id": "governor",
+   "h": "Courts cannot set deadlines for Governors on Bills",
+   "sum": "The Supreme Court’s advisory opinion also rejected “deemed assent”.",
+   "t": [
+    "executive",
+    "judiciary"
+   ],
+   "q": [
+    "e2",
+    "j2"
+   ],
+   "what": [
+    "A five-judge bench answered a Presidential Reference on how Governors and the President deal with Bills passed by state legislatures. It said courts cannot prescribe timelines under Articles 200 and 201, or treat a Bill as approved because time has passed.",
+    "The reference followed an April 2025 judgment in a Tamil Nadu case that had set time limits. The Court left a narrow opening: it can give a limited direction to act when a delay is prolonged and unexplained."
+   ],
+   "facts": [
+    "Article 200: assent by the Governor. Article 201: Bills reserved for the President.",
+    "Article 143: the President’s power to consult the Supreme Court.",
+    "Article 142: the Court’s power to do complete justice; it cannot be used to supply assent."
+   ],
+   "pro": "The Constitution gives assent to the Governor and President. Judges who supply it, or add deadlines to the text, take over an executive function.",
+   "con": "An unelected Governor can stall an elected legislature through silence. Without a fixed limit, states must litigate each long delay.",
+   "m": "“The Governor’s power over Bills must be exercised in a way that respects the elected legislature.” Discuss with reference to Article 200. (250 words)",
+   "mp": [
+    "Open with Article 200 and the choices it gives.",
+    "Explain the 2025 opinion: no timelines, no deemed assent, limited review of long delay.",
+    "Weigh separation of powers against state autonomy.",
+    "Bring in the Sarkaria and Punchhi Commissions on the Governor’s role.",
+    "Close with agreed conventions or an amendment setting a reasonable period."
+   ],
+   "src": [
+    [
+     "Supreme Court Observer: judgment summary",
+     "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
+    ],
+    [
+     "Supreme Court: full opinion (PDF)",
+     "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf"
+    ]
+   ],
+   "old": 1,
+   "p1": "In support of the ruling",
+   "p2": "Concerns and counterpoints",
+   "on": "2025-11-20"
+  },
+  {
+   "id": "subclass",
+   "h": "States may sub-classify Scheduled Castes for reservation",
+   "sum": "A seven-judge bench overruled its 2004 position by 6 to 1.",
+   "t": [
+    "rights",
+    "federal"
+   ],
+   "q": [
+    "r1"
+   ],
+   "what": [
+    "In State of Punjab v. Davinder Singh, the Supreme Court held that states can create sub-groups within the Scheduled Castes so that the most disadvantaged receive a fairer share of reservation.",
+    "This overruled E. V. Chinnaiah (2004), which had treated the Scheduled Castes as one group that states could not divide."
+   ],
+   "facts": [
+    "Article 341: the President notifies the Scheduled Castes list; only Parliament can add or remove castes.",
+    "Article 14: equality permits reasonable classification.",
+    "Articles 15(4) and 16(4): enabling provisions for reservation."
+   ],
+   "pro": "Disadvantage is uneven within the Scheduled Castes. Sub-groups can bring benefits to communities that have gained little so far.",
+   "con": "The dissent saw sub-classification as interfering with the Presidential list. Weak data could also let politics decide which groups gain.",
+   "m": "Does sub-classification within the Scheduled Castes deepen equality or weaken a shared protection? Examine. (250 words)",
+   "mp": [
+    "Define substantive equality in one line.",
+    "Set out the change from Chinnaiah to Davinder Singh.",
+    "Explain why Article 341 was at the centre of the dispute.",
+    "Discuss data, political misuse and fair representation.",
+    "Close with evidence-based criteria and periodic review."
+   ],
+   "src": [
+    [
+     "Supreme Court Observer: case background",
+     "https://www.scobserver.in/cases/punjab-davinder-singh-validity-of-sub-classification-within-reserved-categories-case-background/"
+    ]
+   ],
+   "old": 1,
+   "p1": "In support of the ruling",
+   "p2": "Concerns and counterpoints",
+   "on": "2024-08-01"
+  },
+  {
+   "id": "bonds",
+   "h": "Electoral bonds struck down over voters’ right to know",
+   "sum": "Anonymous political funding failed the test of Article 19(1)(a).",
+   "t": [
+    "bodies",
+    "rights"
+   ],
+   "q": [
+    "b3",
+    "r1"
+   ],
+   "what": [
+    "A five-judge bench unanimously struck down the 2018 Electoral Bond Scheme. It found that hiding donors from voters violated the right to information that flows from free speech.",
+    "The State Bank of India was told to stop issuing bonds and give details to the Election Commission for publication. The Court also struck down the change allowing unlimited company donations."
+   ],
+   "facts": [
+    "Article 19(1)(a): source of the voter’s right to information.",
+    "Article 19(2): the permitted grounds for restricting speech; curbing black money is not among them.",
+    "Article 324: superintendence of elections by the Election Commission."
+   ],
+   "pro": "Voters can judge possible favours only if they know who funds a party. Large donors often gain access that ordinary voters lack.",
+   "con": "The government argued that bonds moved donations into banking channels and that anonymity shielded donors from retaliation.",
+   "m": "Transparency in political funding is essential to free and fair elections. Discuss in light of the electoral bonds judgment. (250 words)",
+   "mp": [
+    "Link funding to an informed vote.",
+    "State the holding and its basis in Article 19(1)(a).",
+    "Weigh donor privacy against the public’s right to know.",
+    "Note that cash and other opaque routes remain a problem.",
+    "Close with disclosure, spending limits and audit reforms."
+   ],
+   "src": [
+    [
+     "Supreme Court Observer: judgment summary",
+     "https://www.scobserver.in/reports/electoral-bonds-constitution-bench-judgement-summary/"
+    ]
+   ],
+   "old": 1,
+   "p1": "In support of the ruling",
+   "p2": "Concerns and counterpoints",
+   "on": "2024-02-15"
+  }
+ ],
+ "questions": [],
+ "articles": [
+  {
+   "id": "r-dh-rbi",
+   "s": "eco",
+   "n": "rbi",
+   "p": "Deccan Herald",
+   "k": "Editorial",
+   "h": "RBI repo rate hiked by 50 bps to 6% amid rising inflation",
+   "u": "https://www.deccanherald.com/opinion/editorial/fighting-inflation-banking-on-growth-4244500",
+   "g": "A short, clear account of why the RBI acted: inflation has spread beyond food while growth stays strong. It also names who will feel the cost.",
+   "a": [
+    "What does the RBI mean by “calibrated tightening”?",
+    "Which groups lose when rates rise?"
+   ],
+   "on": "2026-12-07"
+  },
+  {
+   "id": "r-tr-rbi",
+   "s": "eco",
+   "n": "rbi",
+   "p": "The Tribune",
+   "k": "Editorial",
+   "part": 1,
+   "h": "Inflation squeeze: Rate hikes alone cannot tame rising prices",
+   "u": "https://www.tribuneindia.com/news/editorials/inflation-squeeze-rate-hikes-alone-cannot-tame-rising-prices",
+   "g": "Read this straight after the Deccan Herald editorial. It accepts the RBI’s worry but questions how much a rate rise can achieve.",
+   "a": [
+    "How do the two editorials differ?",
+    "Which supply-side steps would you add?"
+   ],
+   "on": "2026-12-07"
+  },
+  {
+   "id": "r-tp-rbi",
+   "s": "eco",
+   "n": "rbi",
+   "p": "ThePrint",
+   "k": "Analysis",
+   "h": "RBI’s repo hike to combat inflation was not hawkish, but overdue",
+   "u": "https://theprint.in/economy/why-rbi-repo-rate-hike-to-combat-inflation-was-not-hawkish-but-overdue-economy-can-take-it-right-now/3117881/",
+   "g": "Uses the real interest rate to argue that policy had been loosening through 2026 even without a cut. Good for turning a concept into an argument.",
+   "a": [
+    "Work out the real rate for January and October.",
+    "Why can policy loosen when the repo rate has not been cut?"
+   ],
+   "on": "2026-12-04"
+  },
+  {
+   "id": "r-tr-del",
+   "s": "pol",
+   "n": "seats",
+   "p": "The Tribune",
+   "k": "Comment",
+   "part": 1,
+   "h": "What the delimitation debate is really about",
+   "u": "https://www.tribuneindia.com/news/comment/what-the-delimitation-debate-is-really-about/",
+   "g": "Written on the day the bill reached Parliament. It sets out what the government says the change is for and what the Opposition suspects.",
+   "a": [
+    "What is each side’s strongest point?",
+    "What changed between this article and the final law?"
+   ],
+   "on": "2026-11-30"
+  },
+  {
+   "id": "r-wi-del",
+   "s": "pol",
+   "n": "seats",
+   "p": "The Wire",
+   "k": "Opinion",
+   "h": "India’s Next Delimitation Must Protect Federal Fairness, Not Just Follow the Numbers",
+   "u": "https://thewire.in/politics/indias-next-delimitation-must-protect-federal-fairness-not-just-follow-the-numbers",
+   "g": "Explains why seats were frozen in 1976 and argues for balancing equal votes with fairness to states. It came before the new law, so use it for principles.",
+   "a": [
+    "Why does the writer call the freeze a constitutional understanding?",
+    "Does the 107th Amendment answer this concern?"
+   ],
+   "on": "2026-08-15"
+  },
+  {
+   "id": "r-prs-del",
+   "s": "pol",
+   "n": "seats",
+   "p": "PRS Legislative Research",
+   "k": "Bill analysis",
+   "h": "The Constitution (132nd Amendment) Bill, 2026",
+   "u": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026",
+   "g": "Not a newspaper, but the best neutral source here. It gives the history, each provision and the open issues in one place.",
+   "a": [
+    "List the Articles that the bill touches.",
+    "Who sits on the Delimitation Commission?"
+   ],
+   "on": "2026-12"
+  },
+  {
+   "id": "r-sco-eci",
+   "s": "pol",
+   "n": "eci",
+   "p": "Supreme Court Observer",
+   "k": "Case report",
+   "h": "ECI Appointments Act, 2023: SC constitutes five-judge Bench to hear challenge",
+   "u": "https://www.scobserver.in/reports/eci-appointments-act-2023-sc-constitutes-five-judge-bench-to-hear-challenge/",
+   "g": "Shows how two judges reached different views on the same question, which is useful for writing balanced answers.",
+   "a": [
+    "Summarise each judge’s view in one line.",
+    "What did Anoop Baranwal decide?"
+   ],
+   "on": "2026-12-05"
+  },
+  {
+   "id": "r-tr-ara",
+   "s": "env",
+   "n": "aravalli",
+   "p": "The Tribune",
+   "k": "Editorial",
+   "part": 1,
+   "h": "Aravalli reprieve: SC panel favours ecological protection",
+   "u": "https://www.tribuneindia.com/news/editorials/aravalli-reprieve-sc-panel-favours-ecological-protection",
+   "g": "A firm editorial view that a hill’s value does not depend on its height. Note how it uses one strong number to support the claim.",
+   "a": [
+    "Which figure carries the argument?",
+    "What would a mining company say in reply?"
+   ],
+   "on": "2026-12-04"
+  },
+  {
+   "id": "r-tp-ara",
+   "s": "env",
+   "n": "aravalli",
+   "p": "ThePrint",
+   "k": "Report",
+   "part": 1,
+   "h": "Aravalli panel rejects 100-m conservation plan. Proposes new formula",
+   "u": "https://theprint.in/feature/aravalli-panel-new-conservation-plan/3115754/",
+   "g": "The facts behind the editorial: who sat on the panel, what it rejected and how much land the new method covers.",
+   "a": [
+    "Compare the two areas in sq km.",
+    "Why does the panel want several disciplines involved?"
+   ],
+   "on": "2026-12-02"
+  },
+  {
+   "id": "r-dh-cop",
+   "s": "env",
+   "n": "cop31",
+   "p": "Deccan Herald (PTI)",
+   "k": "Report",
+   "h": "COP31 ends without climate pact, Bhupender Yadav says India engaged till the end",
+   "u": "https://www.deccanherald.com/environment/cop31-ends-without-climate-pact-bhupender-yadav-says-india-engaged-till-the-end-4227912",
+   "g": "Covers the two disputes that sank the talks and India’s stated position. Useful quotes and figures for a climate answer.",
+   "a": [
+    "What were the two sticking points?",
+    "How does India justify its position?"
+   ],
+   "on": "2026-11-23"
+  },
+  {
+   "id": "r-dip-us",
+   "s": "int",
+   "n": "ustrade",
+   "p": "The Diplomat",
+   "k": "Analysis",
+   "h": "Agreed, Not Settled: Decoding the India-US Interim Bilateral Trade Agreement",
+   "u": "https://thediplomat.com/2026/12/agreed-not-settled-decoding-the-india-us-interim-bilateral-trade-agreement/",
+   "g": "Separates what has been agreed from what is only claimed. It is packed with numbers, so note three and leave the rest.",
+   "a": [
+    "Which steps remain before the deal takes effect?",
+    "Who gains and who does not?"
+   ],
+   "on": "2026-12-16"
+  },
+  {
+   "id": "r-tp-brics",
+   "s": "int",
+   "p": "ThePrint",
+   "k": "Opinion",
+   "h": "BRICS is growing because members are hedging, not converging",
+   "u": "https://theprint.in/opinion/brics-summit-new-world-order-india/3040162/",
+   "g": "Traces the group from an economist’s acronym to a summit in Delhi, and argues that members join to spread their risks.",
+   "a": [
+    "What is the difference between hedging and alliance?",
+    "How does BRICS fit India’s multi-alignment?"
+   ],
+   "on": "2026-09-11"
+  },
+  {
+   "id": "r-dh-space",
+   "s": "sci",
+   "n": "space",
+   "p": "Deccan Herald",
+   "k": "Year review",
+   "h": "Yearender 2026: ISRO and Indian private space sector push new frontiers",
+   "u": "https://www.deccanherald.com/science/space/yearender-2026-isro-indian-private-space-sector-push-new-frontiers-4264936",
+   "g": "A single article covering the year’s launches, private missions and science results. Turn it into a one-page table.",
+   "a": [
+    "List each mission with its orbit and purpose.",
+    "What role does IN-SPACe play?"
+   ],
+   "on": "2026-12-23"
+  },
+  {
+   "id": "r-dd-quantum",
+   "s": "sci",
+   "p": "DD News",
+   "k": "Report",
+   "h": "India achieves 1,000-km quantum communication milestone",
+   "u": "https://ddnews.gov.in/en/india-achieves-1000-km-quantum-communication-milestone-under-national-quantum-mission-jitendra-singh/",
+   "g": "Explains the National Quantum Mission through one result: a secure network that shares encryption keys. It is a government source, so expect no criticism.",
+   "a": [
+    "What is quantum key distribution?",
+    "What is the mission’s eight-year target?"
+   ],
+   "on": "2026-04-08"
+  },
+  {
+   "id": "r-dd-culture",
+   "s": "his",
+   "n": "sarnath",
+   "p": "DD News",
+   "k": "Report",
+   "h": "Sarnath becomes India’s 45th UNESCO World Heritage Site; Henna traditions get global recognition",
+   "u": "https://ddnews.gov.in/en/sarnath-becomes-indias-45th-unesco-world-heritage-site-henna-traditions-get-global-recognition/",
+   "g": "A round-up of the Culture Ministry’s year. The best source here for likely art and culture questions.",
+   "a": [
+    "Which missions and portals are named?",
+    "How do tangible and intangible heritage differ?"
+   ],
+   "on": "2026-12-18"
+  }
+ ]
+}
