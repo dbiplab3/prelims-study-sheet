@@ -528,6 +528,152 @@
      "https://www.eeas.europa.eu/delegations/malawi/eu-and-india-conclude-landmark-free-trade-agreement_en"
     ]
    ]
+  },
+  {
+   "id": "gst-bills",
+   "on": "2026-12-21",
+   "h": "Three bills propose to end arrest powers under GST",
+   "sum": "The amendments, introduced in the Lok Sabha, would also raise the threshold for prosecution and ease compliance.",
+   "t": [
+    "money"
+   ],
+   "q": [
+    "n-gst-1",
+    "n-gst-2",
+    "f3"
+   ],
+   "what": [
+    "On 21 December the Finance Minister introduced bills in the Lok Sabha to amend the Central, Integrated and Union Territory GST Acts. They give effect to changes that need legislation, as recommended by the GST Council at its 57th meeting on 8 October.",
+    "The central bill would remove the officers’ power of arrest, soften punishments and change rules on refunds, input tax credit and registration. The bills were still proposals when checked on 23 December."
+   ],
+   "facts": [
+    "The bill would omit Section 69 of the CGST Act, 2017, which gives the power of arrest.",
+    "The tax amount above which an offence can lead to jail would rise from ₹1 crore to ₹5 crore.",
+    "No notice would be issued where the tax amount is below ₹10,000.",
+    "Provisional refunds of 90% would extend to claims arising from an inverted duty structure.",
+    "The central bill is to take effect on 1 April 2027, if enacted."
+   ],
+   "p1": "The case for the changes",
+   "p2": "Points to watch",
+   "pro": "Honest mistakes would be less likely to bring criminal action. Small demands would be dropped, and faster refunds would free up working capital. The Tribune’s editorial welcomes this as a move towards trust-based taxation.",
+   "con": "Without arrest powers and with a higher threshold, deterrence against fake invoicing has to rest more on prosecution, penalties and data checks. Several reliefs depend on conditions that rules will set later.",
+   "m": "Tax compliance depends on trust as much as on deterrence. Discuss in the light of the proposed GST amendments of 2026. (250 words)",
+   "mp": [
+    "State the status: introduced, not yet law.",
+    "Explain the changes to arrest, prosecution and notices.",
+    "Show the gains for small taxpayers and working capital.",
+    "Weigh the risk of fraud through fake invoices.",
+    "Suggest data matching, audits and clear rules."
+   ],
+   "src": [
+    [
+     "PRS: the Central GST (Amendment) Bill",
+     "https://prsindia.org/billtrack/the-central-goods-and-services-tax-amendment-bill-2026"
+    ],
+    [
+     "The Tribune: the three bills",
+     "https://www.tribuneindia.com/news/business-tax-predictability/sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha-to-simplify-compliance-reduce-disputes"
+    ],
+    [
+     "ThePrint: key changes",
+     "https://theprint.in/india/sitharaman-introduces-3-gst-amendment-bills-in-ls/3132419/"
+    ]
+   ]
+  },
+  {
+   "id": "antidoping",
+   "on": "2026-12-21",
+   "h": "Anti-doping bill seeks jail terms for suppliers of banned substances",
+   "sum": "The amendment, introduced in the Rajya Sabha, targets trafficking and supply rather than a positive test alone.",
+   "t": [
+    "bodies",
+    "biology"
+   ],
+   "q": [
+    "n-dope-1"
+   ],
+   "what": [
+    "The National Anti-Doping (Amendment) Bill, 2026 was introduced in the Rajya Sabha on 21 December. It amends the 2022 Act to match the World Anti-Doping Code of 2027, which takes effect on 1 January.",
+    "It adds criminal offences such as trafficking, selling, prescribing or giving banned substances to athletes. The House took it up on 23 December. It needs the approval of both Houses and the President’s assent to become law."
+   ],
+   "facts": [
+    "The basic offence carries up to 5 years in prison, a fine of up to ₹2 lakh, or both.",
+    "The maximum rises to 10 years and ₹5 lakh in cases involving minors, commercial activity or organised crime.",
+    "The offences would be cognisable and non-bailable.",
+    "Courts could act only on a complaint from the National Anti-Doping Agency or an authorised officer.",
+    "Treatment under a Therapeutic Use Exemption and urgent treatment by a registered doctor are exempt."
+   ],
+   "p1": "The case for the bill",
+   "p2": "Concerns raised",
+   "pro": "Sporting bans reach the athlete but often not the supplier. Criminal penalties aim at the networks behind doping, while a positive test by itself is not made a crime.",
+   "con": "A Congress member told the Rajya Sabha that the bill needs a clear penalty for leaking an informant’s identity, protection against retaliation, and a sharper line between traffickers and genuine doctors or coaches.",
+   "m": "Should doping in sport be dealt with by criminal law? Examine with reference to the 2026 amendment bill. (150 words)",
+   "mp": [
+    "Separate sporting sanctions from criminal offences.",
+    "Explain the focus on suppliers and organised networks.",
+    "Note the added protection needed for minors.",
+    "Weigh risks to doctors, coaches and informants.",
+    "Suggest education, testing and safeguards."
+   ],
+   "src": [
+    [
+     "PRS: the Anti-Doping (Amendment) Bill",
+     "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026"
+    ],
+    [
+     "DD News: the bill in the Rajya Sabha",
+     "https://ddnews.gov.in/en/rajya-sabha-to-take-up-anti-doping-bill-proposing-jail-terms-for-suppliers/"
+    ],
+    [
+     "ThePrint: concerns raised in the House",
+     "https://theprint.in/india/we-dont-want-sports-chori-congress-mp-flags-loopholes-in-anti-doping-bill/3134768/"
+    ]
+   ]
+  },
+  {
+   "id": "toll",
+   "on": "2026-12-18",
+   "h": "Supreme Court upholds reduced toll on an unfinished highway",
+   "sum": "The Court let stand an order limiting the toll to 20% until the road under construction is complete.",
+   "t": [
+    "rights",
+    "judiciary"
+   ],
+   "q": [
+    "n-toll-1"
+   ],
+   "what": [
+    "In National Highways Authority of India v Sugandha Sawhney, decided on 18 December, the Supreme Court dismissed the authority’s appeal. The High Court had allowed only 20% of the toll on a stretch still under construction, until an independent surveyor certified completion.",
+    "Supreme Court Observer reports the Court’s view that an excessive toll, or a toll on an incomplete road, can be challenged as a restriction on the right to move freely under Article 19(1)(d)."
+   ],
+   "facts": [
+    "Article 19(1)(d) gives citizens the right to move freely throughout the territory of India.",
+    "A toll is meant to recover the cost of building, maintaining and using a road.",
+    "The Tribune reports that the Court also held the National Highways Authority to be “State” under Article 12.",
+    "The case concerned toll plazas in Jammu and Kashmir, including Lakhanpur and Bann."
+   ],
+   "p1": "What the ruling protects",
+   "p2": "The other side",
+   "pro": "Road users should not pay in full for a service they do not get. A link with Fundamental Rights lets courts test whether a fee is fair, and pushes agencies to finish work on time.",
+   "con": "Toll pays for highways and often repays private investment. Frequent court limits on collection could affect project finance, and judges may be poorly placed to decide the right price.",
+   "m": "Public authorities that charge for a service must also deliver it. Discuss with reference to highway tolls and Articles 12 and 19. (150 words)",
+   "mp": [
+    "State the facts and the 20% limit.",
+    "Link toll with free movement under Article 19(1)(d).",
+    "Explain why Article 12 status matters.",
+    "Consider the effect on infrastructure finance.",
+    "Suggest service standards and automatic toll reduction."
+   ],
+   "src": [
+    [
+     "Supreme Court Observer: weekly judgments",
+     "https://www.scobserver.in/journal/sco-lr-2026-volume-12-issue-3/"
+    ],
+    [
+     "The Tribune: editorial on the ruling",
+     "https://www.tribuneindia.com/news/editorials/toll-collection-highway-profits-must-take-a-back-seat"
+    ]
+   ]
   }
  ],
  "questions": [
@@ -562,6 +708,74 @@
    "a": 2,
    "w": "Three names cause confusion. The Council of the European Union brings together national ministers, the European Council brings together heads of state or government, and the Council of Europe is a separate human rights body.",
    "r": "Treaty on the Functioning of the EU, Article 218"
+  },
+  {
+   "id": "n-gst-1",
+   "t": "money",
+   "z": "scope",
+   "y": "Statements",
+   "q": "Consider these statements about the power to make GST laws.",
+   "s": [
+    "Both Parliament and State legislatures can make laws on GST levied within a State.",
+    "Only Parliament can make laws on GST where the supply takes place in the course of inter-State trade."
+   ],
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "Article 246A(1) gives the power to both Parliament and the States. Article 246A(2) reserves inter-State supplies to Parliament, subject to the special timing rule for petroleum products.",
+   "r": "Constitution of India, Article 246A"
+  },
+  {
+   "id": "n-gst-2",
+   "t": "money",
+   "z": "extreme",
+   "y": "Direct",
+   "q": "According to the Supreme Court in Mohit Minerals (2022), what is the effect of the GST Council’s recommendations on Parliament and State legislatures?",
+   "o": [
+    "They have persuasive value and are not binding on the legislatures",
+    "They bind Parliament but not the State legislatures",
+    "They bind both unless the President disapproves them",
+    "They bind both once passed by a three-fourths weighted majority"
+   ],
+   "a": 0,
+   "w": "The Court held that Parliament and the States have simultaneous power to legislate on GST, so the Council’s recommendations carry persuasive value.",
+   "r": "Union of India v Mohit Minerals (2022); Articles 246A and 279A"
+  },
+  {
+   "id": "n-toll-1",
+   "t": "rights",
+   "z": "swap",
+   "y": "Direct",
+   "q": "On which grounds does Article 19(5) allow reasonable restrictions on the right to move freely throughout India?",
+   "o": [
+    "Security of the State and public order",
+    "Interests of the general public or protection of any Scheduled Tribe",
+    "Sovereignty and integrity of India only",
+    "Public order, decency or morality"
+   ],
+   "a": 1,
+   "w": "Article 19(5) covers the rights in clauses (d) and (e). The other options borrow grounds that apply to speech, assembly or association.",
+   "r": "Constitution of India, Article 19(5)"
+  },
+  {
+   "id": "n-dope-1",
+   "t": "agencies",
+   "z": "near",
+   "y": "Direct",
+   "q": "Which organisation adopted the International Convention against Doping in Sport in 2005?",
+   "o": [
+    "World Anti-Doping Agency",
+    "International Olympic Committee",
+    "World Health Organization",
+    "UNESCO"
+   ],
+   "a": 3,
+   "w": "UNESCO adopted the Convention, which lets governments commit to the principles of the World Anti-Doping Code. The World Anti-Doping Agency maintains the Code itself.",
+   "r": "UNESCO International Convention against Doping in Sport"
   }
  ],
  "articles": [
@@ -791,6 +1005,52 @@
     "How do tangible and intangible heritage differ?"
    ],
    "on": "2026-12-18"
+  },
+  {
+   "id": "r-tr-gst",
+   "s": "eco",
+   "n": "gst-bills",
+   "p": "The Tribune",
+   "k": "Editorial",
+   "h": "GST reforms: A shift towards a trust-based tax regime",
+   "u": "https://www.tribuneindia.com/news/editorials/gst-reforms-a-shift-towards-a-trust-based-tax-regime",
+   "g": "A short case for the changes, useful for the argument in favour.",
+   "a": [
+    "Which problems are the bills meant to solve?",
+    "What could go wrong once arrest powers are removed?"
+   ],
+   "on": "2026-12-23"
+  },
+  {
+   "id": "r-prs-dope",
+   "s": "pol",
+   "n": "antidoping",
+   "p": "PRS Legislative Research",
+   "k": "Report",
+   "h": "The National Anti-Doping (Amendment) Bill, 2026",
+   "u": "https://prsindia.org/billtrack/the-national-anti-doping-amendment-bill-2026",
+   "g": "A neutral summary of the offences, penalties and safeguards in the bill.",
+   "a": [
+    "Which acts become criminal offences?",
+    "Who can set a prosecution in motion?"
+   ],
+   "on": "2026-12-21"
+  },
+  {
+   "id": "r-tr-toll",
+   "s": "pol",
+   "n": "toll",
+   "p": "The Tribune",
+   "k": "Editorial",
+   "h": "Toll collection: Highway profits must take a back seat",
+   "u": "https://www.tribuneindia.com/news/editorials/toll-collection-highway-profits-must-take-a-back-seat",
+   "g": "Connects the toll ruling with the welfare duties of a public authority.",
+   "a": [
+    "Why does it matter that the authority is “State”?",
+    "When should a road user pay less?"
+   ],
+   "on": "2026-12-21",
+   "part": 1
   }
  ]
 }
