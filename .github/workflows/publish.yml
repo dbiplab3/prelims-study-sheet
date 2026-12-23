@@ -1,0 +1,66 @@
+# main: check the site and publish it to GitHub Pages.
+# claude/news-*: check the daily agent's update, merge it into main, then publish.
+name: Publish site
+on:
+  push:
+    branches: [main, 'claude/news-*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  merge-news:
+    if: startsWith(github.ref_name, 'claude/news-')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    env:
+      BRANCH: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Allow changes to news.json only
+        run: |
+          changed=$(git diff --name-only "origin/main...origin/$BRANCH")
+          echo "$changed"
+          test "$changed" = "news.json"
+      - name: Merge, then check with the rules on main
+        run: |
+          cp news.json /tmp/old.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-ff -m "News update from $BRANCH" "origin/$BRANCH"
+          python3 check.py /tmp/old.json
+      - name: Save and publish
+        run: |
+          git push origin main
+          git push origin --delete "$BRANCH"
+          gh workflow run publish.yml --ref main --repo "$GITHUB_REPOSITORY"
+
+  publish:
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check.py
+      - run: mkdir _site && cp index.html polity.js more.js deep.js app.js news.json _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploy
+        uses: actions/deploy-pages@v4
