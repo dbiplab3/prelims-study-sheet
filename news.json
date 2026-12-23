@@ -477,9 +477,93 @@
    "p1": "In support of the ruling",
    "p2": "Concerns and counterpoints",
    "on": "2024-02-15"
+  },
+  {
+   "id": "india-eu-fta",
+   "on": "2026-12-16",
+   "h": "India and the EU sign their free trade agreement",
+   "sum": "The pact was signed in Brussels after talks that began in 2007. It is not in force yet.",
+   "t": [
+    "trade",
+    "world"
+   ],
+   "q": [
+    "n-eu-1",
+    "n-eu-2",
+    "et3"
+   ],
+   "what": [
+    "Commerce Minister Piyush Goyal and EU Trade Commissioner Maroš Šefčovič signed the agreement in Brussels on 16 December, with Prime Minister Modi and the EU’s leaders present. Negotiations opened in 2007, stopped in 2013, restarted in 2022 and ended in January 2026.",
+    "The European Parliament must still give its consent, the Council must adopt a decision to conclude the deal, and India must ratify it. The Latin Times, citing EFE, reports that Brussels is working towards May 2027."
+   ],
+   "facts": [
+    "India says 90.7% of its exports by value will enter the EU duty-free from the first day.",
+    "The EU says India will cut or remove tariffs on 96.6% of EU goods exports by value.",
+    "India says dairy, cereals, poultry and soymeal are protected. The EU has shielded beef, sugar, rice and chicken.",
+    "Signing is not entry into force: approvals on both sides come first."
+   ],
+   "p1": "The case for the deal",
+   "p2": "Reasons for caution",
+   "pro": "Labour-intensive exports such as clothing, leather and jewellery gain duty-free access to a very large market. The deal also opens many EU service sectors and spreads India’s trade risk.",
+   "con": "Lower duties on European cars, wine and machinery bring tougher competition at home. Exporters must still meet strict EU health and safety rules, and gains depend on how quickly the deal is approved and used.",
+   "m": "Free trade agreements open markets, but domestic competitiveness decides who gains. Discuss with reference to the India–EU agreement. (250 words)",
+   "mp": [
+    "State the status: signed, with approvals pending.",
+    "Set out gains for labour-intensive goods and services.",
+    "Discuss competition in cars, wine and machinery.",
+    "Raise standards, small firms and awareness of the rules.",
+    "Suggest better logistics, testing labs and skills."
+   ],
+   "src": [
+    [
+     "ANI: India’s account of the signing",
+     "https://www.aninews.in/news/business/india-signs-mother-of-all-trade-deals-with-eu-seals-3-trade-agreements-in-four-days-piyush-goyal20261216234359/"
+    ],
+    [
+     "Latin Times: terms and next steps",
+     "https://www.latintimes.com/eu-india-free-trade-agreement-signed-602990"
+    ],
+    [
+     "EU External Action Service: January summary",
+     "https://www.eeas.europa.eu/delegations/malawi/eu-and-india-conclude-landmark-free-trade-agreement_en"
+    ]
+   ]
   }
  ],
- "questions": [],
+ "questions": [
+  {
+   "id": "n-eu-1",
+   "t": "trade",
+   "z": "near",
+   "y": "Direct",
+   "q": "How does a free trade area differ from a customs union?",
+   "o": [
+    "Its members share one currency",
+    "Its members must set one common external tariff",
+    "Its members let workers move freely",
+    "Each member keeps its own tariffs on goods from outside countries"
+   ],
+   "a": 3,
+   "w": "A customs union adds a common external tariff. Because members of a free trade area keep different outside tariffs, they need rules of origin to show where goods were made.",
+   "r": "GATT, Article XXIV"
+  },
+  {
+   "id": "n-eu-2",
+   "t": "agencies",
+   "z": "near",
+   "y": "Direct",
+   "q": "After the European Parliament consents to a trade agreement, which body adopts the decision to conclude it for the EU?",
+   "o": [
+    "The European Council",
+    "The Council of Europe",
+    "The Council of the European Union",
+    "The European Court of Justice"
+   ],
+   "a": 2,
+   "w": "Three names cause confusion. The Council of the European Union brings together national ministers, the European Council brings together heads of state or government, and the Council of Europe is a separate human rights body.",
+   "r": "Treaty on the Functioning of the EU, Article 218"
+  }
+ ],
  "articles": [
   {
    "id": "r-dh-rbi",
