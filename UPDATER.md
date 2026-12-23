@@ -23,6 +23,10 @@ If nothing is worth adding or correcting, change nothing, push nothing, and say 
 - Be fair to both sides. Do not take a political position.
 - Questions must have one defensible answer that will still be right next year. Solve each one again from scratch before you save it.
 - If a site blocks you, use another source. Do not work around the block.
+- The owner allows these sites in the network settings. Limit searches to them, and expect other sites to be blocked. One blocked site does not mean the rest are, so try at least six of these before you give up:
+  - Official: `pib.gov.in`, `rbi.org.in`, `isro.gov.in`, `sci.gov.in`, `ddnews.gov.in`, `newsonair.gov.in`, `un.org`, `wmo.int`, `unesco.org`, `europa.eu`
+  - Research: `prsindia.org`, `scobserver.in`, `downtoearth.org.in`
+  - News: `aninews.in`, `theprint.in`, `deccanherald.com`, `tribuneindia.com`, `thestatesman.com`, `thewire.in`, `thediplomat.com`, `taxguru.in`
 
 ## Writing
 
