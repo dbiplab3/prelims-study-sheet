@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "lead": "seats",
  "stories": [
   {
@@ -582,9 +582,9 @@
   },
   {
    "id": "antidoping",
-   "on": "2026-12-21",
-   "h": "Anti-doping bill seeks jail terms for suppliers of banned substances",
-   "sum": "The amendment, introduced in the Rajya Sabha, targets trafficking and supply rather than a positive test alone.",
+   "on": "2026-12-23",
+   "h": "Rajya Sabha passes anti-doping bill with jail terms for suppliers",
+   "sum": "The amendment, passed by the Rajya Sabha and yet to clear the Lok Sabha, targets trafficking and supply rather than a positive test alone.",
    "t": [
     "bodies",
     "biology"
@@ -594,7 +594,7 @@
    ],
    "what": [
     "The National Anti-Doping (Amendment) Bill, 2026 was introduced in the Rajya Sabha on 21 December. It amends the 2022 Act to match the World Anti-Doping Code of 2027, which takes effect on 1 January.",
-    "It adds criminal offences such as trafficking, selling, prescribing or giving banned substances to athletes. The House took it up on 23 December. It needs the approval of both Houses and the President’s assent to become law."
+    "It adds criminal offences such as trafficking, selling, prescribing or giving banned substances to athletes. The Rajya Sabha passed it on 23 December. It still needs the Lok Sabha’s approval and the President’s assent to become law."
    ],
    "facts": [
     "The basic offence carries up to 5 years in prison, a fine of up to ₹2 lakh, or both.",
@@ -627,6 +627,10 @@
     [
      "ThePrint: concerns raised in the House",
      "https://theprint.in/india/we-dont-want-sports-chori-congress-mp-flags-loopholes-in-anti-doping-bill/3134768/"
+    ],
+    [
+     "The Tribune: Rajya Sabha passage",
+     "https://www.tribuneindia.com/news/sports/rajya-sabha-passes-national-anti-doping-amendment-bill-proposes-jail-term-up-to-10-years-for-offences-involving-minors"
     ]
    ]
   },
@@ -672,6 +676,53 @@
     [
      "The Tribune: editorial on the ruling",
      "https://www.tribuneindia.com/news/editorials/toll-collection-highway-profits-must-take-a-back-seat"
+    ]
+   ]
+  },
+  {
+   "id": "supp-grants",
+   "on": "2026-12-22",
+   "h": "Lok Sabha clears ₹1.10 lakh crore of extra cash spending",
+   "sum": "The first batch of Supplementary Demands for Grants for 2026–27 adds to the Budget, much of it for solar power, fertiliser and food.",
+   "t": [
+    "parliament",
+    "trade"
+   ],
+   "q": [
+    "n-supp-1",
+    "n-supp-2"
+   ],
+   "what": [
+    "On 22 December the Lok Sabha approved the first batch of Supplementary Demands for Grants for 2026–27 and passed the matching Appropriation (No. 4) Bill. The Finance Minister moved the Bill in the Rajya Sabha on 23 December, for it to be considered and returned.",
+    "The gross sum is about ₹1.58 lakh crore. Of this, about ₹1.10 lakh crore is extra cash spending. The rest is matched by savings, higher receipts or recoveries."
+   ],
+   "facts": [
+    "Gross additional spending: ₹1,57,702.19 crore. Net cash outgo: ₹1,10,426.60 crore.",
+    "More than ₹21,700 crore is for fertiliser subsidy and related needs.",
+    "About ₹12,600 crore is for the food subsidy under PM Garib Kalyan Anna Yojana.",
+    "DD News reports about ₹30,000 crore for new and renewable energy, mostly for PM Surya Ghar.",
+    "Article 115 covers supplementary, additional and excess grants."
+   ],
+   "p1": "The government’s case",
+   "p2": "Why it draws questions",
+   "pro": "The Finance Minister said extra demands do not by themselves show poor budgeting, and pointed to a fund of about ₹1 lakh crore for shocks from global supply disruptions.",
+   "con": "Large additions during the year can suggest that the first estimates fell short. Spread over many heads and passed quickly, they may get less detailed scrutiny than the annual Budget.",
+   "m": "Supplementary grants give flexibility but can weaken parliamentary control over spending. Discuss. (150 words)",
+   "mp": [
+    "Explain Article 115 and when such grants are needed.",
+    "Note the Lok Sabha’s vote and the Appropriation Bill.",
+    "Use the December 2026 batch as an example.",
+    "Weigh flexibility against the limits on scrutiny.",
+    "Suggest better estimates and closer review."
+   ],
+   "src": [
+    [
+     "DD News: Lok Sabha approval",
+     "https://ddnews.gov.in/en/lok-sabha-passes-first-batch-of-supplementary-demands-for-grants-for-2026-27-approves-rs-1-57-lakh-crore/"
+    ],
+    [
+     "ThePrint: the Bill in the Rajya Sabha",
+     "https://theprint.in/india/sitharaman-moves-appropriation-bill-in-rs-for-centres-additional-expenditure-of-rs-1-10-lakh-cr/3134403/"
     ]
    ]
   }
@@ -776,6 +827,47 @@
    "a": 3,
    "w": "UNESCO adopted the Convention, which lets governments commit to the principles of the World Anti-Doping Code. The World Anti-Doping Agency maintains the Code itself.",
    "r": "UNESCO International Convention against Doping in Sport"
+  },
+  {
+   "id": "n-supp-1",
+   "t": "parliament",
+   "z": "swap",
+   "y": "Statements",
+   "q": "Which statements about supplementary grants of the Union are correct?",
+   "s": [
+    "They may be sought when the amount authorised for a service in the current year proves insufficient.",
+    "The demands are put to the vote of the Rajya Sabha as well as the Lok Sabha.",
+    "The money can be drawn from the Consolidated Fund of India only after an appropriation law is made."
+   ],
+   "o": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "Statements 1 and 3 follow Articles 115 and 114. Demands for grants are voted only by the Lok Sabha, so statement 2 is wrong.",
+   "r": "Constitution of India, Articles 113 to 115"
+  },
+  {
+   "id": "n-supp-2",
+   "t": "parliament",
+   "z": "infer",
+   "y": "Reasoning",
+   "q": "Consider the two statements about an Appropriation Bill of the Union.",
+   "s": [
+    "The Rajya Sabha cannot reject it.",
+    "It is a Money Bill, as it deals with appropriation of money out of the Consolidated Fund of India."
+   ],
+   "o": [
+    "Both are correct, and 2 explains 1",
+    "Both are correct, but 2 does not explain 1",
+    "1 is correct, but 2 is incorrect",
+    "1 is incorrect, but 2 is correct"
+   ],
+   "a": 0,
+   "w": "Article 110 makes such a Bill a Money Bill. Under Article 109 the Rajya Sabha may only recommend changes, which the Lok Sabha is free to reject.",
+   "r": "Constitution of India, Articles 109, 110 and 114"
   }
  ],
  "articles": [
@@ -1051,6 +1143,21 @@
    ],
    "on": "2026-12-21",
    "part": 1
+  },
+  {
+   "id": "r-dd-supp",
+   "s": "eco",
+   "n": "supp-grants",
+   "p": "DD News",
+   "k": "Report",
+   "h": "Lok Sabha Passes First Batch of Supplementary Demands for Grants for 2026-27, Approves Rs 1.57 Lakh Crore",
+   "u": "https://ddnews.gov.in/en/lok-sabha-passes-first-batch-of-supplementary-demands-for-grants-for-2026-27-approves-rs-1-57-lakh-crore/",
+   "g": "Shows where the extra money goes and how the government defends it.",
+   "a": [
+    "Why is the gross sum larger than the cash outgo?",
+    "Which items come from global price and supply shocks?"
+   ],
+   "on": "2026-12-22"
   }
  ]
 }
