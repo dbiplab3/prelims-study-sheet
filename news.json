@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "lead": "seats",
  "stories": [
   {
@@ -531,9 +531,9 @@
   },
   {
    "id": "gst-bills",
-   "on": "2026-12-21",
-   "h": "Three bills propose to end arrest powers under GST",
-   "sum": "The amendments, introduced in the Lok Sabha, would also raise the threshold for prosecution and ease compliance.",
+   "on": "2026-12-24",
+   "h": "Lok Sabha passes three bills to end arrest powers under GST",
+   "sum": "The amendments, which would also raise the threshold for prosecution, have still to complete the parliamentary process.",
    "t": [
     "money"
    ],
@@ -543,8 +543,8 @@
     "f3"
    ],
    "what": [
-    "On 21 December the Finance Minister introduced bills in the Lok Sabha to amend the Central, Integrated and Union Territory GST Acts. They give effect to changes that need legislation, as recommended by the GST Council at its 57th meeting on 8 October.",
-    "The central bill would remove the officers’ power of arrest, soften punishments and change rules on refunds, input tax credit and registration. The bills were still proposals when checked on 23 December."
+    "On 24 December the Lok Sabha passed, by voice vote, bills to amend the Central, Integrated and Union Territory GST Acts. The Finance Minister had introduced them on 21 December. They give effect to changes recommended by the GST Council at its 57th meeting on 8 October.",
+    "The changes would remove officers’ power of arrest, soften punishments and change rules on refunds, input tax credit and registration. The bills had not become law when checked on 25 December."
    ],
    "facts": [
     "The bill would omit Section 69 of the CGST Act, 2017, which gives the power of arrest.",
@@ -559,7 +559,7 @@
    "con": "Without arrest powers and with a higher threshold, deterrence against fake invoicing has to rest more on prosecution, penalties and data checks. Several reliefs depend on conditions that rules will set later.",
    "m": "Tax compliance depends on trust as much as on deterrence. Discuss in the light of the proposed GST amendments of 2026. (250 words)",
    "mp": [
-    "State the status: introduced, not yet law.",
+    "State the status: passed by the Lok Sabha, not yet law.",
     "Explain the changes to arrest, prosecution and notices.",
     "Show the gains for small taxpayers and working capital.",
     "Weigh the risk of fraud through fake invoices.",
@@ -577,6 +577,10 @@
     [
      "ThePrint: key changes",
      "https://theprint.in/india/sitharaman-introduces-3-gst-amendment-bills-in-ls/3132419/"
+    ],
+    [
+     "ThePrint: Lok Sabha passage",
+     "https://theprint.in/india/ls-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/3135501/"
     ]
    ]
   },
@@ -682,7 +686,7 @@
   {
    "id": "supp-grants",
    "on": "2026-12-22",
-   "h": "Lok Sabha clears ₹1.10 lakh crore of extra cash spending",
+   "h": "Parliament clears ₹1.10 lakh crore of extra cash spending",
    "sum": "The first batch of Supplementary Demands for Grants for 2026–27 adds to the Budget, much of it for solar power, fertiliser and food.",
    "t": [
     "parliament",
@@ -693,7 +697,7 @@
     "n-supp-2"
    ],
    "what": [
-    "On 22 December the Lok Sabha approved the first batch of Supplementary Demands for Grants for 2026–27 and passed the matching Appropriation (No. 4) Bill. The Finance Minister moved the Bill in the Rajya Sabha on 23 December, for it to be considered and returned.",
+    "On 22 December the Lok Sabha approved the first batch of Supplementary Demands for Grants for 2026–27 and passed the matching Appropriation (No. 4) Bill. The Rajya Sabha returned the Bill on 23 December, completing Parliament’s approval.",
     "The gross sum is about ₹1.58 lakh crore. Of this, about ₹1.10 lakh crore is extra cash spending. The rest is matched by savings, higher receipts or recoveries."
    ],
    "facts": [
@@ -723,6 +727,111 @@
     [
      "ThePrint: the Bill in the Rajya Sabha",
      "https://theprint.in/india/sitharaman-moves-appropriation-bill-in-rs-for-centres-additional-expenditure-of-rs-1-10-lakh-cr/3134403/"
+    ],
+    [
+     "The Tribune: Rajya Sabha returns the Bill",
+     "https://www.tribuneindia.com/news/business/parliament-passes-first-batch-of-supplementary-demands-for-grants-approves-rs-1-10-lakh-crore-in-additional-spending-for-fy27"
+    ]
+   ]
+  },
+  {
+   "id": "un-caretaker",
+   "on": "2026-12-23",
+   "h": "UN names a caretaker chief as the Security Council stays deadlocked",
+   "sum": "Catherine Pollard of Guyana will head the UN Secretariat for January and February 2027, as no successor to António Guterres has been agreed.",
+   "t": [
+    "world",
+    "agencies"
+   ],
+   "q": [
+    "n-unsg-1",
+    "n-unsg-2"
+   ],
+   "what": [
+    "On 23 December the General Assembly appointed Catherine Pollard as Caretaker Secretary-General by acclamation. It acted on the Security Council’s recommendation, made on 21 December in Resolution 2846.",
+    "António Guterres’s term ends on 31 December, and the Council had not agreed on a successor after 11 informal straw polls. India called the deadlock very unfortunate and asked for reform of the Council and a larger role for the Assembly in the choice."
+   ],
+   "facts": [
+    "Article 97 of the UN Charter: the General Assembly appoints the Secretary-General on the Security Council’s recommendation.",
+    "A recommendation needs at least nine of the Council’s 15 votes and no veto by a permanent member.",
+    "Pollard serves from 1 January to 28 February 2027 and cannot be considered for the full post.",
+    "She is the first woman to lead the UN.",
+    "U Thant became acting Secretary-General in 1961 after Dag Hammarskjöld died in a plane crash."
+   ],
+   "p1": "Why a caretaker",
+   "p2": "What the deadlock shows",
+   "pro": "The arrangement avoids an empty office from 1 January and gives the Council two more months to agree. Barring the caretaker from the full post keeps the contest separate from the stopgap.",
+   "con": "India’s representative blamed divisions among the permanent members and argued that the Council needs reform. A choice that any one of five states can block leaves the wider membership with limited say.",
+   "m": "The selection of the UN Secretary-General reflects the limits of the organisation’s present structure. Discuss. (150 words)",
+   "mp": [
+    "Explain Article 97 and the role of the veto.",
+    "Use the 2026 deadlock and the caretaker appointment as the example.",
+    "Note India’s case for Council reform and a stronger Assembly.",
+    "Weigh the need for great-power consent against wider representation.",
+    "Suggest practical steps such as open hearings and clear timelines."
+   ],
+   "src": [
+    [
+     "UN News: the Council’s recommendation",
+     "https://news.un.org/en/story/2026/12/1169042"
+    ],
+    [
+     "The Tribune: appointment and India’s response",
+     "https://www.tribuneindia.com/news/usa-news/india-calls-unsc-deadlock-over-secretary-general-selection-very-unfortunate-pushes-for-urgent-reform-as-catherine-pollard-appointed-caretaker-chief"
+    ],
+    [
+     "ThePrint: who is Catherine Pollard",
+     "https://theprint.in/diplomacy/who-is-catherine-pollard-set-to-be-uns-1st-interim-secretary-general-in-its-81-yr-history/3133609/"
+    ]
+   ]
+  },
+  {
+   "id": "bank-bill",
+   "on": "2026-12-24",
+   "h": "Bill to lift foreign investment in public sector banks goes to a panel",
+   "sum": "The Banking Corporate Governance Reforms Bill would raise the ceiling from 20% to 49% and was sent to the Standing Committee on Finance.",
+   "t": [
+    "money"
+   ],
+   "q": [
+    "n-bank-1",
+    "n-bank-2"
+   ],
+   "what": [
+    "On 24 December the Finance Minister introduced the Banking Corporate Governance Reforms Bill, 2026 in the Lok Sabha. It was referred to the Standing Committee on Finance after Opposition members objected.",
+    "The bill would amend the State Bank of India Act, 1955 and the bank nationalisation Acts of 1970 and 1980. It deals with foreign investment, shareholding, bank boards and the terms of top officials. It is only a proposal at this stage."
+   ],
+   "facts": [
+    "The foreign investment ceiling in public sector banks would rise from 20% to 49%.",
+    "Anyone other than the Centre and its undertakings would need RBI approval to hold 5% or more of a bank’s paid-up capital or voting rights.",
+    "The posts of workmen directors and officer directors would be abolished.",
+    "State Bank of India’s local boards would be removed.",
+    "The Lok Sabha referred the bill to the Standing Committee on Finance."
+   ],
+   "p1": "The government’s case",
+   "p2": "The Opposition’s concerns",
+   "pro": "The government says the changes would improve governance, give banks better access to capital and technology, and leave public ownership and control in place.",
+   "con": "Opposition members warned that the bill could open the way to privatisation, reduce board autonomy and cut employee and regional representation on boards.",
+   "m": "Can public sector banks raise outside capital without weakening their public purpose? Discuss with reference to the 2026 bill. (150 words)",
+   "mp": [
+    "State the status: introduced and referred to a committee.",
+    "Explain the higher ceiling and the RBI approval rule.",
+    "Note the gains claimed for capital and technology.",
+    "Weigh concerns on control, financial inclusion and representation.",
+    "Suggest safeguards and the value of committee scrutiny."
+   ],
+   "src": [
+    [
+     "DD News: the bill’s provisions",
+     "https://ddnews.gov.in/en/fm-sitharaman-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-referred-to-standing-committee/"
+    ],
+    [
+     "ThePrint: referral and objections",
+     "https://theprint.in/india/governance/banking-reforms-bill-referred-to-house-panel-oppn-says-legislation-aimed-at-creating-monopoly/3135674/"
+    ],
+    [
+     "PRS: status of the bill",
+     "https://prsindia.org/billtrack/the-banking-corporate-governance-reforms-bill-2026"
     ]
    ]
   }
@@ -868,6 +977,79 @@
    "a": 0,
    "w": "Article 110 makes such a Bill a Money Bill. Under Article 109 the Rajya Sabha may only recommend changes, which the Lok Sabha is free to reject.",
    "r": "Constitution of India, Articles 109, 110 and 114"
+  },
+  {
+   "id": "n-unsg-1",
+   "t": "agencies",
+   "z": "infer",
+   "y": "Reasoning",
+   "q": "Consider the two statements about the choice of the UN Secretary-General.",
+   "s": [
+    "A permanent member of the Security Council can block a candidate.",
+    "The Council’s recommendation of a Secretary-General is not a procedural matter, so it needs the concurrence of the permanent members."
+   ],
+   "o": [
+    "Both are correct, and 2 explains 1",
+    "Both are correct, but 2 does not explain 1",
+    "1 is correct, but 2 is incorrect",
+    "1 is incorrect, but 2 is correct"
+   ],
+   "a": 0,
+   "w": "Under Article 27(3), a negative vote by any permanent member defeats a non-procedural decision. That is why a candidate can be blocked.",
+   "r": "UN Charter, Articles 27 and 97"
+  },
+  {
+   "id": "n-unsg-2",
+   "t": "agencies",
+   "z": "fact",
+   "y": "Direct",
+   "q": "Who took charge as acting Secretary-General of the United Nations after Dag Hammarskjöld died in 1961?",
+   "o": [
+    "Trygve Lie",
+    "Kurt Waldheim",
+    "U Thant",
+    "Javier Pérez de Cuéllar"
+   ],
+   "a": 2,
+   "w": "U Thant of Burma, now Myanmar, was made acting Secretary-General in 1961 and was later appointed to the full post.",
+   "r": "United Nations: list of Secretaries-General"
+  },
+  {
+   "id": "n-bank-1",
+   "t": "money",
+   "z": "swap",
+   "y": "Statements",
+   "q": "How many of these statements about public sector banking in India are correct?",
+   "s": [
+    "Fourteen major commercial banks were nationalised in 1969.",
+    "Six more banks were nationalised in 1980.",
+    "The State Bank of India was formed by taking over the Allahabad Bank."
+   ],
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "The first two are correct. The State Bank of India was formed in 1955 by taking over the Imperial Bank of India.",
+   "r": "State Bank of India Act, 1955; bank nationalisation Acts of 1970 and 1980"
+  },
+  {
+   "id": "n-bank-2",
+   "t": "money",
+   "z": "case",
+   "y": "Case",
+   "q": "Suppose the Banking Corporate Governance Reforms Bill, 2026 is enacted as introduced. A private investor wants to hold 6% of the voting rights in a public sector bank. What would the investor need?",
+   "o": [
+    "Only a filing with the stock exchanges",
+    "Approval by a resolution of both Houses of Parliament",
+    "Permission from the Competition Commission in place of any other body",
+    "Prior approval of the Reserve Bank of India"
+   ],
+   "a": 3,
+   "w": "The bill requires RBI approval for anyone other than the Centre and its undertakings to reach 5% or more of paid-up capital or voting rights.",
+   "r": "Banking Corporate Governance Reforms Bill, 2026"
   }
  ],
  "articles": [
@@ -1158,6 +1340,36 @@
     "Which items come from global price and supply shocks?"
    ],
    "on": "2026-12-22"
+  },
+  {
+   "id": "r-tr-unsg",
+   "s": "int",
+   "n": "un-caretaker",
+   "p": "The Tribune",
+   "k": "Report",
+   "h": "India calls UNSC deadlock over Secretary-General selection \"very unfortunate\", pushes for urgent reform as Catherine Pollard appointed caretaker chief",
+   "u": "https://www.tribuneindia.com/news/usa-news/india-calls-unsc-deadlock-over-secretary-general-selection-very-unfortunate-pushes-for-urgent-reform-as-catherine-pollard-appointed-caretaker-chief",
+   "g": "Links the appointment to India’s case for Security Council reform.",
+   "a": [
+    "What does India want changed in the way the Secretary-General is chosen?",
+    "Why has Security Council reform stalled?"
+   ],
+   "on": "2026-12-24"
+  },
+  {
+   "id": "r-tp-bank",
+   "s": "eco",
+   "n": "bank-bill",
+   "p": "ThePrint",
+   "k": "Report",
+   "h": "Banking reforms Bill referred to House panel, Oppn says legislation aimed at ‘creating monopoly’",
+   "u": "https://theprint.in/india/governance/banking-reforms-bill-referred-to-house-panel-oppn-says-legislation-aimed-at-creating-monopoly/3135674/",
+   "g": "Sets out the objections and the government’s reply.",
+   "a": [
+    "Which changes to bank boards draw objection?",
+    "What can a standing committee add to the scrutiny of a bill?"
+   ],
+   "on": "2026-12-24"
   }
  ]
 }
