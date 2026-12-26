@@ -28,18 +28,22 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Allow changes to news.json only
+      - name: Allow changes to news.json and exams.json only
         run: |
-          changed=$(git diff --name-only "origin/main...origin/$BRANCH")
+          changed=$(git diff --no-renames --name-only "origin/main...origin/$BRANCH")
           echo "$changed"
-          test "$changed" = "news.json"
+          case "$changed" in
+            news.json|exams.json|$'exams.json\nnews.json') ;;
+            *) echo "Only news.json and exams.json may change"; exit 1 ;;
+          esac
       - name: Merge, then check with the rules on main
         run: |
           cp news.json /tmp/old.json
+          cp exams.json /tmp/old-exams.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git merge --no-ff -m "News update from $BRANCH" "origin/$BRANCH"
-          python3 check.py /tmp/old.json
+          python3 check.py /tmp/old.json /tmp/old-exams.json
       - name: Save and publish
         run: |
           git push origin main
@@ -59,7 +63,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 check.py
-      - run: mkdir _site && cp index.html icon.png *.js news.json _site/
+      - run: mkdir _site && cp index.html icon.png *.js news.json exams.json _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
       - id: deploy
