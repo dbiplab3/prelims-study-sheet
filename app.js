@@ -1,4 +1,4 @@
-/* Views and state. Study content lives in polity.js, more.js and deep.js; the library and plan in library.js.
+/* Views and state. Study content lives in polity.js, more.js, deep.js and bank.js; the library and plan in library.js.
    News, news questions and reading articles live in news.json, and UPSC exam dates in exams.json. The daily agent updates both. */
 (async()=>{
 /* news.json and exams.json are data: escape every string before it reaches the page, and allow https links only. */
@@ -12,7 +12,7 @@ const ic=n=>`<svg class="ic" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const NONE='<p class="lead">The news could not be loaded. Check your connection and reload the page.</p>';
 const $=s=>document.querySelector(s),main=$('#main'),KEY='polity-sheet-1',by=id=>Q.find(q=>q.id===id),top_=id=>T.find(t=>t.id===id),tn=id=>top_(id).n,sub=id=>SUB.find(s=>s.id===id);
 const YEARS=SUB[0].c.map((_,i)=>2012+i),sum=a=>a.reduce((x,y)=>x+y,0);
-const none=()=>({t:'',y:'',s:'',x:'',z:''}),base=()=>({ans:{},saved:[],cur:'m1',f:none(),sub:'pol',pat:'his',rs:'',ru:'',read:[],notes:{},mock:null,lib:[],wk:[],start:'',hrs:'3',ls:'',lu:''});
+const none=()=>({t:'',y:'',s:'',x:'',z:''}),base=()=>({ans:{},saved:[],cur:'m1',f:none(),sub:'pol',pat:'his',rs:'',ru:'',read:[],notes:{},mock:null,hist:[],lib:[],wk:[],start:'',hrs:'3',ls:'',lu:''});
 let S=base(),pick=null,armed=false,all=false,hold='',last;
 const load=d=>{S={...base(),...d};S.f={...none(),...S.f};if(!by(S.cur))S.cur='m1'};
 try{load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
@@ -31,7 +31,7 @@ document.querySelectorAll('[data-sub]').forEach(b=>b.setAttribute('aria-pressed'
 function sheet(){const d=Q.filter(done),r=d.filter(right).length,dl=daysLeft();main.innerHTML=`<div class="band tint"><div class="in top"><div>
 <h1>Study what UPSC keeps asking</h1><p class="lead">Practise by topic, follow the news that matters and read with a purpose, across all of General Studies Paper 1.</p>
 <div class="score"><div><strong>${d.length} of ${Q.length}</strong>answered</div><div><strong>${r}</strong>correct</div><div><strong>${marks(r,d.length-r)}</strong>marks</div>${dl>0?`<div><strong>${dl}</strong>days to Prelims ${cse().on.slice(0,4)}</div>`:''}</div>
-<div class="acts"><button class="btn" data-start>${d.length?'Continue practice':'Start practice'}</button><button class="btn alt" data-mock>Take a 20-question mock</button><a class="btn alt" href="#plan">${S.start?`Open week ${nowWk()+1} of my plan`:'One-year study plan'}</a></div>
+<div class="acts"><button class="btn" data-start>${d.length?'Continue practice':'Start practice'}</button><button class="btn alt" data-mock>${begun()?`Continue my ${label(S.mock)}`:'Take a 20-question mock'}</button><a class="btn alt" href="#papers">Papers and mocks</a><a class="btn alt" href="#plan">${S.start?`Open week ${nowWk()+1} of my plan`:'One-year study plan'}</a></div>
 ${W.length?`<p class="latest">Latest: <a href="#news-${W[0].id}">${W[0].h}</a></p>`:''}</div>
 <div class="sheet"><div class="tabs" role="group" aria-label="Subject">${SUB.map(s=>`<button data-sub="${s.id}">${ic(s.id)}${s.n}</button>`).join('')}</div><div id="rows"></div></div></div></div>
 <div class="band"><div class="in"><h2>Key news now</h2>${lead()}<p style="margin-top:22px"><a href="#news">See all news breakdowns</a></p>${nextEx().length?`<div class="exh"><h2>${ic('cal')}Next UPSC exams</h2>${examList(nextEx().filter(e=>!e.g).slice(0,4))}<p style="margin-top:16px"><a href="#exams">See all UPSC exam dates</a></p></div>`:''}</div></div>
@@ -50,7 +50,7 @@ const why=q=>{const h=top_(q.t).h,z=TR[q.z];return `<p><strong>${z[0]}.</strong>
 const pool=()=>Q.filter(q=>(!S.f.t||q.t===S.f.t||'sub-'+subOf(q)===S.f.t)&&(!S.f.y||q.y===S.f.y)&&(!S.f.z||q.z===S.f.z)&&(!S.f.s||(S.f.s==='new'?!done(q):S.f.s==='wrong'?done(q)&&!right(q):S.f.s==='news'?W.some(n=>!n.old&&n.q.includes(q.id)):S.saved.includes(q.id)))&&(!S.f.x||[q.q,...(q.s||[]),...q.o,q.r].join(' ').toLowerCase().includes(S.f.x.toLowerCase())));
 const opt=(v,n,cur)=>`<option value="${v}"${cur===v?' selected':''}>${n}</option>`;
 const sel=(id,l,body)=>`<label for="${id}">${l}<select id="${id}">${body}</select></label>`;
-function practice(){main.innerHTML=`<div class="band tint"><div class="in"><h1>${ic('practice')}Practice</h1><div class="filters">
+function practice(){main.innerHTML=`<div class="band tint"><div class="in"><h1>${ic('practice')}Practice</h1>${ptabs('practice')}<div class="filters">
 ${sel('ft','Subject or topic',opt('','All subjects',S.f.t)+SUB.map(s=>`<optgroup label="${s.n}">${opt('sub-'+s.id,'All '+s.n,S.f.t)}${T.filter(t=>t.s===s.id).map(t=>opt(t.id,t.n,S.f.t)).join('')}</optgroup>`).join(''))}
 ${sel('fy','Question type',[['','All types'],['Direct','Direct'],['Statements','Statements'],['Pairs','Matched pairs'],['Reasoning','Reasoning'],['Case','Case-based']].map(o=>opt(...o,S.f.y)).join(''))}
 ${sel('fs','Show',[['','All questions'],['news','Linked to current news'],['new','Not answered'],['wrong','Answered wrong'],['saved','Saved']].map(o=>opt(...o,S.f.s)).join(''))}
@@ -110,7 +110,22 @@ $('#arts').innerHTML=a.map(r=>{const x=S.read.includes(r.id);return `<article cl
 
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const HALF={pol:8,eco:8,env:8,his:8,geo:6,sci:6,int:6};
-const newMock=n=>{S.mock={ids:shuffle(SUB.flatMap(s=>shuffle(Q.filter(q=>subOf(q)===s.id)).slice(0,n===50?HALF[s.id]:s.quota).map(q=>q.id))),ans:{},at:Date.now(),end:0};save()};
+/* Papers and mocks. A mock's kind k is 'p1' (fixed paper 1, from bank.js), 'sub-pol' (subject test) or '20', '50', '100' (random, in the usual subject mix).
+   Stepping through a 50-question paper 17 at a time mixes the subjects in an order that never changes. */
+const PAPERS=[...new Set(Q.map(q=>q.p).filter(Boolean))].sort((a,b)=>a-b).map(p=>{const a=Q.filter(q=>q.p===p);return {k:'p'+p,n:`Practice paper ${p}`,ids:a.map((_,i)=>a[i*17%a.length].id)}});
+const draw=(s,n)=>shuffle(Q.filter(q=>subOf(q)===s)).slice(0,n).map(q=>q.id),mix=(s,k)=>k==='100'?HALF[s.id]*2:k==='50'?HALF[s.id]:s.quota;
+const newMock=(k='20')=>{const p=PAPERS.find(p=>p.k===k);S.mock={k,ids:p?[...p.ids]:k.startsWith('sub-')?draw(k.slice(4),20):shuffle(SUB.flatMap(s=>draw(s.id,mix(s,k)))),ans:{},at:Date.now(),end:0};save()};
+const kindOf=M=>M.k||String(M.ids.length),label=M=>{const k=kindOf(M);return k.startsWith('sub-')?`${sub(k.slice(4)).n} test`:PAPERS.find(p=>p.k===k)?.n.toLowerCase()||`${k}-question mock`},cap=s=>s[0].toUpperCase()+s.slice(1);
+const begun=()=>!!S.mock&&!S.mock.end&&Object.keys(S.mock.ans).length>0,pts=h=>h.r*2-h.w*2/3;
+const ptabs=h=>`<div class="tabs" role="navigation" aria-label="Practice" style="margin:16px 0 0">${[['practice','Questions','practice'],['papers','Papers and mocks','sheet']].map(([k,n,i])=>`<a href="#${k}"${k===h?' aria-current="page"':''}>${ic(i)}${n}</a>`).join('')}</div>`;
+const paperRow=(k,name,n,x='',icon='')=>{const h=S.hist.filter(h=>h.k===k),b=h.length?h.reduce((a,c)=>pts(c)>pts(a)?c:a):null,on=begun()&&kindOf(S.mock)===k;
+return `<div class="row pr"><span><strong>${icon}${name}</strong><br><span class="note">${n} questions, ${n*1.2} minutes.${x}${b?` Taken ${h.length===1?'once':h.length+' times'}, best ${marks(b.r,b.w)} of ${b.n*2}.`:''}</span></span>${on?`<button class="btn" data-mock aria-label="Continue: ${name}">Continue</button>`:`<button class="btn alt" data-newmock="${k}" aria-label="${b?'Take again':'Start'}: ${name}">${b?'Take again':'Start'}</button>`}</div>`};
+function papers(){const h=[...S.hist].reverse().slice(0,10);main.innerHTML=`<div class="band tint"><div class="in"><h1>${ic('practice')}Papers and mocks</h1>${ptabs('papers')}<p class="lead">Timed tests at Prelims pace, marked the Prelims way. Answers and explanations appear after you submit.</p>
+${begun()?`<p style="margin-top:14px"><strong>Unfinished: ${label(S.mock)}</strong>, ${Object.keys(S.mock.ans).length} of ${S.mock.ids.length} answered. The clock is still running.</p><div class="acts"><button class="btn" data-mock>Continue</button></div>`:''}</div></div>
+<div class="band"><div class="in two"><div><h2>Practice papers</h2><p style="margin:10px 0">Each paper has its own fixed set of questions, and no question is in two papers. Take one again later to see if you improved.</p>${PAPERS.map(p=>paperRow(p.k,p.n,p.ids.length)).join('')}</div>
+<div><h2>Mocks</h2><p style="margin:10px 0">A new random set every time, in about the same subject mix as past papers.</p>${paperRow('100','Full-length mock',100,' The same length and time as the real paper.')}${paperRow('50','Half-length mock',50)}${paperRow('20','Quick mock',20)}</div></div></div>
+<div class="band tint"><div class="in two"><div><h2>Subject tests</h2><p style="margin:10px 0">20 random questions from one subject.</p>${SUB.map(s=>paperRow('sub-'+s.id,s.n,Math.min(20,Q.filter(q=>subOf(q)===s.id).length),'',ic(s.id))).join('')}</div>
+<div><h2>Your results</h2>${h.length?`<p style="margin:10px 0">Your last ${h.length===1?'result':h.length+' results'}, newest first.</p>${h.map(x=>`<div class="row pr"><span><strong>${cap(label({k:x.k,ids:[]}))}</strong><br><span class="note">${shy(new Date(x.at))}. ${x.r} correct, ${x.w} wrong, ${x.n-x.r-x.w} skipped.</span></span><strong>${marks(x.r,x.w)} of ${x.n*2}</strong></div>`).join('')}`:'<p style="margin:10px 0">Finish a paper or mock and your marks will be listed here.</p>'}</div></div></div>`}
 const tricks=a=>{const c={};a.forEach(q=>c[q.z]=(c[q.z]||0)+1);return Object.entries(c).sort((x,y)=>y[1]-x[1]).slice(0,3).map(([z,n])=>`<div class="row"><span><strong>${TR[z][0]}</strong><br>${TR[z][2]}</span><strong>${n}</strong></div>`).join('')||'<p>No wrong answers here.</p>'};
 function guide(){const wrong=Q.filter(q=>done(q)&&!right(q));main.innerHTML=`<div class="band tint"><div class="in"><h1>${ic('guide')}How UPSC sets its traps</h1><p class="lead">Eight moves that catch people who know the topic. The list is our own reading of past question styles and reviewers’ comments. Learn each move, then practise spotting it.</p>
 <div class="list">${Object.entries(TR).filter(([k])=>k!=='fact').map(([k,v])=>`<article><h3>${v[0]}</h3><p>${v[1]}</p><p><strong>Defence:</strong> ${v[2]}</p><button class="lnk" data-trick="${k}">Practise ${Q.filter(q=>q.z===k).length} questions</button></article>`).join('')}</div></div></div>
@@ -122,12 +137,12 @@ ${wrong.length?`<div class="band"><div class="in"><h2>The moves catching you mos
 <div class="band"><div class="in"><h2>A plan to Prelims 2027</h2><div class="list">${PLAN.map(([d,n,x])=>`<article><p class="note">${d}</p><h3>${n}</h3><p>${x}</p></article>`).join('')}</div><p style="margin-top:22px">Have a full year? <a href="#plan">Use the one-year plan</a></p></div></div>
 <div class="band tint"><div class="in"><h2>What this guide is based on</h2><p class="lead">Most reviewers are coaching institutes that also sell courses, so treat them as informed opinion. This is a selection, not every discussion of every paper.</p><ul class="facts">${EXP.map(([a,b])=>`<li><a href="${b}">${a}</a></li>`).join('')}</ul></div></div>`}
 function mock(){if(!S.mock)newMock();const M=S.mock,qs=M.ids.map(by).filter(Boolean),fin=!!M.end,r=qs.filter(q=>M.ans[q.id]===q.a).length,w=qs.filter(q=>q.id in M.ans).length-r;
-main.innerHTML=`<div class="band tint"><div class="in"><h1>${fin?'Your mock result':'Pattern mock'}</h1>${fin?`<div class="score"><div><strong>${marks(r,w)}</strong>out of ${qs.length*2} marks</div><div><strong>${r}</strong>correct</div><div><strong>${w}</strong>wrong</div><div><strong>${qs.length-r-w}</strong>skipped</div><div><strong>${Math.max(1,Math.round((M.end-M.at)/6e4))} min</strong>taken</div></div>
-<h2 style="margin-top:26px">Where you stand</h2>${SUB.map(s=>{const x=qs.filter(q=>subOf(q)===s.id),k=x.filter(q=>M.ans[q.id]===q.a).length;return x.length?`<div class="row"><span>${s.n}</span><strong>${k} of ${x.length}</strong></div>`:''}).join('')}<h2 style="margin-top:26px">The moves that caught you</h2>${tricks(qs.filter(q=>q.id in M.ans&&M.ans[q.id]!==q.a))}<div class="acts"><button class="btn" data-newmock="20">New 20-question mock</button><button class="btn alt" data-newmock="50">New 50-question mock</button></div>`:`<p class="lead">${qs.length} sample questions in the usual subject mix. At Prelims pace you have ${M.ids.length*1.2} minutes. Answers appear after you submit.</p>${qs.length<50&&!Object.keys(M.ans).length?'<div class="acts"><button class="btn alt" data-newmock="50">Switch to 50 questions</button></div>':''}`}</div></div>
+main.innerHTML=`<div class="band tint"><div class="in"><p><a href="#papers">All papers and mocks</a></p><h1>${fin?`Your result: ${label(M)}`:cap(label(M))}</h1>${fin?`<div class="score"><div><strong>${marks(r,w)}</strong>out of ${qs.length*2} marks</div><div><strong>${r}</strong>correct</div><div><strong>${w}</strong>wrong</div><div><strong>${qs.length-r-w}</strong>skipped</div><div><strong>${Math.max(1,Math.round((M.end-M.at)/6e4))} min</strong>taken</div></div>
+<h2 style="margin-top:26px">Where you stand</h2>${SUB.map(s=>{const x=qs.filter(q=>subOf(q)===s.id),k=x.filter(q=>M.ans[q.id]===q.a).length;return x.length?`<div class="row"><span>${s.n}</span><strong>${k} of ${x.length}</strong></div>`:''}).join('')}<h2 style="margin-top:26px">The moves that caught you</h2>${tricks(qs.filter(q=>q.id in M.ans&&M.ans[q.id]!==q.a))}<div class="acts"><a class="btn" href="#papers">Choose another paper or mock</a><button class="btn alt" data-newmock="${kindOf(M)}">${kindOf(M)[0]==='p'?'Take this paper again':'New set of this kind'}</button></div>`:`<p class="lead">${qs.length} sample questions${kindOf(M).startsWith('sub-')?'':' in the usual subject mix'}. At Prelims pace you have ${M.ids.length*1.2} minutes. Answers appear after you submit.</p>${kindOf(M)==='20'&&!Object.keys(M.ans).length?'<div class="acts"><button class="btn alt" data-newmock="50">Switch to 50 questions</button></div>':''}`}</div></div>
 <div class="band"><div class="prac">${fin?'':'<div class="clock"><span id="left"></span><span id="clock"></span></div>'}${qs.map((q,i)=>`<fieldset class="mq"><legend>${i+1}. ${q.q}</legend>${q.s?`<ol class="st">${q.s.map(x=>`<li>${x}</li>`).join('')}</ol>`:'<div style="height:10px"></div>'}
 ${q.o.map((o,n)=>`<label><input type="radio" id="q-${q.id}-${n}" name="q-${q.id}" value="${n}"${M.ans[q.id]===n?' checked':''}${fin?' disabled':''}><span>${o}${fin&&n===q.a?' <strong>(correct answer)</strong>':fin&&M.ans[q.id]===n?' <strong>(your answer)</strong>':''}</span></label>`).join('')}
 ${fin?`<div class="why"><h3>${!(q.id in M.ans)?'Skipped':M.ans[q.id]===q.a?'Correct':'Incorrect'}</h3><p>${q.w}</p>${why(q)}<p class="note">Check it in: ${q.r}. Expert review pending.</p></div>`:''}</fieldset>`).join('')}
-${fin?'':'<div class="acts"><button class="btn" data-submit>Submit mock</button></div>'}</div></div>`;clock()}
+${fin?'':'<div class="acts"><button class="btn" data-submit>Submit</button></div>'}</div></div>`;clock()}
 function clock(){const c=$('#clock'),M=S.mock;if(!c||!M)return;const s=M.ids.length*72-Math.floor((Date.now()-M.at)/1e3),a=Math.abs(s);c.textContent=`${Math.floor(a/60)}:${String(a%60).padStart(2,'0')} ${s<0?'over time':'left'}`;$('#left').textContent=`${Object.keys(M.ans).length} of ${M.ids.length} answered`}
 setInterval(clock,1000);
 
@@ -191,10 +206,10 @@ main.innerHTML=`<div class="band tint"><div class="in"><p><a href="#exams">All e
 <div class="band"><div class="in art"><section><h2>News to revise for this exam</h2>${ns.length?newsList(ns):`<p>${e.t===null?'This exam mainly tests technical or departmental subjects, so no news list is given.':'No matching story yet. The daily update will add them here.'}</p>`}${ns.length?'<p style="margin-top:22px"><a href="#news">See all news breakdowns</a></p>':''}</section>
 <aside><h2>${ic('cal')}Dates</h2>${row('Exam begins',e.hold?'Awaited':long(e.on))}${row('Length',e.len>1?e.len+' days':'1 day')}${e.nt?row('Notification',long(e.nt))+row('Last date to apply',long(e.by)):row('Notification','No separate date given')}<div style="margin-top:14px">${exNote(e)}</div>${/^(cse|ifs)-p/.test(id)?'<h2>Prepare here</h2><p><a href="#practice">Practise questions</a></p><p><a href="#library">Study library</a></p><p><a href="#guide">Guide and short plan</a></p>':''}</aside></div></div>`}
 
-const VIEWS={exams,practice,pattern,guide,news,reading,library,plan:()=>plan(),mock};
+const VIEWS={exams,practice,papers,pattern,guide,news,reading,library,plan:()=>plan(),mock};
 function route(){const h=location.hash.slice(1);armed=false;
 if(VIEWS[h])VIEWS[h]();else if(h.startsWith('news-'))story(h.slice(5));else if(h.startsWith('exam-'))exam(h.slice(5));else if(h.startsWith('topic-'))topic(h.slice(6));else if(/^plan-\d+$/.test(h))plan(Math.min(52,Math.max(1,+h.slice(5)))-1);else sheet();
-const a=/^(news|exam)/.test(h)?'news':/^(library|plan)/.test(h)?'reading':h==='mock'?'practice':VIEWS[h]?h:'sheet';document.querySelectorAll('nav a').forEach(x=>x.hash==='#'+a?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
+const a=/^(news|exam)/.test(h)?'news':/^(library|plan)/.test(h)?'reading':/^(mock|papers)$/.test(h)?'practice':VIEWS[h]?h:'sheet';document.querySelectorAll('nav a').forEach(x=>x.hash==='#'+a?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
 if(last!==undefined&&last!==h){scrollTo(0,0);main.focus({preventScroll:true})}last=h}
 const go=h=>{if(location.hash==='#'+h){route();scrollTo(0,0)}else location.hash=h};
 document.addEventListener('input',e=>{const n=e.target.dataset?.note;if(n){S.notes[n]=e.target.value;save()}
@@ -209,9 +224,9 @@ else if('begin' in d){S.start=iso(begin());save();plan(0);$('#ps').focus()}
 else if(d.sub){S.sub=d.sub;save();rows()}
 else if(d.pat){S.pat=d.pat;save();year()}
 else if('mock' in d){if(!S.mock||S.mock.end)newMock();go('mock')}
-else if(d.newmock){newMock(+d.newmock);go('mock')}
+else if(d.newmock){if(begun()&&armed!==b){if(armed.was)armed.textContent=armed.was;armed=b;b.was=b.textContent;b.textContent='Tap again to drop the unfinished one';return}armed=false;newMock(d.newmock);go('mock')}
 else if(d.trick){S.f={...none(),z:d.trick};S.cur=pool()[0].id;pick=null;save();go('practice')}
-else if('submit' in d){const left=S.mock.ids.length-Object.keys(S.mock.ans).length;if(left&&!armed){armed=true;b.textContent=`${left} unanswered. Tap again to submit`;return}armed=false;S.mock.end=Date.now();save();mock();scrollTo(0,0);main.focus({preventScroll:true})}
+else if('submit' in d){const left=S.mock.ids.length-Object.keys(S.mock.ans).length;if(left&&!armed){armed=true;b.textContent=`${left} unanswered. Tap again to submit`;return}armed=false;const M=S.mock,mq=M.ids.map(by).filter(Boolean),r=mq.filter(q=>M.ans[q.id]===q.a).length;M.end=Date.now();S.hist=[...S.hist,{k:kindOf(M),n:mq.length,r,w:mq.filter(q=>q.id in M.ans).length-r,at:M.end}].slice(-60);save();mock();scrollTo(0,0);main.focus({preventScroll:true})}
 else if(d.read){const x=S.read.includes(d.read);S.read=x?S.read.filter(i=>i!==d.read):[...S.read,d.read];save();b.textContent=x?'Mark as read':'Read';b.setAttribute('aria-pressed',!x);count()}
 else if('reset' in d){if(!armed){armed=true;b.textContent='Tap again to clear';return}S.ans={};armed=false;save();sheet();$('[data-start]').focus()}
 else if(d.opt){pick=+d.opt;card();$(`[data-opt="${pick}"]`).focus()}
