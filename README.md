@@ -4,6 +4,7 @@ A study site for the UPSC Civil Services Prelims (General Studies Paper 1): orig
 
 - `index.html`, `app.js`: page, styles and views
 - `polity.js`, `more.js`, `deep.js`: topics, questions, pattern data and the guide
+- `library.js`: the study library and the one-year plan (links to NCERT and official sources)
 - `news.json`: news stories, their questions and the reading room
 - `UPDATER.md`: rules for the AI agent that updates `news.json` every morning
 - `check.py`: checks `news.json` before anything goes live

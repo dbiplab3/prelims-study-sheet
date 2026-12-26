@@ -1,4 +1,4 @@
-/* Views and state. Study content lives in polity.js, more.js and deep.js.
+/* Views and state. Study content lives in polity.js, more.js and deep.js; the library and plan in library.js.
    News, news questions and reading articles live in news.json, which the daily agent updates. */
 (async()=>{
 /* news.json is data: escape every string before it reaches the page, and allow https links only. */
@@ -10,7 +10,7 @@ const LI=W.findIndex(n=>n.id===D.lead);if(LI>0)W.unshift(...W.splice(LI,1));Q.pu
 const NONE='<p class="lead">The news could not be loaded. Check your connection and reload the page.</p>';
 const $=s=>document.querySelector(s),main=$('#main'),KEY='polity-sheet-1',by=id=>Q.find(q=>q.id===id),top_=id=>T.find(t=>t.id===id),tn=id=>top_(id).n,sub=id=>SUB.find(s=>s.id===id);
 const YEARS=SUB[0].c.map((_,i)=>2012+i),sum=a=>a.reduce((x,y)=>x+y,0);
-const none=()=>({t:'',y:'',s:'',x:'',z:''}),base=()=>({ans:{},saved:[],cur:'m1',f:none(),sub:'pol',pat:'his',rs:'',ru:'',read:[],notes:{},mock:null});
+const none=()=>({t:'',y:'',s:'',x:'',z:''}),base=()=>({ans:{},saved:[],cur:'m1',f:none(),sub:'pol',pat:'his',rs:'',ru:'',read:[],notes:{},mock:null,lib:[],wk:[],start:'',hrs:'3',ls:'',lu:''});
 let S=base(),pick=null,armed=false,all=false,hold='',last;
 const load=d=>{S={...base(),...d};S.f={...none(),...S.f};if(!by(S.cur))S.cur='m1'};
 try{load(JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
@@ -29,7 +29,7 @@ document.querySelectorAll('[data-sub]').forEach(b=>b.setAttribute('aria-pressed'
 function sheet(){const d=Q.filter(done),r=d.filter(right).length,dl=daysLeft();main.innerHTML=`<div class="band pink"><div class="in top"><div>
 <h1>Study what UPSC keeps asking</h1><p class="lead">Practise by topic, follow the news that matters and read with a purpose, across all of General Studies Paper 1.</p>
 <div class="score"><div><strong>${d.length} of ${Q.length}</strong>answered</div><div><strong>${r}</strong>correct</div><div><strong>${marks(r,d.length-r)}</strong>marks</div>${dl>0?`<div><strong>${dl}</strong>days to Prelims 2027</div>`:''}</div>
-<div class="acts"><button class="btn" data-start>${d.length?'Continue practice':'Start practice'}</button><button class="btn alt" data-mock>Take a 20-question mock</button></div>
+<div class="acts"><button class="btn" data-start>${d.length?'Continue practice':'Start practice'}</button><button class="btn alt" data-mock>Take a 20-question mock</button><a class="btn alt" href="#plan">${S.start?`Open week ${nowWk()+1} of my plan`:'One-year study plan'}</a></div>
 ${W.length?`<p class="latest">Latest: <a href="#news-${W[0].id}">${W[0].h}</a></p>`:''}</div>
 <div class="sheet"><div class="tabs" role="group" aria-label="Subject">${SUB.map(s=>`<button data-sub="${s.id}">${s.n}</button>`).join('')}</div><div id="rows"></div></div></div></div>
 <div class="band"><div class="in"><h2>Key news now</h2>${lead()}<p style="margin-top:22px"><a href="#news">See all news breakdowns</a></p></div></div>
@@ -40,6 +40,7 @@ ${W.length?`<p class="latest">Latest: <a href="#news-${W[0].id}">${W[0].h}</a></
 function topic(id){const t=top_(id);if(!t)return sheet();const qs=Q.filter(q=>q.t===id),ns=W.filter(n=>n.t.includes(id));
 main.innerHTML=`<div class="band pink"><div class="in"><p><a href="#sheet">All topics</a>, ${sub(t.s).n}</p><h1>${t.n}</h1><div class="acts"><button class="btn" data-topic="${id}">Practise this topic</button></div></div></div>
 <div class="band"><div class="in art"><section>${t.h?`<h2>How often it came up</h2><p><strong>${t.h[0]} questions</strong> from 2011 to 2025, <strong>${t.h[1]}</strong> of them since 2021.</p>`:''}<h2>Know these first</h2><ul>${t.k.map(x=>`<li>${x}</li>`).join('')}</ul>
+<h2>Study material</h2><p class="note">Tick each one when you finish it.</p>${reads(id,LIB[id].r)}<h2>Check yourself</h2><ul>${LIB[id].c.map(x=>`<li>${x}</li>`).join('')}</ul>
 <h2>Questions</h2>${qs.map((q,i)=>`<div class="row"><span>${q.q}</span><div class="bubs">${bub(q,i)}</div></div>`).join('')}</section>
 <aside><h2>In the news</h2>${ns.length?newsList(ns):'<p>No breakdown is linked to this topic yet.</p>'}</aside></div></div>`}
 
@@ -93,7 +94,7 @@ function story(id){const n=W.find(x=>x.id===id);if(!n)return news();const rs=R.f
 ${rs.length?`<h2>In the reading room</h2>${rs.map(r=>`<p style="margin-bottom:10px"><a href="${r.u}">${r.h}</a><br><span class="note">${r.p}</span></p>`).join('')}`:''}
 <h2>Syllabus topics</h2>${n.t.map(k=>`<p><a href="#topic-${k}">${tn(k)}</a></p>`).join('')}<h2>Sources</h2><p class="note">Written by an AI agent from these sources.</p>${n.src.map(([a,b])=>`<p><a href="${b}">${a}</a></p>`).join('')}</aside></div></div>`}
 
-function reading(){main.innerHTML=`<div class="band pink"><div class="in"><h1>Reading room</h1><p class="lead">${R.length} articles chosen for the exam. Each opens on the publisher’s own site, with a reason to read it and questions to answer as you go.</p>
+function reading(){main.innerHTML=`<div class="band pink"><div class="in"><h1>Reading room</h1>${rooms('reading')}<p class="lead">${R.length} articles chosen for the exam. Each opens on the publisher’s own site, with a reason to read it and questions to answer as you go.</p>
 <div class="filters">${sel('rs','Subject',opt('','All subjects',S.rs)+SUB.filter(s=>R.some(r=>r.s===s.id)).map(s=>opt(s.id,s.n,S.rs)).join(''))}${sel('ru','Show',opt('','All articles',S.ru)+opt('unread','Unread',S.ru)+opt('notes','With my notes',S.ru))}</div><p id="rc" style="margin-top:14px"></p></div></div>
 <div class="band"><div class="in" id="arts"></div></div>
 <div class="band pink"><div class="in two"><div><h2>Read an editorial in 15 minutes</h2><ol class="facts"><li>Find the main claim and write it in one sentence.</li><li>Note two facts you could use in an answer.</li><li>Write the best argument against it.</li><li>Link it to a syllabus topic and close the tab.</li></ol></div>
@@ -115,7 +116,7 @@ ${wrong.length?`<div class="band"><div class="in"><h2>The moves catching you mos
 <div class="band pink"><div class="in two"><div><h2>When a guess is worth it</h2><p style="margin:10px 0">A right answer earns 2 marks and a wrong one costs 0.67. This is what a guess earns on average:</p>
 <div class="row"><span>No option ruled out</span><strong>0.00</strong></div><div class="row"><span>One option ruled out</span><strong>+0.22</strong></div><div class="row"><span>Two options ruled out</span><strong>+0.67</strong></div><p style="margin-top:14px">Skip blind guesses, and answer when you can firmly rule out two options. You must also score 33% in Paper 2 (CSAT), which a mentor called one of the hardest ever in 2025.</p></div>
 <div><h2>What it took to qualify</h2><p style="margin:10px 0">General category Prelims cut-off, out of 200.</p>${CUT.map(([y,v])=>`<div class="bar cut"><span>${y}</span><i style="width:${v}%"></i><b>${v}</b></div>`).join('')}<p style="margin-top:12px">The lowest was in 2023, a paper widely seen as hard. When the paper is hard, the cut-off can fall too, so do not over-attempt in a panic.</p></div></div></div>
-<div class="band"><div class="in"><h2>A plan to 23 May 2027</h2><div class="list">${PLAN.map(([d,n,x])=>`<article><p class="note">${d}</p><h3>${n}</h3><p>${x}</p></article>`).join('')}</div></div></div>
+<div class="band"><div class="in"><h2>A plan to 23 May 2027</h2><div class="list">${PLAN.map(([d,n,x])=>`<article><p class="note">${d}</p><h3>${n}</h3><p>${x}</p></article>`).join('')}</div><p style="margin-top:22px">Have a full year? <a href="#plan">Use the one-year plan</a></p></div></div>
 <div class="band pink"><div class="in"><h2>What this guide is based on</h2><p class="lead">Most reviewers are coaching institutes that also sell courses, so treat them as informed opinion. This is a selection, not every discussion of every paper.</p><ul class="facts">${EXP.map(([a,b])=>`<li><a href="${b}">${a}</a></li>`).join('')}</ul></div></div>`}
 function mock(){if(!S.mock)newMock();const M=S.mock,qs=M.ids.map(by).filter(Boolean),fin=!!M.end,r=qs.filter(q=>M.ans[q.id]===q.a).length,w=qs.filter(q=>q.id in M.ans).length-r;
 main.innerHTML=`<div class="band pink"><div class="in"><h1>${fin?'Your mock result':'Pattern mock'}</h1>${fin?`<div class="score"><div><strong>${marks(r,w)}</strong>out of ${qs.length*2} marks</div><div><strong>${r}</strong>correct</div><div><strong>${w}</strong>wrong</div><div><strong>${qs.length-r-w}</strong>skipped</div><div><strong>${Math.max(1,Math.round((M.end-M.at)/6e4))} min</strong>taken</div></div>
@@ -123,23 +124,70 @@ main.innerHTML=`<div class="band pink"><div class="in"><h1>${fin?'Your mock resu
 <div class="band"><div class="prac">${fin?'':'<div class="clock"><span id="left"></span><span id="clock"></span></div>'}${qs.map((q,i)=>`<fieldset class="mq"><legend>${i+1}. ${q.q}</legend>${q.s?`<ol class="st">${q.s.map(x=>`<li>${x}</li>`).join('')}</ol>`:'<div style="height:10px"></div>'}
 ${q.o.map((o,n)=>`<label><input type="radio" id="q-${q.id}-${n}" name="q-${q.id}" value="${n}"${M.ans[q.id]===n?' checked':''}${fin?' disabled':''}><span>${o}${fin&&n===q.a?' <strong>(correct answer)</strong>':fin&&M.ans[q.id]===n?' <strong>(your answer)</strong>':''}</span></label>`).join('')}
 ${fin?`<div class="why"><h3>${!(q.id in M.ans)?'Skipped':M.ans[q.id]===q.a?'Correct':'Incorrect'}</h3><p>${q.w}</p>${why(q)}<p class="note">Check it in: ${q.r}. Expert review pending.</p></div>`:''}</fieldset>`).join('')}
-${fin?'':'<div class="acts"><button class="btn" data-submit>Submit mock</button></div>'}</div></div>`;tick()}
-function tick(){const c=$('#clock'),M=S.mock;if(!c||!M)return;const s=M.ids.length*72-Math.floor((Date.now()-M.at)/1e3),a=Math.abs(s);c.textContent=`${Math.floor(a/60)}:${String(a%60).padStart(2,'0')} ${s<0?'over time':'left'}`;$('#left').textContent=`${Object.keys(M.ans).length} of ${M.ids.length} answered`}
-setInterval(tick,1000);
+${fin?'':'<div class="acts"><button class="btn" data-submit>Submit mock</button></div>'}</div></div>`;clock()}
+function clock(){const c=$('#clock'),M=S.mock;if(!c||!M)return;const s=M.ids.length*72-Math.floor((Date.now()-M.at)/1e3),a=Math.abs(s);c.textContent=`${Math.floor(a/60)}:${String(a%60).padStart(2,'0')} ${s<0?'over time':'left'}`;$('#left').textContent=`${Object.keys(M.ans).length} of ${M.ids.length} answered`}
+setInterval(clock,1000);
 
-const VIEWS={practice,pattern,guide,news,reading,mock};
+/* Study library and one-year plan (data in library.js) */
+const rooms=h=>`<div class="tabs" role="navigation" aria-label="Reading room" style="margin:16px 0 0">${[['reading','Articles'],['library','Study library'],['plan','One-year plan']].map(([k,n])=>`<a href="#${k}"${k===h?' aria-current="page"':''}>${n}</a>`).join('')}</div>`;
+const srcOf=k=>NC[k]?[NC[k][0],`NCERT Class ${NC[k][1]}`,`https://ncert.nic.in/textbook.php?${k}=0-${NC[k][2]}`]:SC[k];
+const tick=(set,k,name)=>`<input type="checkbox" data-tick="${set}" value="${k}" aria-label="Done: ${name}"${S[set].includes(k)?' checked':''}>`;
+const reads=(id,r)=>`<ul class="tasks">${r.map(([k,x])=>{const[n,by_,u]=srcOf(k);return `<li>${tick('lib',id+'.'+k,n)}<span><a href="${u}">${n}</a> <span class="note">${by_}</span><br>${x}</span></li>`}).join('')}</ul>`;
+const ALLR=[...T.map(t=>({id:t.id,s:t.s,n:t.n,k:'',...LIB[t.id]})),...MORE.map(m=>({...m,s:'more'}))],RN=ALLR.reduce((n,t)=>n+t.r.length,0);
+const libDone=()=>ALLR.reduce((n,t)=>n+t.r.filter(([k])=>S.lib.includes(t.id+'.'+k)).length,0);
+function library(){main.innerHTML=`<div class="band pink"><div class="in"><h1>Study library</h1>${rooms('library')}<p class="lead">${ALLR.length} topics, each with the exact chapters and official pages to study. Everything opens free on the publisher’s own site.</p>
+<div class="filters">${sel('ls','Subject',opt('','All subjects',S.ls)+SUB.map(s=>opt(s.id,s.n,S.ls)).join('')+opt('more','Beyond Prelims topics',S.ls))}${sel('lu','Show',opt('','All topics',S.lu)+opt('todo','Not finished',S.lu))}</div><p id="lc" style="margin-top:14px"></p></div></div>
+<div class="band"><div class="in" id="lib"></div></div>
+<div class="band pink"><div class="in two"><div><h2>One standard book per subject</h2><p style="margin:10px 0">These are printed books that you buy or borrow. NCERTs come first. Get the latest edition, and finish one book instead of sampling three.</p>${BUY.map(([a,b])=>`<div class="row"><span>${b}</span><span class="note">${a}</span></div>`).join('')}</div>
+<div><h2>About these sources</h2><ul class="facts"><li>NCERT is changing its school books. The chapters here match its website on 24 December 2026.</li><li>The old Class 9 history and geography books in many coaching lists are no longer on the NCERT site, so they are not used here.</li><li>For law, trust the Constitution and the Act over any summary.</li><li>For figures, use the latest Survey, Budget or ministry page. Numbers in school books can be old.</li></ul></div></div></div>`;
+$('#ls').addEventListener('input',e=>{S.ls=e.target.value;save();shelf()});$('#lu').addEventListener('input',e=>{S.lu=e.target.value;save();shelf()});shelf()}
+const libCount=()=>{const c=$('#lc');if(c)c.textContent=`${libDone()} of ${RN} readings done`};
+function shelf(){libCount();const a=ALLR.filter(t=>(!S.ls||t.s===S.ls)&&(!S.lu||t.r.some(([k])=>!S.lib.includes(t.id+'.'+k))));
+$('#lib').innerHTML=[...SUB,{id:'more',n:'Beyond Prelims topics'}].map(s=>{const x=a.filter(t=>t.s===s.id);return x.length?`<section class="shelf"><h2>${s.n}</h2>${x.map(t=>`<article class="read"><div><h3>${t.s==='more'?t.n:`<a href="#topic-${t.id}">${t.n}</a>`}</h3>${t.k?`<p>${t.k}</p>`:''}${reads(t.id,t.r)}</div><div><h3>Check yourself</h3><ul>${t.c.map(q=>`<li>${q}</li>`).join('')}</ul>${t.s==='more'?'':`<button class="lnk" data-topic="${t.id}">Practise ${Q.filter(q=>q.t===t.id).length} questions</button>`}</div></article>`).join('')}</section>`:''}).join('')||'<h2>Nothing left here</h2><p class="lead">You have finished every reading in this list.</p>'}
+
+const DAY=864e5,iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`,dt=s=>{const[y,m,d]=s.split('-');return new Date(y,m-1,d)},add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+const monday=d=>add(d,(8-d.getDay())%7),begin=()=>S.start?dt(S.start):monday(new Date()),sh=d=>`${d.getDate()} ${MON[d.getMonth()].slice(0,3)}`,shy=d=>`${sh(d)} ${d.getFullYear()}`;
+const nowWk=()=>Math.min(51,Math.max(0,Math.floor(Math.round((new Date(new Date().setHours(0,0,0,0))-begin())/DAY)/7)));
+/* Seven days: four study days from library.js, then practice, writing with CSAT, and spaced recall */
+const days=i=>{const w=WK[i],ph=PH.findIndex(p=>i+1<=p[2]),pr=w[1].map(tn);
+const fri=pr.length?`Practise on this site: ${pr.join('; ')}. Write down why each wrong answer was wrong.`:'Take a 50-question mock on this site and list the moves that caught you.';
+const sat=ph<3?`${CS[i%CS.length]} (CSAT, 45 minutes). Then write one Mains answer from this week’s news.`:i===51?'Rest. Keep your documents together.':'CSAT: 40 questions in one hour. Then sort the week’s news into topics.';
+const test=i===51?'':(i+1)%4===0&&ph<3?` Then take a ${ph?50:20}-question mock here.`:'';
+const back=[i-1,i-4].filter(x=>x>=0).map(x=>`week ${x+1}`);
+const sun=i===51?'Follow your normal exam-day routine and sleep on time.':back.length?`Recall ${back.join(' and ')} without notes, then check.${test} Finish anything left over.`:'Tidy your notes into one page per topic. Finish anything left over.';
+return [...w[2],['',fri],['',sat],['',sun]]};
+const wkDone=i=>S.wk.filter(k=>k.startsWith(i+'.')).length,DN=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+const HRS={3:[['Main reading','1 hour 30 minutes'],['News','30 minutes'],['Questions','45 minutes'],['Short notes','15 minutes']],6:[['Main reading','3 hours'],['News','45 minutes'],['Questions','1 hour 15 minutes'],['Short notes','30 minutes'],['Recall of older topics','30 minutes']]};
+function plan(i=nowWk()){const b=begin(),mon=add(b,i*7),w=WK[i],ph=PH.find(p=>i+1<=p[2]),left=daysLeft();
+main.innerHTML=`<div class="band pink"><div class="in"><h1>One-year study plan</h1>${rooms('plan')}<p class="lead">52 weeks for Prelims, from your first NCERT to exam day. Every weekday names what to read, and every weekend revises it.</p>
+<div class="filters">${`<label for="ps">Start date<input id="ps" type="date" value="${iso(b)}"></label>`}${sel('ph','Study time a day',opt('3','About 3 hours',S.hrs)+opt('6','About 6 hours',S.hrs))}</div>
+<p style="margin-top:14px">${S.start?'Your plan runs':'Starting now, it would run'} from <strong>${shy(b)}</strong> to <strong>${shy(add(b,363))}</strong>. Weeks begin on Monday. <span id="wc"></span></p>${S.start?'':'<div class="acts"><button class="btn" data-begin>Start this plan</button></div>'}
+${left>0&&left<330?`<p style="margin-top:14px"><strong>Writing Prelims on 23 May 2027?</strong> That is ${Math.floor(left/7)} weeks away, too soon for this plan. Use <a href="#guide">the shorter plan in the guide</a>. This one suits a later attempt, once UPSC announces its date in <a href="${SC.upscc[2]}">the exam calendar</a>.</p>`:''}</div></div>
+<div class="band"><div class="in art"><section><p class="note" style="margin-bottom:4px">${ph[0]}, week ${i+1} of 52, ${sh(mon)} to ${sh(add(mon,6))}</p><h2 style="margin:0 0 10px">${w[0]}</h2><ul class="tasks">${days(i).map(([k,x],n)=>{const s=k&&srcOf(k);return `<li>${tick('wk',i+'.'+n,DN[n])}<span><strong>${DN[n]}</strong> <span class="note">${sh(add(mon,n))}</span><br>${s?`<a href="${s[2]}">${s[0]}</a> <span class="note">${s[1]}</span><br>`:''}${x}</span></li>`}).join('')}</ul>
+<div class="acts">${i?`<a class="btn alt" href="#plan-${i}">Previous week</a>`:''}${i<51?`<a class="btn alt" href="#plan-${i+2}">Next week</a>`:''}</div></section>
+<aside><h2>Each day</h2>${HRS[S.hrs].map(([a,c])=>`<div class="row"><span>${a}</span><strong>${c}</strong></div>`).join('')}<p class="note" style="margin-top:10px">Use <a href="#news">News</a> here with one newspaper.</p>
+${w[1].length?`<h2>Practise this week</h2>${w[1].map(t=>`<p><button class="lnk" data-topic="${t}">${tn(t)}</button></p>`).join('')}`:'<h2>Practise this week</h2><p><button class="lnk" data-newmock="50">Take a 50-question mock</button></p>'}</aside></div></div>
+<div class="band pink"><div class="in"><h2>The whole year</h2>${PH.map(([n,a,z,x])=>`<section class="shelf"><h3>${n}, weeks ${a} to ${z}</h3><p>${x}</p><div class="weeks">${WK.slice(a-1,z).map((v,j)=>{const m=a-1+j;return `<a href="#plan-${m+1}"${m===i?' aria-current="true"':''}><span class="note">Week ${m+1}, ${sh(add(b,m*7))}</span>${v[0]}<span class="note" data-wn="${m}">${wkDone(m)} of 7 days</span></a>`}).join('')}</div></section>`).join('')}</div></div>
+<div class="band"><div class="in two"><div><h2>If you fall behind</h2><ul class="facts"><li>Do not restart. Skip to this week and use Sunday for the most asked topic you missed.</li><li>Weeks 16, 34 and 42 are lighter, so you can catch up.</li><li>With 3 hours a day, read the newer Class 6 to 8 books quickly and slow down from Class 9.</li></ul></div>
+<div><h2>What this plan leaves out</h2><ul class="facts"><li>It covers Paper 1 and CSAT. Your optional subject and full Mains practice need extra time.</li><li>If your exam falls after week 52, repeat weeks 43 to 50 until then.</li><li>The order and pace are our suggestion. No mentor has reviewed them yet.</li></ul></div></div></div>`;
+wkCount();$('#ps').addEventListener('change',e=>{if(!e.target.value)return;S.start=iso(monday(dt(e.target.value)));save();go('plan');plan()});$('#ph').addEventListener('input',e=>{S.hrs=e.target.value;save();plan(i);$('#ph').focus()})}
+const wkCount=()=>{const c=$('#wc');if(c)c.textContent=`${S.wk.length} of 364 days done.`};
+
+const VIEWS={practice,pattern,guide,news,reading,library,plan:()=>plan(),mock};
 function route(){const h=location.hash.slice(1);armed=false;
-if(VIEWS[h])VIEWS[h]();else if(h.startsWith('news-'))story(h.slice(5));else if(h.startsWith('topic-'))topic(h.slice(6));else sheet();
-const a=h.startsWith('news')?'news':h==='mock'?'practice':VIEWS[h]?h:'sheet';document.querySelectorAll('nav a').forEach(x=>x.hash==='#'+a?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
+if(VIEWS[h])VIEWS[h]();else if(h.startsWith('news-'))story(h.slice(5));else if(h.startsWith('topic-'))topic(h.slice(6));else if(/^plan-\d+$/.test(h))plan(Math.min(52,Math.max(1,+h.slice(5)))-1);else sheet();
+const a=h.startsWith('news')?'news':/^(library|plan)/.test(h)?'reading':h==='mock'?'practice':VIEWS[h]?h:'sheet';document.querySelectorAll('nav a').forEach(x=>x.hash==='#'+a?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
 if(last!==undefined&&last!==h){scrollTo(0,0);main.focus({preventScroll:true})}last=h}
 const go=h=>{if(location.hash==='#'+h){route();scrollTo(0,0)}else location.hash=h};
 document.addEventListener('input',e=>{const n=e.target.dataset?.note;if(n){S.notes[n]=e.target.value;save()}
-else if(e.target.type==='radio'&&S.mock&&!S.mock.end){S.mock.ans[e.target.name.slice(2)]=+e.target.value;save();tick()}});
+else if(e.target.dataset?.tick){const k=e.target.dataset.tick,v=e.target.value;S[k]=S[k].filter(x=>x!==v);if(e.target.checked)S[k].push(v);save();libCount();wkCount();if(k==='wk'){const w=v.split('.')[0],n=$(`[data-wn="${w}"]`);if(n)n.textContent=`${wkDone(w)} of 7 days`}}
+else if(e.target.type==='radio'&&S.mock&&!S.mock.end){S.mock.ans[e.target.name.slice(2)]=+e.target.value;save();clock()}});
 document.addEventListener('click',e=>{const b=e.target.closest('button,a[data-go]');if(!b)return;const d=b.dataset;
 if(d.go){e.preventDefault();S.f=none();S.cur=d.go;pick=null;save();go('practice')}
 else if('start' in d){S.f=none();const n=Q.find(q=>!done(q)&&subOf(q)===S.sub)||Q.find(q=>!done(q));if(n)S.cur=n.id;pick=null;save();go('practice')}
 else if(d.topic){S.f={...none(),t:d.topic};const p=pool();S.cur=(p.find(q=>!done(q))||p[0]).id;pick=null;save();go('practice')}
 else if('all' in d){all=true;news()}
+else if('begin' in d){S.start=iso(begin());save();plan(0);$('#ps').focus()}
 else if(d.sub){S.sub=d.sub;save();rows()}
 else if(d.pat){S.pat=d.pat;save();year()}
 else if('mock' in d){if(!S.mock||S.mock.end)newMock();go('mock')}
