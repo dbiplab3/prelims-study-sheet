@@ -1,5 +1,7 @@
 # Prelims study sheet
 
+**Open the website: https://dbiplab3.github.io/prelims-study-sheet/**
+
 A study site for the UPSC Civil Services Prelims (General Studies Paper 1): original practice questions, past-paper patterns, news breakdowns and a reading room. The app is static. When it is published, `build.js` also writes a plain page for every subject, topic and news story, so that search engines can read them. Not affiliated with UPSC.
 
 - `index.html`, `app.js`: page, styles and views
