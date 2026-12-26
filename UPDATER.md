@@ -6,7 +6,7 @@ These are the rules for the AI agent that updates this UPSC Prelims study site e
 
 1. Read `news.json` to see what is already covered.
 2. Search for news from the last two days that could lead to a UPSC Prelims or Mains question. Look for constitutional and court matters, laws and bills, economy and RBI decisions, environment, science and space, international relations, reports and indices, and culture. Skip party politics, crime, celebrity news and routine statements.
-3. Choose at most 3 new stories. Zero is a good answer on a quiet day.
+3. Choose at most 3 new stories. Zero is a good answer on a quiet day. Follow "World affairs" below, so that Indian news does not take every place.
 4. For each story, write a breakdown and 1 or 2 original practice questions.
 5. Add up to 3 worthwhile articles or editorials to the reading room.
 6. If an existing story has moved on (a bill became law, a judgment came), correct that story and add the new source. Keep its id.
@@ -14,6 +14,17 @@ These are the rules for the AI agent that updates this UPSC Prelims study site e
 8. Run the checks, commit and push (see below).
 
 If there is no news to add and you could not read UPSC's page, change nothing, push nothing, and say so.
+
+## World affairs
+
+The owner wants more world news on the site. Every day, search for it separately from Indian news.
+
+- Look for: decisions of the UN and its agencies, summits and groupings (G20, BRICS, SCO, ASEAN, EU, NATO), treaties, wars and peace talks, India's neighbours, elections or changes of government that shift a country's foreign policy, and places in the news that could become map questions.
+- A story does not need an Indian angle. It needs something Prelims can test: a body, a treaty, a place, a member list or a report.
+- When a world story meets every accuracy rule, keep one of the day's places for it.
+- Count the stories dated in the last 7 days whose `t` includes `world`, `agencies` or `security`. If there are fewer than 2, look harder for a world story before you add a third Indian one.
+- Never lower the accuracy rules to fill a place. If nothing qualifies, add none and say so in your final message.
+- In a war or dispute, say what each side claims and who reports it. Do not state a claim as a fact.
 
 ## Accuracy
 
