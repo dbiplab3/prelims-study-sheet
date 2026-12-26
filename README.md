@@ -10,6 +10,7 @@ A study site for the UPSC Civil Services Prelims (General Studies Paper 1): orig
 - `exams.json`: UPSC exam dates, taken only from upsc.gov.in
 - `UPDATER.md`: rules for the AI agent that updates `news.json` and `exams.json` every morning
 - `build.js`: writes the search-friendly pages and `sitemap.xml` into `_site` (run `node build.js`). Nothing in `_site` is edited by hand
+- `feedback.js`: which Google Form receives feedback. The form must not collect email addresses
 - `check.py`: checks both files before anything goes live
 - `.github/workflows/publish.yml`: merges a checked update and publishes to GitHub Pages
 

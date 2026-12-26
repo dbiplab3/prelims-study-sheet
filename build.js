@@ -4,8 +4,8 @@
    Run by .github/workflows/publish.yml: node build.js */
 const fs=require('fs');
 const SITE='https://dbiplab3.github.io/prelims-study-sheet/',NAME='Prelims study sheet',OUT='_site';
-const read=f=>fs.readFileSync(f,'utf8'),JS=['polity.js','more.js','deep.js','bank.js','library.js'];
-const {T,Q,SUB,TR,LIB,NC,SC,SAID,VIEW,PLAN,CUT,EXP,HOT}=new Function(JS.map(read).join('\n')+'\nreturn {T,Q,SUB,TR,LIB,NC,SC,SAID,VIEW,PLAN,CUT,EXP,HOT}')();
+const read=f=>fs.readFileSync(f,'utf8'),JS=['polity.js','more.js','deep.js','bank.js','library.js','feedback.js'];
+const {T,Q,SUB,TR,LIB,NC,SC,SAID,VIEW,PLAN,CUT,EXP,HOT,FEEDBACK}=new Function(JS.map(read).join('\n')+'\nreturn {T,Q,SUB,TR,LIB,NC,SC,SAID,VIEW,PLAN,CUT,EXP,HOT,FEEDBACK}')();
 const news=JSON.parse(read('news.json')),EX=JSON.parse(read('exams.json')),shell=read('index.html');
 const once=(s,a,b)=>{if(s.split(a).length!==2)throw Error('index.html must contain this exactly once: '+a);return s.replace(a,()=>b)};
 
@@ -24,7 +24,7 @@ const srcOf=k=>NC[k]?[NC[k][0],`NCERT Class ${NC[k][1]}`,`https://ncert.nic.in/t
 
 const urls=[],write=(p,s)=>{const d=(OUT+'/'+p).replace(/\/[^/]*$/,'');fs.mkdirSync(d,{recursive:true});fs.writeFileSync(OUT+'/'+p,s)};
 const icons=shell.match(/<svg width="0"[\s\S]*?<\/svg>(?=\s*<header>)/)[0],logo=shell.match(/<svg viewBox="0 0 32 32"[\s\S]*?<\/svg>/)[0];
-const footer=r=>`<footer class="band"><div class="in"><nav class="foot" aria-label="Site pages"><a href="${r}topics/">All topics</a>${SUB.map(s=>`<a href="${r}subjects/${s.id}/">${s.n}</a>`).join('')}<a href="${r}papers/">Practice papers and mocks</a><a href="${r}pattern/">Past-paper pattern</a><a href="${r}guide/">Guide to question traps</a><a href="${r}news/">News for Prelims</a><a href="${r}exam-dates/">UPSC exam dates</a><a href="${r}about/">About this site</a></nav>
+const footer=r=>`<footer class="band"><div class="in"><nav class="foot" aria-label="Site pages"><a href="${r}topics/">All topics</a>${SUB.map(s=>`<a href="${r}subjects/${s.id}/">${s.n}</a>`).join('')}<a href="${r}papers/">Practice papers and mocks</a><a href="${r}pattern/">Past-paper pattern</a><a href="${r}guide/">Guide to question traps</a><a href="${r}news/">News for Prelims</a><a href="${r}exam-dates/">UPSC exam dates</a><a href="${r}about/">About this site</a>${FEEDBACK.form?`<a href="${r}#feedback">Send feedback</a>`:''}</nav>
 <p>All questions are original and written from the pattern of past papers. They are not official UPSC questions, and the answers have not yet been checked by a subject expert. Not affiliated with UPSC.</p></div></footer>`;
 
 /* One page. path ends in / (a folder with index.html). crumbs = [[name, path], ...] between Home and this page. */
@@ -57,13 +57,13 @@ if(index)urls.push([at,mod])}
 /* Every body starts in the tinted band; cut() closes it and opens the next one. */
 const cut=c=>`</div></div><div class="band${c?' '+c:''}"><div class="in">`,go=(r,h,t,alt)=>`<a class="btn${alt?' alt':''}" href="${r}#${h}">${t}</a>`;
 const storyList=(a,r)=>`<div class="list">${a.map(n=>`<article><p class="note">${day(n.on)}</p><a href="${r}news/${n.id}/">${esc(n.h)}</a><p>${esc(n.sum)}</p></article>`).join('')}</div>`;
-const question=(q,i)=>`<article class="q"><h3>${i+1}. ${esc(q.q)}</h3>${q.s?list(q.s.map(esc),'ol'):''}<ol type="A">${q.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ol><details><summary>Show the answer</summary><p><strong>Answer: ${L[q.a]}. ${esc(q.o[q.a])}</strong></p><p>${esc(q.w)}</p><p class="note">Check it in: ${esc(q.r)}. Expert review pending.</p></details></article>`;
+const question=r=>(q,i)=>`<article class="q"><h3>${i+1}. ${esc(q.q)}</h3>${q.s?list(q.s.map(esc),'ol'):''}<ol type="A">${q.o.map(o=>`<li>${esc(o)}</li>`).join('')}</ol><details><summary>Show the answer</summary><p><strong>Answer: ${L[q.a]}. ${esc(q.o[q.a])}</strong></p><p>${esc(q.w)}</p><p class="note">Check it in: ${esc(q.r)}. Expert review pending.${FEEDBACK.form?` <a href="${r}#feedback-${q.id}">Report a mistake</a>`:''}</p></details></article>`;
 
 for(const t of T){const s=sub(t.s),qs=ofTopic(t.id),ns=stories.filter(n=>n.t.includes(t.id)),l=LIB[t.id];
 page(`topics/${t.id}/`,{h1:t.n,title:`${t.n}: UPSC Prelims questions and notes`,crumbs:[['Topics','topics/'],[s.n,`subjects/${s.id}/`]],
 desc:`${qs.length} UPSC Prelims practice questions on ${t.n} with answers and explanations, key facts and free study material. ${t.k[0]}`,
 body:r=>`<!--h1--><p class="lead">${qs.length} original UPSC Prelims practice questions with explained answers, the facts to know first, and what to read.${t.h?` UPSC asked about ${t.h[0]} questions on this topic from 2011 to 2025, ${t.h[1]} of them since 2021.`:''}</p><div class="acts">${go(r,'topic-'+t.id,'Practise and save your score')}</div>
-${cut()}<div class="art"><section><h2>Key facts</h2>${list(t.k.map(esc))}<h2>Practice questions with answers</h2>${qs.map(question).join('')}</section>
+${cut()}<div class="art"><section><h2>Key facts</h2>${list(t.k.map(esc))}<h2>Practice questions with answers</h2>${qs.map(question(r)).join('')}</section>
 <aside><h2>What to read</h2>${list(l.r.map(([k,x])=>{const [n,b,u]=srcOf(k);return `${link(u,n)} <span class="note">${esc(b)}</span><br>${esc(x)}`}))}<h2>Check yourself</h2>${list(l.c.map(esc))}${ns.length?`<h2>In the news</h2>${list(ns.slice(0,8).map(n=>`<a href="${r}news/${n.id}/">${esc(n.h)}</a>`))}`:''}<h2>More ${esc(s.n)} topics</h2>${list(T.filter(x=>x.s===t.s&&x!==t).map(x=>`<a href="${r}topics/${x.id}/">${esc(x.n)}</a>`))}</aside></div>`})}
 
 const YEARS=SUB[0].c.map((_,i)=>2012+i),avg=a=>(sum(a)/a.length).toFixed(1);
@@ -104,7 +104,7 @@ for(const n of stories){const qs=n.q.map(k=>Q.find(q=>q.id===k)).filter(Boolean)
 page(`news/${n.id}/`,{h1:n.h,title:`${n.h} | UPSC notes`,desc:n.sum,mod:full?n.on:undefined,crumbs:[['News','news/']],
 data:[{'@context':'https://schema.org','@type':'Article',headline:n.h,description:n.sum,...(full?{datePublished:n.on}:{}),mainEntityOfPage:`${SITE}news/${n.id}/`,image:SITE+'icon.png',author:{'@type':'Organization',name:NAME,url:SITE+'about/'},publisher:{'@type':'Organization',name:NAME,url:SITE},about:n.t.map(t=>topic(t).n),citation:n.src.map(([,u])=>u)}],
 body:r=>`<!--h1--><p class="lead">${day(n.on)}. ${esc(n.sum)}</p>
-${cut()}<div class="art"><section><h2>What happened</h2>${n.what.map(x=>`<p style="margin-bottom:12px">${esc(x)}</p>`).join('')}<h2>Facts to remember for Prelims</h2>${list(n.facts.map(esc))}<h2>${esc(n.p1)}</h2><p>${esc(n.pro)}</p><h2>${esc(n.p2)}</h2><p>${esc(n.con)}</p><h2>Mains question</h2><p class="stem">${esc(n.m)}</p>${list(n.mp.map(esc),'ol')}${qs.length?`<h2>Practice questions</h2>${qs.map(question).join('')}`:''}</section>
+${cut()}<div class="art"><section><h2>What happened</h2>${n.what.map(x=>`<p style="margin-bottom:12px">${esc(x)}</p>`).join('')}<h2>Facts to remember for Prelims</h2>${list(n.facts.map(esc))}<h2>${esc(n.p1)}</h2><p>${esc(n.pro)}</p><h2>${esc(n.p2)}</h2><p>${esc(n.con)}</p><h2>Mains question</h2><p class="stem">${esc(n.m)}</p>${list(n.mp.map(esc),'ol')}${qs.length?`<h2>Practice questions</h2>${qs.map(question(r)).join('')}`:''}</section>
 <aside><h2>Sources</h2><p class="note">Written by an AI agent from these sources. Confirm key facts in them.</p>${list(n.src.map(([a,u])=>link(u,a)))}<h2>Syllabus topics</h2>${list(n.t.map(t=>`<a href="${r}topics/${t}/">${esc(topic(t).n)}</a>`))}<h2>More news</h2>${list(stories.filter(x=>x!==n&&!x.old).slice(0,6).map(x=>`<a href="${r}news/${x.id}/">${esc(x.h)}</a>`))}</aside></div>`})}
 
 const span=e=>e.hold?'Postponed, new date awaited':day(e.on)+(e.len>1?`, ${e.len} days`:''),exams=[...EX.exams].sort((a,b)=>a.on.localeCompare(b.on));
@@ -117,7 +117,7 @@ body:r=>`<!--h1--><p class="lead">A free study site for the UPSC Civil Services 
 ${cut()}<h2>How the questions are written</h2><p class="lead">All ${Q.length} questions are original and follow the style of past papers. Many were written with the help of AI. Each names a source where you can check the answer. No subject expert has reviewed them yet, so check anything that surprises you.</p>
 <h2 style="margin-top:32px">How the news is written</h2><p class="lead">An AI agent looks for exam-relevant news every morning and writes a breakdown from the sources listed on each page. No person checks it first, so confirm key facts in the source.</p>
 <h2 style="margin-top:32px">Where the data comes from</h2>${list([`Exam dates come only from <a href="${SC.upscc[2]}">UPSC’s website</a>.`,`Past-paper counts follow <a href="https://upscyatra.in/prelims-gs-pyq-analysis">UPSCYatra’s classification</a>.`,'Study material links go to NCERT and official sites.'])}
-<h2 style="margin-top:32px">Your privacy</h2><p class="lead">Your answers, scores and notes stay in your own browser. They are not sent to us.</p><h2 style="margin-top:32px">Found a mistake?</h2><p class="lead"><a href="https://github.com/dbiplab3/prelims-study-sheet/issues">Report it on GitHub</a>.</p>`});
+<h2 style="margin-top:32px">Your privacy</h2><p class="lead">Your answers, scores and notes stay in your own browser. They are not sent to us.${FEEDBACK.form?' If you use the feedback form, we receive only what you write there, its type, the question it is about and the time. It asks for no name or contact details and is stored in Google Forms.':''}</p><h2 style="margin-top:32px">Found a mistake?</h2><p class="lead">${FEEDBACK.form?`<a href="${r}#feedback">Send feedback</a>. You do not need an account.`:'<a href="https://github.com/dbiplab3/prelims-study-sheet/issues">Report it on GitHub</a>.'}</p>`});
 
 /* The app itself: the home page gets readable content, which app.js replaces when it starts. */
 for(const f of fs.readdirSync('.').filter(f=>/^google[0-9a-f]+\.html$/.test(f)||(/\.js$/.test(f)&&f!=='build.js')||['icon.png','news.json','exams.json'].includes(f)))fs.copyFileSync(f,OUT+'/'+f);
