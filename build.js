@@ -4,8 +4,8 @@
    Run by .github/workflows/publish.yml: node build.js */
 const fs=require('fs');
 const SITE='https://dbiplab3.github.io/prelims-study-sheet/',NAME='Prelims study sheet',OUT='_site';
-const read=f=>fs.readFileSync(f,'utf8'),JS=['polity.js','more.js','deep.js','bank.js','library.js','feedback.js'];
-const {T,Q,SUB,TR,LIB,NC,SC,SAID,VIEW,PLAN,CUT,EXP,HOT,FEEDBACK}=new Function(JS.map(read).join('\n')+'\nreturn {T,Q,SUB,TR,LIB,NC,SC,SAID,VIEW,PLAN,CUT,EXP,HOT,FEEDBACK}')();
+const read=f=>fs.readFileSync(f,'utf8'),JS=['polity.js','more.js','deep.js','bank.js','library.js','feedback.js','analytics.js'];
+const {T,Q,SUB,TR,LIB,NC,SC,SAID,VIEW,PLAN,CUT,EXP,HOT,FEEDBACK,ANALYTICS}=new Function(JS.map(read).join('\n')+'\nreturn {T,Q,SUB,TR,LIB,NC,SC,SAID,VIEW,PLAN,CUT,EXP,HOT,FEEDBACK,ANALYTICS}')();
 const news=JSON.parse(read('news.json')),EX=JSON.parse(read('exams.json')),shell=read('index.html');
 const once=(s,a,b)=>{if(s.split(a).length!==2)throw Error('index.html must contain this exactly once: '+a);return s.replace(a,()=>b)};
 
@@ -24,7 +24,7 @@ const srcOf=k=>NC[k]?[NC[k][0],`NCERT Class ${NC[k][1]}`,`https://ncert.nic.in/t
 
 const urls=[],write=(p,s)=>{const d=(OUT+'/'+p).replace(/\/[^/]*$/,'');fs.mkdirSync(d,{recursive:true});fs.writeFileSync(OUT+'/'+p,s)};
 const icons=shell.match(/<svg width="0"[\s\S]*?<\/svg>(?=\s*<header>)/)[0],logo=shell.match(/<svg viewBox="0 0 32 32"[\s\S]*?<\/svg>/)[0];
-const footer=r=>`<footer class="band"><div class="in"><nav class="foot" aria-label="Site pages"><a href="${r}topics/">All topics</a>${SUB.map(s=>`<a href="${r}subjects/${s.id}/">${s.n}</a>`).join('')}<a href="${r}papers/">Practice papers and mocks</a><a href="${r}pattern/">Past-paper pattern</a><a href="${r}guide/">Guide to question traps</a><a href="${r}news/">News for Prelims</a><a href="${r}exam-dates/">UPSC exam dates</a><a href="${r}about/">About this site</a>${FEEDBACK.form?`<a href="${r}#feedback">Send feedback</a>`:''}</nav>
+const footer=r=>`<footer class="band"><div class="in"><nav class="foot" aria-label="Site pages"><a href="${r}topics/">All topics</a>${SUB.map(s=>`<a href="${r}subjects/${s.id}/">${s.n}</a>`).join('')}<a href="${r}papers/">Practice papers and mocks</a><a href="${r}pattern/">Past-paper pattern</a><a href="${r}guide/">Guide to question traps</a><a href="${r}news/">News for Prelims</a><a href="${r}exam-dates/">UPSC exam dates</a><a href="${r}about/">About this site</a>${FEEDBACK.form?`<a href="${r}#feedback">Send feedback</a>`:''}${ANALYTICS.id?'<button type="button" data-cookies>Cookie choices</button>':''}</nav>
 <p>All questions are original and written from the pattern of past papers. They are not official UPSC questions, and the answers have not yet been checked by a subject expert. Not affiliated with UPSC.</p></div></footer>`;
 
 /* One page. path ends in / (a folder with index.html). crumbs = [[name, path], ...] between Home and this page. */
@@ -49,7 +49,8 @@ ${[{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:tra
 ${icons}
 <header><div class="in"><a class="brand" href="${r}" aria-label="${NAME}, home page">${logo}${NAME}</a><nav aria-label="Main">${items.map(([p,n,i])=>`<a href="${r}${p}"${path.startsWith(p)?' aria-current="page"':''}><svg class="ic" aria-hidden="true"><use href="#i-${i}"/></svg>${n}</a>`).join('')}</nav></div></header>
 <main id="main"><div class="band tint"><div class="in"><p role="navigation" aria-label="Breadcrumb" style="margin-bottom:10px">${trail.slice(0,-1).map(([n,p])=>`<a href="${r}${p}">${esc(n)}</a>`).join(' / ')}</p>${body(r).replace('<!--h1-->',`<h1>${esc(h1)}</h1>`)}</div></div></main>
-${footer(r)}
+${footer(r)}${ANALYTICS.id?`
+<script src="${r}analytics.js?v=1"></script>`:''}
 </body>
 </html>
 `);
@@ -117,7 +118,7 @@ body:r=>`<!--h1--><p class="lead">A free study site for the UPSC Civil Services 
 ${cut()}<h2>How the questions are written</h2><p class="lead">All ${Q.length} questions are original and follow the style of past papers. Many were written with the help of AI. Each names a source where you can check the answer. No subject expert has reviewed them yet, so check anything that surprises you.</p>
 <h2 style="margin-top:32px">How the news is written</h2><p class="lead">An AI agent looks for exam-relevant news every morning and writes a breakdown from the sources listed on each page. No person checks it first, so confirm key facts in the source.</p>
 <h2 style="margin-top:32px">Where the data comes from</h2>${list([`Exam dates come only from <a href="${SC.upscc[2]}">UPSC’s website</a>.`,`Past-paper counts follow <a href="https://upscyatra.in/prelims-gs-pyq-analysis">UPSCYatra’s classification</a>.`,'Study material links go to NCERT and official sites.'])}
-<h2 style="margin-top:32px">Your privacy</h2><p class="lead">Your answers, scores and notes stay in your own browser. They are not sent to us.${FEEDBACK.form?' If you use the feedback form, we receive only what you write there, its type, the question it is about and the time. It asks for no name or contact details and is stored in Google Forms.':''}</p><h2 style="margin-top:32px">Found a mistake?</h2><p class="lead">${FEEDBACK.form?`<a href="${r}#feedback">Send feedback</a>. You do not need an account.`:'<a href="https://github.com/dbiplab3/prelims-study-sheet/issues">Report it on GitHub</a>.'}</p>`});
+<h2 style="margin-top:32px">Your privacy</h2><p class="lead">Your answers, scores and notes stay in your own browser. They are not sent to us.${FEEDBACK.form?' If you use the feedback form, we receive only what you write there, its type, the question it is about and the time. It asks for no name or contact details and is stored in Google Forms.':''}</p>${ANALYTICS.id?`<p class="lead">If you accept cookies, we use Google Analytics to count visits. Google receives the pages you open, the site you came from, your approximate location, and your browser and device type. We see totals, not names. Advertising features are switched off. If you decline, Google Analytics does not load. You can change your mind with “Cookie choices” at the bottom of any page.</p>`:''}<h2 style="margin-top:32px">Found a mistake?</h2><p class="lead">${FEEDBACK.form?`<a href="${r}#feedback">Send feedback</a>. You do not need an account.`:'<a href="https://github.com/dbiplab3/prelims-study-sheet/issues">Report it on GitHub</a>.'}</p>`});
 
 /* The app itself: the home page gets readable content, which app.js replaces when it starts. */
 for(const f of fs.readdirSync('.').filter(f=>/^google[0-9a-f]+\.html$/.test(f)||(/\.js$/.test(f)&&f!=='build.js')||['icon.png','news.json','exams.json'].includes(f)))fs.copyFileSync(f,OUT+'/'+f);
@@ -128,7 +129,7 @@ home=home.replace(/<footer[\s\S]*?<\/footer>/,()=>footer(''));
 home=once(home,'</head>',ld({'@context':'https://schema.org','@type':'WebSite',name:NAME,url:SITE,description:'Free practice questions, mock tests and news breakdowns for the UPSC Civil Services Prelims.',inLanguage:'en-IN'})+'\n</head>');
 write('index.html',home);urls.unshift([SITE,news.updated]);
 page('404/',{index:false,h1:'Page not found',title:`Page not found | ${NAME}`,desc:'This page does not exist.',body:()=>`<!--h1--><p class="lead">The page may have moved. Try the <a href="${SITE}">home page</a> or <a href="${SITE}topics/">all topics</a>.</p>`});
-write('404.html',fs.readFileSync(OUT+'/404/index.html','utf8').replace('<meta name="robots" content="max-snippet:-1,max-image-preview:large">','<meta name="robots" content="noindex">').replace(/<link rel="canonical"[^>]*>\n/,'').replace(/(href=")\.\.\//g,'$1'+SITE));
+write('404.html',fs.readFileSync(OUT+'/404/index.html','utf8').replace('<meta name="robots" content="max-snippet:-1,max-image-preview:large">','<meta name="robots" content="noindex">').replace(/<link rel="canonical"[^>]*>\n/,'').replace(/((?:href|src)=")\.\.\//g,'$1'+SITE));
 fs.rmSync(OUT+'/404',{recursive:true});
 write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u,m])=>`<url><loc>${u}</loc>${m?`<lastmod>${m}</lastmod>`:''}</url>`).join('\n')}\n</urlset>\n`);
 console.log(`Built ${urls.length} pages into ${OUT}`);
