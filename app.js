@@ -1,4 +1,4 @@
-/* Views and state. Study content lives in polity.js, more.js, deep.js and bank.js; the library and plan in library.js.
+/* Views and state. Study content lives in polity.js, more.js, deep.js, bank.js and bank2.js; the library and plan in library.js.
    News, news questions and reading articles live in news.json, and UPSC exam dates in exams.json. The daily agent updates both. */
 (async()=>{
 /* news.json and exams.json are data: escape every string before it reaches the page, and allow https links only. */
@@ -26,7 +26,8 @@ const fresh=W.filter(n=>!n.old),old=W.filter(n=>n.old);
 const lead=()=>!W.length?NONE:`<div class="lead2"><div class="big"><p>${W[0].d}</p><a href="#news-${W[0].id}">${W[0].h}</a><p style="margin-top:12px">${W[0].sum}</p><ul>${W[0].facts.slice(0,3).map(f=>`<li>${f}</li>`).join('')}</ul></div><div class="side">${fresh.slice(1,4).map(item).join('')}</div></div>`;
 const cse=()=>nextEx().find(e=>e.id.startsWith('cse-p')&&!e.hold),daysLeft=()=>cse()?gap(cse().on):0;
 
-function rows(){$('#rows').innerHTML=T.filter(t=>t.s===S.sub).map(t=>`<div class="row"><a href="#topic-${t.id}">${t.n}</a><div class="bubs">${Q.filter(q=>q.t===t.id).map(bub).join('')}</div></div>`).join('');
+/* The home sheet shows ten questions of each topic at a time: the ten that hold the first one not yet answered. */
+function rows(){$('#rows').innerHTML=T.filter(t=>t.s===S.sub).map(t=>{const qs=Q.filter(q=>q.t===t.id),n=qs.findIndex(q=>!done(q)),at=Math.floor((n<0?qs.length-1:n)/10)*10;return `<div class="row"><div class="nm"><a href="#topic-${t.id}">${t.n}</a><br><span class="note">${qs.filter(done).length} of ${qs.length} answered</span></div><div class="bubs">${qs.slice(at,at+10).map((q,i)=>bub(q,at+i)).join('')}</div></div>`}).join('');
 document.querySelectorAll('[data-sub]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sub===S.sub))}
 function sheet(){const d=Q.filter(done),r=d.filter(right).length,dl=daysLeft();main.innerHTML=`<div class="band tint"><div class="in top"><div>
 <h1>Study what UPSC keeps asking</h1><p class="lead">Practise by topic, follow the news that matters and read with a purpose, across all of General Studies Paper 1.</p>
@@ -110,7 +111,7 @@ $('#arts').innerHTML=a.map(r=>{const x=S.read.includes(r.id);return `<article cl
 
 const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const HALF={pol:8,eco:8,env:8,his:8,geo:6,sci:6,int:6};
-/* Papers and mocks. A mock's kind k is 'p1' (fixed paper 1, from bank.js), 'sub-pol' (subject test) or '20', '50', '100' (random, in the usual subject mix).
+/* Papers and mocks. A mock's kind k is 'p1' (fixed paper 1, from bank.js or bank2.js), 'sub-pol' (subject test) or '20', '50', '100' (random, in the usual subject mix).
    Stepping through a 50-question paper 17 at a time mixes the subjects in an order that never changes. */
 const PAPERS=[...new Set(Q.map(q=>q.p).filter(Boolean))].sort((a,b)=>a-b).map(p=>{const a=Q.filter(q=>q.p===p);return {k:'p'+p,n:`Practice paper ${p}`,ids:a.map((_,i)=>a[i*17%a.length].id)}});
 const draw=(s,n)=>shuffle(Q.filter(q=>subOf(q)===s)).slice(0,n).map(q=>q.id),mix=(s,k)=>k==='100'?HALF[s.id]*2:k==='50'?HALF[s.id]:s.quota;
