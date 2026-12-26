@@ -50,7 +50,7 @@ ${icons}
 <header><div class="in"><a class="brand" href="${r}" aria-label="${NAME}, home page">${logo}${NAME}</a><nav aria-label="Main">${items.map(([p,n,i])=>`<a href="${r}${p}"${path.startsWith(p)?' aria-current="page"':''}><svg class="ic" aria-hidden="true"><use href="#i-${i}"/></svg>${n}</a>`).join('')}</nav></div></header>
 <main id="main"><div class="band tint"><div class="in"><p role="navigation" aria-label="Breadcrumb" style="margin-bottom:10px">${trail.slice(0,-1).map(([n,p])=>`<a href="${r}${p}">${esc(n)}</a>`).join(' / ')}</p>${body(r).replace('<!--h1-->',`<h1>${esc(h1)}</h1>`)}</div></div></main>
 ${footer(r)}${ANALYTICS.id?`
-<script src="${r}analytics.js?v=1"></script>`:''}
+<script src="${r}analytics.js?v=2"></script>`:''}
 </body>
 </html>
 `);
