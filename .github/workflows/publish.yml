@@ -1,19 +1,30 @@
 # main: check the site and publish it to GitHub Pages.
+# pull requests: check and build, but publish nothing.
 # claude/news-*: check the daily agent's update, merge it into main, then publish.
 name: Publish site
 on:
   push:
     branches: [main, 'claude/news-*']
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: site
+  group: ${{ github.event_name == 'pull_request' && github.ref || 'site' }}
   cancel-in-progress: false
 
 jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 check.py
+      - run: node build.js
+
   merge-news:
     if: startsWith(github.ref_name, 'claude/news-')
     runs-on: ubuntu-latest
@@ -63,7 +74,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 check.py
-      - run: mkdir _site && cp index.html icon.png *.js news.json exams.json _site/
+      - run: node build.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
       - id: deploy
