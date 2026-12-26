@@ -1,6 +1,6 @@
 # Prelims study sheet
 
-A study site for the UPSC Civil Services Prelims (General Studies Paper 1): original practice questions, past-paper patterns, news breakdowns and a reading room. It is a static site with no build step. Not affiliated with UPSC.
+A study site for the UPSC Civil Services Prelims (General Studies Paper 1): original practice questions, past-paper patterns, news breakdowns and a reading room. The app is static. When it is published, `build.js` also writes a plain page for every subject, topic and news story, so that search engines can read them. Not affiliated with UPSC.
 
 - `index.html`, `app.js`: page, styles and views
 - `polity.js`, `more.js`, `deep.js`: topics, questions, pattern data and the guide
@@ -9,6 +9,7 @@ A study site for the UPSC Civil Services Prelims (General Studies Paper 1): orig
 - `news.json`: news stories, their questions and the reading room
 - `exams.json`: UPSC exam dates, taken only from upsc.gov.in
 - `UPDATER.md`: rules for the AI agent that updates `news.json` and `exams.json` every morning
+- `build.js`: writes the search-friendly pages and `sitemap.xml` into `_site` (run `node build.js`). Nothing in `_site` is edited by hand
 - `check.py`: checks both files before anything goes live
 - `.github/workflows/publish.yml`: merges a checked update and publishes to GitHub Pages
 

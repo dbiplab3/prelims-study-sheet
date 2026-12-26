@@ -206,10 +206,12 @@ main.innerHTML=`<div class="band tint"><div class="in"><p><a href="#exams">All e
 <div class="band"><div class="in art"><section><h2>News to revise for this exam</h2>${ns.length?newsList(ns):`<p>${e.t===null?'This exam mainly tests technical or departmental subjects, so no news list is given.':'No matching story yet. The daily update will add them here.'}</p>`}${ns.length?'<p style="margin-top:22px"><a href="#news">See all news breakdowns</a></p>':''}</section>
 <aside><h2>${ic('cal')}Dates</h2>${row('Exam begins',e.hold?'Awaited':long(e.on))}${row('Length',e.len>1?e.len+' days':'1 day')}${e.nt?row('Notification',long(e.nt))+row('Last date to apply',long(e.by)):row('Notification','No separate date given')}<div style="margin-top:14px">${exNote(e)}</div>${/^(cse|ifs)-p/.test(id)?'<h2>Prepare here</h2><p><a href="#practice">Practise questions</a></p><p><a href="#library">Study library</a></p><p><a href="#guide">Guide and short plan</a></p>':''}</aside></div></div>`}
 
+const HOME=document.title;$('.brand').addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();go('sheet')});
 const VIEWS={exams,practice,papers,pattern,guide,news,reading,library,plan:()=>plan(),mock};
 function route(){const h=location.hash.slice(1);armed=false;
 if(VIEWS[h])VIEWS[h]();else if(h.startsWith('news-'))story(h.slice(5));else if(h.startsWith('exam-'))exam(h.slice(5));else if(h.startsWith('topic-'))topic(h.slice(6));else if(/^plan-\d+$/.test(h))plan(Math.min(52,Math.max(1,+h.slice(5)))-1);else sheet();
-const a=/^(news|exam)/.test(h)?'news':/^(library|plan)/.test(h)?'reading':/^(mock|papers)$/.test(h)?'practice':VIEWS[h]?h:'sheet';document.querySelectorAll('nav a').forEach(x=>x.hash==='#'+a?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
+document.title=!h||h==='sheet'?HOME:`${$('h1').textContent} | Prelims study sheet`;
+const a=/^(news|exam)/.test(h)?'news':/^(library|plan)/.test(h)?'reading':/^(mock|papers)$/.test(h)?'practice':VIEWS[h]?h:'sheet';document.querySelectorAll('header nav a').forEach(x=>x.hash==='#'+a?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
 if(last!==undefined&&last!==h){scrollTo(0,0);main.focus({preventScroll:true})}last=h}
 const go=h=>{if(location.hash==='#'+h){route();scrollTo(0,0)}else location.hash=h};
 document.addEventListener('input',e=>{const n=e.target.dataset?.note;if(n){S.notes[n]=e.target.value;save()}
