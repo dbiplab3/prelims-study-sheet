@@ -135,7 +135,7 @@ def exams(topics):
 
 
 def main():
-    news, js = load('news.json'), ''.join(io.open(n, encoding='utf-8').read() for n in ('polity.js', 'more.js', 'deep.js'))
+    news, js = load('news.json'), ''.join(io.open(n, encoding='utf-8').read() for n in ('polity.js', 'more.js', 'deep.js', 'bank.js'))
     old = load(sys.argv[1]) if len(sys.argv) > 1 else None
     topics = set(re.findall(r"\{id:'(\w+)',(?:s:'\w+',)?n:'[^']*',k:", js))
     fixed = set(re.findall(r"\{id:'(\w+)',t:'", js))
