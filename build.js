@@ -4,7 +4,7 @@
    Run by .github/workflows/publish.yml: node build.js */
 const fs=require('fs');
 const SITE='https://dbiplab3.github.io/prelims-study-sheet/',NAME='Prelims study sheet',OUT='_site';
-const read=f=>fs.readFileSync(f,'utf8'),JS=['polity.js','more.js','deep.js','bank.js','library.js','feedback.js','analytics.js'];
+const read=f=>fs.readFileSync(f,'utf8'),JS=['polity.js','more.js','deep.js','bank.js','bank2.js','library.js','feedback.js','analytics.js'];
 const {T,Q,SUB,TR,LIB,NC,SC,SAID,VIEW,PLAN,CUT,EXP,HOT,FEEDBACK,ANALYTICS}=new Function(JS.map(read).join('\n')+'\nreturn {T,Q,SUB,TR,LIB,NC,SC,SAID,VIEW,PLAN,CUT,EXP,HOT,FEEDBACK,ANALYTICS}')();
 const news=JSON.parse(read('news.json')),EX=JSON.parse(read('exams.json')),shell=read('index.html');
 const once=(s,a,b)=>{if(s.split(a).length!==2)throw Error('index.html must contain this exactly once: '+a);return s.replace(a,()=>b)};
