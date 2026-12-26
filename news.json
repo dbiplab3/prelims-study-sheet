@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "lead": "seats",
  "stories": [
   {
@@ -834,6 +834,100 @@
      "https://prsindia.org/billtrack/the-banking-corporate-governance-reforms-bill-2026"
     ]
    ]
+  },
+  {
+   "id": "model-bit",
+   "on": "2026-12-25",
+   "h": "Cabinet reported to clear a new model investment treaty",
+   "sum": "News agencies, citing sources, say the revised template would replace the 2015 model and aims to be friendlier to investors.",
+   "t": [
+    "trade"
+   ],
+   "q": [
+    "n-bit-1"
+   ],
+   "what": [
+    "On 25 December, PTI and ANI reported that the Union Cabinet had approved a revised model Bilateral Investment Treaty. The reports rest on sources, and the official text has not been seen for this story.",
+    "A model treaty is India’s starting template for talks with other countries. It does not by itself change treaties already signed. The new one would replace the model approved in 2015."
+   ],
+   "facts": [
+    "A bilateral investment treaty sets out how each country protects investors from the other.",
+    "India’s earlier model treaty dates from 2015.",
+    "The 2015 model keeps tax matters outside its scope.",
+    "Under the 2015 model, investors must first pursue local remedies, generally for five years, before international arbitration.",
+    "The Union Budget for 2025–26 had announced that the model would be revamped and made more investor-friendly."
+   ],
+   "p1": "The case for change",
+   "pro": "A friendlier template with quicker access to arbitration and stronger protection could build investor confidence and draw more foreign capital. It may also make treaty talks easier to conclude.",
+   "p2": "The concerns",
+   "con": "Quicker access to international arbitration can expose the government to claims sooner. India has also wanted to guard its right to set tax and regulatory policy, a point on which talks with Britain have stalled.",
+   "m": "How should India balance investor protection with its right to regulate in investment treaties? Discuss. (150 words)",
+   "mp": [
+    "Define a bilateral investment treaty and a model text.",
+    "Explain the local remedies rule and the tax exclusion in the 2015 model.",
+    "Note the reported aims of the revision and that its text is awaited.",
+    "Weigh investor confidence against policy space and the risk of claims.",
+    "Suggest clear definitions, time-bound local remedies and careful carve-outs."
+   ],
+   "src": [
+    [
+     "ThePrint (PTI): Cabinet approval",
+     "https://theprint.in/economy/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/3136540/"
+    ],
+    [
+     "The Tribune (ANI): reported features",
+     "https://www.tribuneindia.com/news/business/cabinet-clears-new-investment-treaty-framework-for-faster-resolution-of-foreign-investor-disputes-sources"
+    ],
+    [
+     "ThePrint (Reuters): the 2015 model",
+     "https://theprint.in/world/india-uk-halt-talks-over-bilateral-investment-treaty-pact-unlikely-soon-say-govt-officials/3136407/"
+    ]
+   ]
+  },
+  {
+   "id": "heauv",
+   "on": "2026-12-25",
+   "h": "DRDO tests a long-endurance underwater vehicle in deep water",
+   "sum": "The autonomous vehicle completed three days of deep-dive trials in the Arabian Sea, using Indian autopilot and sonar systems.",
+   "t": [
+    "materials"
+   ],
+   "q": [
+    "n-auv-1"
+   ],
+   "what": [
+    "On 25 December the Defence Ministry announced that DRDO had completed deep-dive trials of its High Endurance Autonomous Underwater Vehicle in the Arabian Sea. The trials ran for three days in December.",
+    "The vehicle made several dives and showed autonomous navigation, guidance and control. Its sonars detected set targets and mapped the seabed. Further trials are planned at greater depths, so this is a test stage and not induction into service."
+   ],
+   "facts": [
+    "The trials were run by the Naval Science and Technological Laboratory of DRDO.",
+    "The sonars came from DRDO’s Naval Physical and Oceanographic Laboratory.",
+    "The Centre for Artificial Intelligence and Robotics, the Indian Navy and Cochin Shipyard also took part.",
+    "The vehicle uses an indigenously developed autopilot.",
+    "The next phase aims at greater depths, more autonomy and long-range communication."
+   ],
+   "p1": "What it offers",
+   "pro": "An underwater vehicle that works on its own can survey the seabed and look for objects without putting a crew at risk. Indian systems on board add to self-reliance in defence technology.",
+   "p2": "What remains",
+   "con": "These were trials. Deeper dives, greater autonomy and long-range communication are still to be proved before the vehicle can be judged ready for service.",
+   "m": "Why do autonomous underwater vehicles matter for India’s maritime security? (150 words)",
+   "mp": [
+    "Describe what an autonomous underwater vehicle does.",
+    "Cite the December 2026 trials and their limits.",
+    "Link to seabed mapping, surveillance and safety of crews.",
+    "Note hurdles such as navigation, power and communication under water.",
+    "Suggest further trials and work with industry."
+   ],
+   "src": [
+    [
+     "DD News: the trials",
+     "https://ddnews.gov.in/en/drdo-successfully-completes-deep-dive-trials-of-indigenous-high-endurance-autonomous-underwater-vehicle-in-arabian-sea/"
+    ],
+    [
+     "The Tribune: trials and next phase",
+     "https://www.tribuneindia.com/news/defence/drdo-conducts-deep-dive-trials-of-autonomous-underwater-vehicle-in-arabian-sea/"
+    ]
+   ]
   }
  ],
  "questions": [
@@ -1050,6 +1144,42 @@
    "a": 3,
    "w": "The bill requires RBI approval for anyone other than the Centre and its undertakings to reach 5% or more of paid-up capital or voting rights.",
    "r": "Banking Corporate Governance Reforms Bill, 2026"
+  },
+  {
+   "id": "n-bit-1",
+   "t": "trade",
+   "z": "reverse",
+   "y": "Statements",
+   "q": "Which of these statements about India’s 2015 Model Bilateral Investment Treaty is/are correct?",
+   "s": [
+    "It allows a foreign investor to start international arbitration without first pursuing local remedies.",
+    "It keeps tax matters outside its scope."
+   ],
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "Statement 1 reverses the rule: the 2015 model requires local remedies to be pursued first, generally for five years. Tax matters are excluded.",
+   "r": "Model Text for the Indian Bilateral Investment Treaty, 2015"
+  },
+  {
+   "id": "n-auv-1",
+   "t": "materials",
+   "z": "near",
+   "y": "Direct",
+   "q": "Sonar, used by underwater vehicles to detect objects and map the seabed, mainly relies on which of these?",
+   "o": [
+    "Radio waves",
+    "Infrared radiation",
+    "Laser pulses",
+    "Sound waves"
+   ],
+   "a": 3,
+   "w": "Sonar uses sound, which travels far in water. Radar uses radio waves, which seawater weakens quickly, and LiDAR uses laser light.",
+   "r": "NCERT Class IX Science, Sound"
   }
  ],
  "articles": [
@@ -1370,6 +1500,36 @@
     "What can a standing committee add to the scrutiny of a bill?"
    ],
    "on": "2026-12-24"
+  },
+  {
+   "id": "r-tp-bit",
+   "s": "eco",
+   "n": "model-bit",
+   "p": "ThePrint",
+   "k": "Report",
+   "h": "India-UK halt talks over bilateral investment treaty, pact unlikely soon, say govt officials",
+   "u": "https://theprint.in/world/india-uk-halt-talks-over-bilateral-investment-treaty-pact-unlikely-soon-say-govt-officials/3136407/",
+   "g": "Shows where India and a partner differ on tax powers and arbitration.",
+   "a": [
+    "Why does India want investors to try local remedies first?",
+    "How is an investment treaty different from a free trade agreement?"
+   ],
+   "on": "2026-12-25"
+  },
+  {
+   "id": "r-tr-auv",
+   "s": "sci",
+   "n": "heauv",
+   "p": "The Tribune",
+   "k": "Report",
+   "h": "DRDO conducts deep-dive trials of autonomous underwater vehicle in Arabian Sea",
+   "u": "https://www.tribuneindia.com/news/defence/drdo-conducts-deep-dive-trials-of-autonomous-underwater-vehicle-in-arabian-sea/",
+   "g": "A short account of what was tested and what comes next.",
+   "a": [
+    "Which tasks can such a vehicle do without a crew?",
+    "Why is communication harder under water?"
+   ],
+   "on": "2026-12-25"
   }
  ]
 }
