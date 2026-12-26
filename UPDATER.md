@@ -23,7 +23,7 @@ If there is no news to add and you could not read UPSC's page, change nothing, p
 - Say what is proposed, passed, in force or pending. Do not predict.
 - Be fair to both sides. Do not take a political position.
 - Questions must have one defensible answer that will still be right next year. Solve each one again from scratch before you save it.
-- If a site blocks you, use another source. Do not work around the block.
+- If a site blocks you, use another source. Do not work around the block. The one exception is `upsc.gov.in`, as "Exam dates" explains.
 - The owner allows these sites in the network settings. Limit searches to them, and expect other sites to be blocked. One blocked site does not mean the rest are, so try at least six of these before you give up:
   - Official: `pib.gov.in`, `rbi.org.in`, `isro.gov.in`, `sci.gov.in`, `ddnews.gov.in`, `newsonair.gov.in`, `un.org`, `wmo.int`, `unesco.org`, `europa.eu`, and `upsc.gov.in` for exam dates
   - Research: `prsindia.org`, `scobserver.in`, `downtoearth.org.in`
@@ -33,7 +33,7 @@ If there is no news to add and you could not read UPSC's page, change nothing, p
 
 `exams.json` holds every UPSC exam date on the site. Candidates apply and travel by these dates, so a wrong date is worse than a late one. Use only `upsc.gov.in`. Never take a date from a news or coaching site.
 
-1. Open `https://www.upsc.gov.in/examination-calendar/`. Look at the annual calendars listed, with their upload dates and file names, and at the forthcoming exams. The page's HTML holds the full links to the PDF files.
+1. Download `https://www.upsc.gov.in/examination-calendar/` with plain `curl -sS --max-time 60` into a new folder under `/tmp`, and read the saved page. UPSC's site refuses WebFetch (403), and the owner has approved this for `upsc.gov.in` only. Do not change the user agent or any header, and fetch only the pages and PDFs you need, once each. If curl is refused too, stop and follow step 5. Look at the annual calendars listed, with their upload dates and file names, and at the forthcoming exams. The page's HTML holds the full links to the PDF files.
 2. Compare it with `cal` in `exams.json`. Also look at `https://www.upsc.gov.in/active-examinations/` and `https://www.upsc.gov.in/` for notices that move or postpone an exam or extend a last date to apply.
 3. Nothing new: set `checked` to today's date in India and change nothing else in the file.
 4. A revised or new calendar, or a notice: download the PDF from `upsc.gov.in` to `/tmp`, and read it (the Read tool opens PDFs). Compare every row with `exams.json`. Then read the changed rows a second time, day and month in the right order (`23.05.2027` is 23 May). If the PDF is a scan you cannot read with certainty, change no dates and report it.
