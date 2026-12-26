@@ -182,28 +182,3 @@ const WK=[
 ['Settle',[],[['','One-page notes only. Open no new source.'],['','Go through your saved questions on this site'],['','Check your admit card, centre and travel time'],['','Light reading, a walk and early sleep']]]];
 
 const CS=['Percentages and ratios','Two reading passages, timed','Averages and mixtures','Number series and patterns','Time, speed and distance','Two reading passages, timed','Time and work','Statements and conclusions','Profit, loss and interest','Two reading passages, timed','Counting and probability','Seating and arrangement puzzles','Divisibility and remainders','Data tables and graphs'];
-
-/* UPSC exams. Every date is from UPSC's Annual Calendar 2027 (as on 20 May 2026), read on 26 December 2026.
-   [id, name, first day, days, notification, last date to apply, group, who it is for, topics for the news list ('' = every topic, null = none)] */
-const EXDOC='https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf',EXON='2026-12-26';
-const DEF=['security','materials','space','maps','world','agencies','rights','parliament','bodies','executive','judiciary','trade','money','climate','culture'];
-const EX=[
-['geo-p','Combined Geo-Scientist (Preliminary)','2027-01-10',1,'2026-09-02','2026-09-22','','Geologists, geophysicists, chemists and hydrogeologists in central government.',['resources','maps','physical','climate','envlaw','space','human','biodiversity']],
-['ese-p','Engineering Services (Preliminary)','2027-01-31',1,'2026-09-16','2026-10-06','','Engineers in central government services.',['trade','money','climate','envlaw','space','materials','digital','resources']],
-['cbi','CBI Deputy Superintendent (departmental)','2027-02-27',2,'2026-12-16','2027-01-05','staff','Serving staff only, through a limited departmental exam.',null],
-['cisf','CISF Assistant Commandant (departmental)','2027-03-14',1,'2026-11-25','2026-12-15','staff','Serving staff only, through a limited departmental exam.',null],
-['nda1','National Defence Academy and Naval Academy (I)','2027-04-11',1,'2026-12-02','2026-12-22','','Entry to the armed forces academies after Class 12.',DEF],
-['cds1','Combined Defence Services (I)','2027-04-11',1,'2026-12-02','2026-12-22','','Officer entry to the armed forces for graduates.',DEF],
-['cse-p','Civil Services (Preliminary)','2027-05-23',1,'2027-01-13','2027-02-02','','The first stage for the IAS, IPS, IFS and other services. This site is built for it.',''],
-['ifs-p','Indian Forest Service (Preliminary)','2027-05-23',1,'2027-01-13','2027-02-02','','Held through the Civil Services Preliminary Examination.',''],
-['ese-m','Engineering Services (Main)','2027-06-18',1,'','','','For those who clear the preliminary stage.',null],
-['ies','Indian Economic Service and Indian Statistical Service','2027-06-18',3,'2027-02-10','2027-03-02','','Economists and statisticians in central government.',['money','trade','agri','markets','world','agencies','human']],
-['geo-m','Combined Geo-Scientist (Main)','2027-06-19',2,'','','','For those who clear the preliminary stage.',null],
-['capf','Central Armed Police Forces, Assistant Commandants','2027-07-04',1,'2027-02-17','2027-03-09','','Officer entry to the central armed police forces.',DEF],
-['cms','Combined Medical Services','2027-07-18',1,'2027-03-03','2027-03-23','','Doctors in central government services.',['biology']],
-['cse-m','Civil Services (Main)','2027-08-20',5,'','','','For those who clear Civil Services Prelims.',''],
-['nda2','National Defence Academy and Naval Academy (II)','2027-09-19',1,'2027-05-12','2027-06-01','','Entry to the armed forces academies after Class 12.',DEF],
-['cds2','Combined Defence Services (II)','2027-09-19',1,'2027-05-12','2027-06-01','','Officer entry to the armed forces for graduates.',DEF],
-['ifs-m','Indian Forest Service (Main)','2027-11-21',7,'','','','For those who clear the preliminary stage.',['biodiversity','climate','species','ecosystem','envlaw','agri','resources','physical','trade','parliament']],
-['steno','Section Officer and Stenographer (departmental)','2027-12-18',2,'2027-09-15','2027-10-05','staff','Serving staff only, through a limited departmental exam.',null]
-].map(([id,n,on,len,nt,by,g,who,t])=>({id,n,on,len,nt,by,g,who,t}));

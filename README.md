@@ -4,10 +4,11 @@ A study site for the UPSC Civil Services Prelims (General Studies Paper 1): orig
 
 - `index.html`, `app.js`: page, styles and views
 - `polity.js`, `more.js`, `deep.js`: topics, questions, pattern data and the guide
-- `library.js`: the study library, the one-year plan and UPSC exam dates (links to NCERT and official sources)
+- `library.js`: the study library and the one-year plan (links to NCERT and official sources)
 - `news.json`: news stories, their questions and the reading room
-- `UPDATER.md`: rules for the AI agent that updates `news.json` every morning
-- `check.py`: checks `news.json` before anything goes live
+- `exams.json`: UPSC exam dates, taken only from upsc.gov.in
+- `UPDATER.md`: rules for the AI agent that updates `news.json` and `exams.json` every morning
+- `check.py`: checks both files before anything goes live
 - `.github/workflows/publish.yml`: merges a checked update and publishes to GitHub Pages
 
 To undo a bad news update, open the commit on GitHub and choose Revert.

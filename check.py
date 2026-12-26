@@ -1,5 +1,5 @@
-"""Checks news.json before it goes live. Usage: python check.py [previous-news.json]
-With a previous file, also checks that nothing was removed and that new stories meet the stricter rules."""
+"""Checks news.json and exams.json before they go live. Usage: python check.py [previous-news.json previous-exams.json]
+With the previous files, also checks that nothing was removed and that new stories and changed exam dates meet the stricter rules."""
 import datetime, io, json, re, sys
 from urllib.parse import urlparse
 
@@ -11,6 +11,8 @@ STORY = {'id': str, 'h': str, 'sum': str, 't': list, 'q': list, 'what': list, 'f
          'pro': str, 'con': str, 'm': str, 'mp': list, 'src': list, 'on': str}
 QUESTION = {'id': str, 't': str, 'z': str, 'y': str, 'q': str, 'o': list, 'a': int, 'w': str, 'r': str}
 ARTICLE = {'id': str, 's': str, 'p': str, 'k': str, 'h': str, 'u': str, 'g': str, 'a': list, 'on': str}
+EXAM = {'id': str, 'n': str, 'on': str, 'len': int, 'who': str, 'u': str}
+WHEN = ('on', 'len', 'nt', 'by', 'hold')
 errors = []
 
 
@@ -67,6 +69,71 @@ def link(u, where):
     return p.hostname.removeprefix('www.')
 
 
+def upsc(u, where):
+    if link(u, where) != 'upsc.gov.in':
+        bad(where, 'the link must be on upsc.gov.in')
+
+
+def exam_day(s, where):
+    try:
+        d = datetime.date.fromisoformat(s)
+        if not datetime.date(2026, 1, 1) <= d <= datetime.date.today() + datetime.timedelta(days=1100):
+            bad(where, f'{s} is not a likely exam date')
+        return d
+    except (ValueError, TypeError):
+        bad(where, f'date must be YYYY-MM-DD, not {s}')
+
+
+def exams(topics):
+    new, today = load('exams.json'), datetime.date.today()
+    old = load(sys.argv[2]) if len(sys.argv) > 2 else None
+    if set(new) != {'checked', 'cal', 'exams'} or set(new['cal']) != {'n', 'on', 'u'}:
+        bad('exams.json', 'top level must be checked, cal (n, on, u) and exams')
+        return
+    checked = date(new['checked'], 'exams checked')
+    date(new['cal']['on'], 'exams cal')
+    upsc(new['cal']['u'], 'exams cal')
+    if any(re.search('[<>]', s) for s in strings(new['cal'])): bad('exams cal', 'HTML is not allowed')
+    ids = [e.get('id') for e in new['exams']]
+    if len(set(ids)) != len(ids): bad('exams', 'two exams share an id')
+    was = {e['id']: e for e in old['exams']} if old else {}
+    moved = 0
+    for e in new['exams']:
+        w = f"exam {e.get('id')}"
+        if not shape(e, EXAM, {'nt', 'by', 'g', 't', 'was', 'hold'}, w):
+            continue
+        upsc(e['u'], w)
+        on = exam_day(e['on'], w)
+        if not 1 <= e['len'] <= 15: bad(w, 'len must be 1 to 15 days')
+        if e.get('g') not in ('', 'staff'): bad(w, 'g must be empty or "staff"')
+        if e.get('hold', True) is not True: bad(w, 'hold is either true or left out')
+        if 'was' in e: exam_day(e['was'], w)
+        if bool(e.get('nt')) != bool(e.get('by')): bad(w, 'give both nt and by, or leave both empty')
+        elif not isinstance(e.get('nt'), str) or not isinstance(e.get('by'), str): bad(w, 'nt and by must be text')
+        elif e['nt']:
+            a, b = exam_day(e['nt'], w), exam_day(e['by'], w)
+            if a and b and on and not a <= b < on: bad(w, 'the order must be notification, last date to apply, exam')
+        t = e.get('t', 0)
+        if not (t is None or t == '' or isinstance(t, list) and t and set(t) <= topics): bad(w, 't must be null, "" or a list of topic ids')
+        p = was.get(e['id'])
+        if p is None: continue
+        if any(p.get(k) != e.get(k) for k in ('n', 'g', 'who', 't')): bad(w, 'only the dates, len, hold, was and u of an existing exam may change')
+        if any(p.get(k) != e.get(k) for k in WHEN):
+            moved += 1
+            if p['u'] == e['u']: bad(w, 'dates changed, so u must link to the new UPSC notice or revised calendar')
+            if not p.get('hold') and datetime.date.fromisoformat(p['on']) < today: bad(w, 'this exam is over, so its dates cannot change')
+        if p['on'] != e['on'] and e.get('was') != p['on']: bad(w, f'the exam moved, so "was" must be {p["on"]}')
+        if p['on'] == e['on'] and p.get('was') != e.get('was'): bad(w, '"was" changes only when the exam date changes')
+    if old:
+        gone = set(was) - set(ids)
+        if gone: bad('exams', f'exams were removed: {", ".join(sorted(gone))}')
+        if moved > 8: bad('exams', f'{moved} exams changed at once, the limit is 8. Ask the owner to check')
+        if len(set(ids) - set(was)) > 30: bad('exams', 'over 30 new exams in one update')
+        if new['checked'] < old['checked']: bad('exams checked', 'cannot go back in time')
+        if new['checked'] != old['checked'] and checked and (today - checked).days > 1: bad('exams checked', 'must be today in India')
+        if new['checked'] == old['checked'] and (moved or set(ids) - set(was)) and checked and (today - checked).days > 1: bad('exams checked', 'update it when dates change')
+
+
 def main():
     news, js = load('news.json'), ''.join(io.open(n, encoding='utf-8').read() for n in ('polity.js', 'more.js', 'deep.js'))
     old = load(sys.argv[1]) if len(sys.argv) > 1 else None
@@ -74,6 +141,7 @@ def main():
     fixed = set(re.findall(r"\{id:'(\w+)',t:'", js))
     if len(topics) < 30 or len(fixed) < 100:
         bad('check.py', f'could not read the study files ({len(topics)} topics, {len(fixed)} questions)')
+    exams(topics)
     if set(news) != {'updated', 'lead', 'stories', 'questions', 'articles'}:
         bad('news.json', 'top level must be updated, lead, stories, questions, articles')
         return
@@ -144,8 +212,8 @@ def main():
 try:
     main()
 except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
-    bad('news.json', f'could not be read: {type(e).__name__} {e}')
+    bad('news.json or exams.json', f'could not be read: {type(e).__name__} {e}')
 if errors:
     print('Not safe to publish:\n- ' + '\n- '.join(errors))
     sys.exit(1)
-print('news.json passed every check')
+print('news.json and exams.json passed every check')
