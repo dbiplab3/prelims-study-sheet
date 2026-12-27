@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "lead": "seats",
  "stories": [
   {
@@ -1083,6 +1083,54 @@
      "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
     ]
    ]
+  },
+  {
+   "id": "elnino-peak",
+   "on": "2026-12-22",
+   "h": "WMO expects a very strong El Niño to peak around January",
+   "sum": "The UN weather agency says the event should weaken slowly in early 2027, but its effects are likely to last well into the year.",
+   "t": [
+    "climate",
+    "physical",
+    "agencies"
+   ],
+   "q": [
+    "n-enso-1",
+    "n-enso-2"
+   ],
+   "what": [
+    "On 22 December the World Meteorological Organization said the present El Niño is close to its peak. It expects the event to peak around January and then weaken gradually.",
+    "In November the sea surface in the key central Pacific region was about 3.2°C warmer than average. WMO forecasts very strong conditions through January to March, and above-normal temperatures over most land areas in that period. It expects effects on health, food, water and economies to continue into 2027."
+   ],
+   "facts": [
+    "El Niño is the warm phase of the El Niño–Southern Oscillation (ENSO). La Niña is the cool phase.",
+    "It is marked by unusually warm water in the central and eastern equatorial Pacific, along with weaker trade winds.",
+    "The Niño 3.4 region, in the central equatorial Pacific, is a standard place to measure its strength.",
+    "El Niño tends to weaken India’s south-west monsoon, but it does not guarantee a poor one.",
+    "WMO is a specialised agency of the United Nations with its headquarters in Geneva."
+   ],
+   "p1": "What early warning offers",
+   "pro": "A forecast months ahead gives governments time to plan water storage, crop choices, disease control and disaster relief before the worst effects arrive.",
+   "p2": "Its limits",
+   "con": "A strong El Niño shifts the odds but does not fix what happens in any one place. Other factors, including the Indian Ocean, also shape rainfall, and poorer countries may lack money to act on warnings.",
+   "m": "Seasonal climate forecasts are only as useful as the action they trigger. Discuss with reference to El Niño and India. (150 words)",
+   "mp": [
+    "Define ENSO and how El Niño forms.",
+    "Link it to the monsoon, heat and water stress, noting that the effect varies.",
+    "Point to other influences such as the Indian Ocean Dipole.",
+    "Suggest steps: reservoir planning, contingency crop plans, heat action plans and food stocks.",
+    "Conclude on turning early warning into early action."
+   ],
+   "src": [
+    [
+     "UN News: the WMO update on El Niño",
+     "https://news.un.org/en/story/2026/12/1169045"
+    ],
+    [
+     "Down To Earth: El Niño to peak in January",
+     "https://www.downtoearth.org.in/climate-change/exceptional-el-ni%C3%B1o-to-peak-in-january-impacts-to-persist-well-into-2027-wmo"
+    ]
+   ]
   }
  ],
  "questions": [
@@ -1448,6 +1496,43 @@
    "a": 0,
    "w": "Article 49 of the Treaty on European Union requires both unanimity and ratification by all members. One refusal at either stage is enough to stop entry.",
    "r": "Treaty on European Union, Article 49"
+  },
+  {
+   "id": "n-enso-1",
+   "t": "physical",
+   "z": "reverse",
+   "y": "Direct",
+   "q": "Which one of the following best describes an El Niño event?",
+   "o": [
+    "Unusual cooling of the central and eastern equatorial Pacific, with stronger trade winds",
+    "A difference in sea surface temperature between the western and eastern Indian Ocean",
+    "Unusual warming of the central and eastern equatorial Pacific, with weaker trade winds",
+    "A seasonal reversal of winds between the Indian Ocean and the Asian landmass"
+   ],
+   "a": 2,
+   "w": "El Niño is the warm phase of ENSO. The first option describes La Niña, the second the Indian Ocean Dipole and the fourth the monsoon.",
+   "r": "NCERT, India: Physical Environment, climate"
+  },
+  {
+   "id": "n-enso-2",
+   "t": "climate",
+   "z": "extreme",
+   "y": "Statements",
+   "q": "Consider the following statements about El Niño:",
+   "s": [
+    "It is the warm phase of the El Niño–Southern Oscillation.",
+    "An El Niño year always brings a deficient south-west monsoon to India.",
+    "Its effect on global average temperature is usually felt most in the year after it begins."
+   ],
+   "o": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "Statement 2 is wrong: El Niño raises the risk of a weak monsoon, but some El Niño years, such as 1997, had normal rainfall. Statements 1 and 3 are correct.",
+   "r": "WMO El Niño updates; India Meteorological Department"
   }
  ],
  "articles": [
@@ -1843,6 +1928,21 @@
     "Why does the writer call membership a matter of security?"
    ],
    "on": "2026-12-17"
+  },
+  {
+   "id": "r-un-enso",
+   "s": "geo",
+   "n": "elnino-peak",
+   "p": "UN News",
+   "k": "Report",
+   "h": "As super El Niño peaks, impact will last through 2027",
+   "u": "https://news.un.org/en/story/2026/12/1169045",
+   "g": "Shows how one Pacific event affects regions in different ways, which is useful for map and climate questions.",
+   "a": [
+    "Which regions face floods and which face drought?",
+    "Why might 2027 be warmer than 2026?"
+   ],
+   "on": "2026-12-22"
   }
  ]
 }
