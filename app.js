@@ -32,6 +32,7 @@ document.querySelectorAll('[data-sub]').forEach(b=>b.setAttribute('aria-pressed'
 function sheet(){const d=Q.filter(done),r=d.filter(right).length,dl=daysLeft();main.innerHTML=`<div class="band tint"><div class="in top"><div>
 <h1>Study what UPSC keeps asking</h1><p class="lead">Practise by topic, follow the news that matters and read with a purpose, across all of General Studies Paper 1.</p>
 <div class="score"><div><strong>${d.length} of ${Q.length}</strong>answered</div><div><strong>${r}</strong>correct</div><div><strong>${marks(r,d.length-r)}</strong>marks</div>${dl>0?`<div><strong>${dl}</strong>days to Prelims ${cse().on.slice(0,4)}</div>`:''}</div>
+<ul class="jump first" aria-label="Study material">${[['study-guide/','Study guide'],['revision/','Revision notes'],['csat/','CSAT paper'],['magazine/','Free magazine']].map(([u,n])=>`<li><a href="${u}">${n}</a></li>`).join('')}</ul>
 <div class="acts"><button class="btn" data-start>${d.length?'Continue practice':'Start practice'}</button><button class="btn alt" data-mock>${begun()?`Continue my ${label(S.mock)}`:'Take a 20-question mock'}</button><a class="btn alt" href="#papers">Papers and mocks</a><a class="btn alt" href="#plan">${S.start?`Open week ${nowWk()+1} of my plan`:'One-year study plan'}</a></div>
 ${W.length?`<p class="latest">Latest: <a href="#news-${W[0].id}">${W[0].h}</a></p>`:''}</div>
 <div class="sheet"><div class="tabs" role="group" aria-label="Subject">${SUB.map(s=>`<button data-sub="${s.id}">${ic(s.id)}${s.n}</button>`).join('')}</div><div id="rows"></div></div></div></div>
