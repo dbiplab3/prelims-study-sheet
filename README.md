@@ -12,6 +12,7 @@ A study site for the UPSC Civil Services Prelims (General Studies Paper 1): orig
 - `csat.js`, `csat-test.js`: the CSAT practice paper, and its clock and marking
 - `guide.js`: syllabus, books and cut-offs for the study guide pages
 - `pyq.js`: past-paper links, a topic and theme for each of 1,000 past questions, and the concepts that link them to news
+- `pyqx.js`: the same index for 1,705 questions from 14 CAPF, CDS and APFC papers
 - `library.js`: the study library and the one-year plan (links to NCERT and official sources)
 - `news.json`: news stories, their questions and the reading room
 - `exams.json`: UPSC exam dates, taken only from upsc.gov.in
