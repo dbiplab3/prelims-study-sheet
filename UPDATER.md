@@ -95,7 +95,7 @@ A story:
 | `t` | 1 to 3 topic ids, from the `T` lists in `polity.js`, `more.js` and `deep.js` |
 | `q` | ids of the practice questions that fit |
 | `what` | two short paragraphs on what happened |
-| `facts` | 3 to 6 facts to remember for Prelims |
+| `facts` | 3 to 6 facts to remember for Prelims. In a story on the Constitution, a law or a court ruling, name the article or section behind each rule or number (for example “Article 81, Lok Sabha maximum: 850”), and add the background UPSC asks for, such as how many times something has been done. Take article numbers from the law, the bill or PRS, never from memory, and leave out any you cannot confirm |
 | `p1`, `pro`, `p2`, `con` | the two sides: a heading and a short paragraph each |
 | `m`, `mp` | a Mains question with a word limit, and 4 or 5 outline points |
 | `src` | list of `[name, https link]`, two or more sites |

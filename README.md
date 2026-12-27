@@ -10,7 +10,8 @@ A study site for the UPSC Civil Services Prelims (General Studies Paper 1): orig
 - `bank2.js`: 710 more questions, 700 of them in practice papers 4 to 17
 - `notes.js`: revision notes for every topic and the quick tables
 - `csat.js`, `csat-test.js`: the CSAT practice paper, and its clock and marking
-- `guide.js`: syllabus, books, cut-offs and past-paper links for the study guide pages
+- `guide.js`: syllabus, books and cut-offs for the study guide pages
+- `pyq.js`: past-paper links, a topic and theme for each of 1,000 past questions, and the concepts that link them to news
 - `library.js`: the study library and the one-year plan (links to NCERT and official sources)
 - `news.json`: news stories, their questions and the reading room
 - `exams.json`: UPSC exam dates, taken only from upsc.gov.in
