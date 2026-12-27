@@ -2,12 +2,15 @@
 
 **Open the website: https://dbiplab3.github.io/prelims-study-sheet/**
 
-A study site for the UPSC Civil Services Prelims (General Studies Paper 1): original practice questions, past-paper patterns, news breakdowns and a reading room. The app is static. When it is published, `build.js` also writes a plain page for every subject, topic and news story, so that search engines can read them. Not affiliated with UPSC.
+A study site for the UPSC Civil Services Prelims (General Studies Paper 1): original practice questions, past-paper patterns, news breakdowns and a reading room. The app is static. When it is published, `build.js` also writes a plain page for every subject, topic and news story, a monthly magazine from `news.json`, and the study guide, so that search engines can read them. Not affiliated with UPSC.
 
 - `index.html`, `app.js`: page, styles and views
 - `polity.js`, `more.js`, `deep.js`: topics, questions, pattern data and the guide
 - `bank.js`: 150 questions in three fixed 50-question practice papers
 - `bank2.js`: 710 more questions, 700 of them in practice papers 4 to 17
+- `notes.js`: revision notes for every topic and the quick tables
+- `csat.js`, `csat-test.js`: the CSAT practice paper, and its clock and marking
+- `guide.js`: syllabus, books, cut-offs and past-paper links for the study guide pages
 - `library.js`: the study library and the one-year plan (links to NCERT and official sources)
 - `news.json`: news stories, their questions and the reading room
 - `exams.json`: UPSC exam dates, taken only from upsc.gov.in
