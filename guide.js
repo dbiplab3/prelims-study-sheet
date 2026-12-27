@@ -14,4 +14,3 @@ const BOOKS={pol:'Indian Polity by M. Laxmikanth',eco:'Indian Economy by Ramesh 
 const U=PDF;
 const CUTS=[[2025,'92.66','89.34','92.00','84.00','82.66',U+'07/civil-services-examination-2025-1.pdf'],[2024,'87.98','85.92','87.28','79.03','74.23',U+'05/civil-services-examination-2024.pdf'],[2023,'75.41','68.02','74.75','59.25','47.82',U+'07/civil-services-examination-2023-1.pdf'],[2022,'88.22','82.83','87.54','74.08','69.35',U+'07/civil-services-examination-2022-1.pdf'],[2021,'87.54','80.14','84.85','75.41','70.71','']];
 /* General studies papers of other UPSC exams, on UPSC's site: [name, link] */
-const OTHER=[['CAPF (Assistant Commandants) 2026, General Ability and Intelligence','07/QP-CAPF-Exam-2026-GENERAL-ABILITY-AND-INTELLIGENCE-200726.pdf'],['CDS (I) 2026, General Knowledge','07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf'],['CDS (II) 2026, General Knowledge','09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf']].map(([n,u])=>[n,U+u]);
