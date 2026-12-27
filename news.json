@@ -5,7 +5,7 @@
   {
    "id": "seats",
    "h": "Lok Sabha can grow to 850 seats under the 107th Amendment",
-   "sum": "The new law raises seats by 50%, freezes state shares until 2051 and clears the way for women’s reservation.",
+   "sum": "The new law raises seats by 50% at the next delimitation, freezes state shares until 2051 and clears the way for women’s reservation.",
    "t": [
     "parliament",
     "federal"
@@ -15,15 +15,16 @@
     "f1"
    ],
    "what": [
-    "Parliament passed the Constitution (132nd Amendment) Bill in the first days of December. After state legislatures ratified it, the President gave assent on 12 December and it became the 107th Amendment Act.",
+    "Parliament passed the Constitution (132nd Amendment) Bill in the first days of December. After at least half the state legislatures ratified it, as Article 368(2) requires, the President gave assent on 12 December and it became the 107th Amendment Act.",
     "Each state’s Lok Sabha and assembly seats go up by half after the next delimitation, which will use the latest published census (2011). One-third reservation for women then takes effect. An earlier version, the 131st Amendment Bill, was defeated in the Lok Sabha in April."
    ],
    "facts": [
-    "Lok Sabha maximum: 850, with up to 815 from states and 35 from Union Territories. It was 550.",
-    "State assembly maximum: 650. It was 500.",
-    "State shares of Lok Sabha seats stay as they are until 2051.",
-    "Ratification by at least half the states: Article 368(2). Manorama Yearbook reports that 21 did so.",
-    "The bill number (132nd) and the Act number (107th) differ. This is an easy trap."
+    "Article 81, Lok Sabha maximum: now 850, with up to 815 from states and 35 from Union Territories. It was 550 (530 and 20).",
+    "Article 170, state assembly maximum: now 650. It was 500. The minimum stays 60.",
+    "Delimitation after each census: Article 82 for the Lok Sabha and Article 170(3) for assemblies. State shares of Lok Sabha seats stay frozen until 2051.",
+    "Delimitation Commissions so far: four, under the Acts of 1952, 1962, 1972 and 2002. The Delimitation Act, 2026 provides for the next one.",
+    "Reserved seats in the Lok Sabha: Article 330 for SCs and STs, 330A for women. In state assemblies: Article 332 for SCs and STs, 332A for women. For Delhi’s assembly: 239AA.",
+    "Article 334A: women’s reservation starts after the first delimitation under the new law. It ends 15 years after the 2023 Act came into force, unless Parliament extends it."
    ],
    "p1": "The case for it",
    "p2": "The case against it",
@@ -45,6 +46,10 @@
     [
      "Manorama Yearbook: assent and ratification",
      "https://www.manoramayearbook.in/current-affairs/india/2026/12/14/president-murmu-assent-to-bills-linked-to-delimitation-women-s-reservation.html"
+    ],
+    [
+     "PRS: text of the Bill as introduced (PDF)",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2026/Text_Constitution_(132nd)_Amendment_Bill_2026.pdf"
     ]
    ],
    "on": "2026-12-12"
