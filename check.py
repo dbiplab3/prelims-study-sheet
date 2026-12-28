@@ -2,6 +2,8 @@
 With the previous files, also checks that nothing was removed and that new stories and changed exam dates meet the stricter rules."""
 import datetime, io, json, re, sys
 from urllib.parse import urlparse
+sys.dont_write_bytecode = True  # leave no cache folder for the agents to commit by mistake
+from pastq import themes
 
 HM = ['Only one', 'Only two', 'All three', 'None']
 MOVES = {'swap', 'near', 'reverse', 'scope', 'exception', 'extreme', 'infer', 'case', 'fact'}
@@ -11,6 +13,8 @@ STORY = {'id': str, 'h': str, 'sum': str, 't': list, 'q': list, 'what': list, 'f
          'pro': str, 'con': str, 'm': str, 'mp': list, 'src': list, 'on': str}
 QUESTION = {'id': str, 't': str, 'z': str, 'y': str, 'q': str, 'o': list, 'a': int, 'w': str, 'r': str}
 ARTICLE = {'id': str, 's': str, 'p': str, 'k': str, 'h': str, 'u': str, 'g': str, 'a': list, 'on': str}
+MAG = {'one': 110, 'why': 220}
+EXTRA = {'id': str, 'on': str, 'k': str, 'n': str, 'w': str, 'r': str, 'src': list}
 EXAM = {'id': str, 'n': str, 'on': str, 'len': int, 'who': str, 'u': str}
 WHEN = ('on', 'len', 'nt', 'by', 'hold')
 errors = []
@@ -134,6 +138,33 @@ def exams(topics):
         if new['checked'] == old['checked'] and (moved or set(ids) - set(was)) and checked and (today - checked).days > 1: bad('exams checked', 'update it when dates change')
 
 
+def texts(v, low, high, longest):
+    return isinstance(v, list) and low <= len(v) <= high and all(isinstance(x, str) and len(x) <= longest for x in v)
+
+
+def magazine(g, known, w):
+    """The magazine part of a story: summary line, why it matters, background, table and past questions."""
+    if not isinstance(g, dict):
+        bad(w, '"mag" must be an object')
+        return
+    for k in set(g) - {'one', 'gs', 'why', 'bg', 'tb', 'pq'}: bad(w, f'unknown field "{k}" in "mag"')
+    for k, most in MAG.items():
+        if not isinstance(g.get(k), str) or not g[k].strip(): bad(w, f'"{k}" is missing from "mag"')
+        elif len(g[k]) > most: bad(w, f'"{k}" is over {most} characters')
+    if not re.fullmatch(r'GS [1-4]( and GS [1-4])?', str(g.get('gs'))): bad(w, '"gs" must look like "GS 2" or "GS 2 and GS 3"')
+    if not texts(g.get('bg'), 1, 3, 600) or not all(x.strip() for x in g['bg']): bad(w, '"bg" needs 1 to 3 paragraphs of up to 600 characters')
+    if 'tb' in g:
+        t = g['tb']
+        if not (isinstance(t, list) and len(t) == 3 and isinstance(t[0], str) and t[0] and texts(t[1], 2, 4, 40) and isinstance(t[2], list)
+                and 2 <= len(t[2]) <= 8 and all(texts(r, len(t[1]), len(t[1]), 140) for r in t[2])):
+            bad(w, '"tb" must be [title, 2 to 4 column names, 2 to 8 rows], each row as long as the column names')
+    if 'pq' in g:
+        if not texts(g['pq'], 1, 5, 40) or len(set(g['pq'])) != len(g['pq']): bad(w, '"pq" needs 1 to 5 different past questions, or leave it out')
+        else:
+            for x in g['pq']:
+                if x not in known: bad(w, f'"{x}" is not a past question in pyq.js or pyqx.js')
+
+
 def main():
     news, js = load('news.json'), ''.join(io.open(n, encoding='utf-8').read() for n in ('polity.js', 'more.js', 'deep.js', 'bank.js', 'bank2.js'))
     old = load(sys.argv[1]) if len(sys.argv) > 1 else None
@@ -142,22 +173,24 @@ def main():
     if len(topics) < 30 or len(fixed) < 100:
         bad('check.py', f'could not read the study files ({len(topics)} topics, {len(fixed)} questions)')
     exams(topics)
-    if set(news) != {'updated', 'lead', 'stories', 'questions', 'articles'}:
-        bad('news.json', 'top level must be updated, lead, stories, questions, articles')
+    known = {k for k, _, _ in themes()}
+    if len(known) < 2000: bad('check.py', f'could not read the past questions ({len(known)} found)')
+    if set(news) != {'updated', 'lead', 'stories', 'questions', 'articles', 'extra'}:
+        bad('news.json', 'top level must be updated, lead, stories, questions, articles, extra')
         return
     date(news['updated'], 'updated')
-    ids = {k: [x.get('id') for x in news[k]] for k in ('stories', 'questions', 'articles')}
+    ids = {k: [x.get('id') for x in news[k]] for k in ('stories', 'questions', 'articles', 'extra')}
     for k, v in ids.items():
         if len(set(v)) != len(v):
             bad(k, 'two items share an id')
     if set(ids['questions']) & fixed:
         bad('questions', 'an id is already used in the study files')
     allq = fixed | set(ids['questions'])
-    was = {k: {x['id']: x for x in old[k]} for k in ids} if old else None
+    was = {k: {x['id']: x for x in old.get(k, [])} for k in ids} if old else None
 
     for s in news['stories']:
         w = f"story {s.get('id')}"
-        if not shape(s, STORY, {'old'}, w):
+        if not shape(s, STORY, {'old', 'mag'}, w):
             continue
         d = date(s['on'], w)
         for t in s['t']:
@@ -167,7 +200,10 @@ def main():
         pairs = [x for x in s['src'] if isinstance(x, list) and len(x) == 2]
         if len(pairs) != len(s['src']): bad(w, 'each source must be [name, link]')
         hosts = {link(u, w) for _, u in pairs}
+        if 'mag' in s: magazine(s['mag'], known, w)
+        if was is not None and s['id'] in was['stories'] and 'mag' in was['stories'][s['id']] and 'mag' not in s: bad(w, '"mag" was removed')
         if was is not None and s['id'] not in was['stories']:
+            if 'mag' not in s: bad(w, 'a new story needs "mag", its magazine part')
             if len(hosts) < 2: bad(w, 'a new story needs sources from two different sites')
             if len(s['on']) != 10: bad(w, 'a new story needs a full date')
             elif d and (datetime.date.today() - d).days > 14: bad(w, 'a new story must be from the last 14 days')
@@ -196,6 +232,19 @@ def main():
         if r['s'] not in SUBJECTS: bad(w, f'unknown subject "{r["s"]}"')
         if r.get('n') and r['n'] not in stories: bad(w, f'unknown story "{r["n"]}"')
 
+    for x in news['extra']:
+        w = f"extra {x.get('id')}"
+        if not shape(x, EXTRA, set(), w):
+            continue
+        d = date(x['on'], w)
+        if len(x['on']) != 10: bad(w, 'needs a full date')
+        if x['k'] not in ('scheme', 'report', 'heritage', 'place'): bad(w, f'unknown kind "{x["k"]}"')
+        if len(x['n']) > 110 or len(x['w']) > 220 or len(x['r']) > 220: bad(w, 'keep n under 110 characters, and w and r under 220')
+        for p in x['src']:
+            if isinstance(p, list) and len(p) == 2 and isinstance(p[0], str) and p[0]: link(p[1], w)
+            else: bad(w, 'each source must be [name, link]')
+        if was is not None and x['id'] not in was['extra'] and d and (datetime.date.today() - d).days > 31: bad(w, 'a new entry must be from the last 31 days')
+
     if news['lead'] not in stories: bad('lead', 'must be the id of a story')
     if was is not None:
         for k in ids:
@@ -204,7 +253,7 @@ def main():
         for q in news['questions']:
             p = was['questions'].get(q.get('id'))
             if p and p['o'] != q.get('o'): bad(f"question {q['id']}", 'options changed, which would break saved answers')
-        for k, most in (('stories', 3), ('questions', 6), ('articles', 5)):
+        for k, most in (('stories', 3), ('questions', 6), ('articles', 5), ('extra', 8)):
             n = len(set(ids[k]) - set(was[k]))
             if n > most: bad(k, f'{n} added in one update, the limit is {most}')
 

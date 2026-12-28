@@ -7,8 +7,8 @@ These are the rules for the AI agent that updates this UPSC Prelims study site e
 1. Read `news.json` to see what is already covered.
 2. Search for news from the last two days that could lead to a UPSC Prelims or Mains question. Look for constitutional and court matters, laws and bills, economy and RBI decisions, environment, science and space, international relations, reports and indices, and culture. Skip party politics, crime, celebrity news and routine statements.
 3. Choose at most 3 new stories. Zero is a good answer on a quiet day. Follow "World affairs" below, so that Indian news does not take every place.
-4. For each story, write a breakdown and 1 or 2 original practice questions.
-5. Add up to 3 worthwhile articles or editorials to the reading room.
+4. For each story, write a breakdown, its magazine part (see "The magazine") and 1 or 2 original practice questions.
+5. Add up to 3 worthwhile articles or editorials to the reading room, and up to 3 short entries for schemes, reports, heritage and places.
 6. If an existing story has moved on (a bill became law, a judgment came), correct that story and add the new source. Keep its id.
 7. Check UPSC's exam dates (see "Exam dates"). Do this every day, even when there is no news.
 8. Run the checks, commit and push (see below).
@@ -25,6 +25,20 @@ The owner wants more world news on the site. Every day, search for it separately
 - Count the stories dated in the last 7 days whose `t` includes `world`, `agencies` or `security`. If there are fewer than 2, look harder for a world story before you add a third Indian one.
 - Never lower the accuracy rules to fill a place. If nothing qualifies, add none and say so in your final message.
 - In a war or dispute, say what each side claims and who reports it. Do not state a claim as a fact.
+
+## The magazine
+
+`build.js` turns each month's stories into a magazine issue. Readers use it to revise, so it must be quick to read and complete. Two parts of `news.json` feed it.
+
+**`mag`, in every new story.** It holds what a reader needs beyond the news itself:
+
+- `one`: the single line to remember, under 110 characters. State the fact, not that something happened. Good: “Repo rate 6%, after inflation passed the 6% upper limit.”
+- `why`: why UPSC may ask about it, in one or two sentences under 220 characters. Name what Prelims could test and what Mains could ask. Never say that a question will come.
+- `bg`: 2 short paragraphs of background for someone new to the topic: what the body, law or idea is, and how things reached this point. The accuracy rules cover these too. Open a page that supports each date, number and article, and add that page to the story's `src`.
+- `tb`: a small table, only where it is clearer than sentences, such as old and new limits, two sides' terms, or bodies and their places. Leave it out otherwise.
+- `pq`: past questions on the same theme. Find them with `python3 pastq.py word [word ...]`, which searches our list of themes from the Prelims, CAPF, CDS and APFC papers. Pick up to 5 that a reader of this story should practise, Prelims first. A shared word is not enough: “Current when the voltage changes” does not belong under ocean currents. If nothing fits, leave `pq` out, and the site looks for matches itself.
+
+**`extra`, a list beside the stories.** These are short entries for things Prelims asks that do not need a full story: a new or changed scheme, a report or index and what it says about India, a heritage or culture listing, and a place in the news. Look for them in the pages you already open each day. One official source is enough, or two others that agree. Do not repeat a scheme or report that already has its own story. A place from a story may be added, with that story's source.
 
 ## Accuracy
 
@@ -83,7 +97,7 @@ Change only `news.json` and `exams.json`. The publishing check refuses an update
 
 - `updated`: today's date, `YYYY-MM-DD`. Change it only when you change something else.
 - `lead`: the id of the story shown largest. Pick the most exam-relevant story of the last two weeks.
-- `stories`, `questions`, `articles`: lists. Never remove or rename an item, because readers' saved answers and notes depend on the ids. Copy the field pattern of an existing item.
+- `stories`, `questions`, `articles`, `extra`: lists. Never remove or rename an item, because readers' saved answers and notes depend on the ids. Copy the field pattern of an existing item.
 
 A story:
 
@@ -99,6 +113,26 @@ A story:
 | `p1`, `pro`, `p2`, `con` | the two sides: a heading and a short paragraph each |
 | `m`, `mp` | a Mains question with a word limit, and 4 or 5 outline points |
 | `src` | list of `[name, https link]`, two or more sites |
+| `mag` | the magazine part, required in a new story. An object with the fields below |
+
+The `mag` object:
+
+| Field | Meaning |
+|---|---|
+| `one`, `why` | the line to remember, and why it matters |
+| `gs` | the Mains paper: `GS 2`, or two such as `GS 2 and GS 3` |
+| `bg` | list of 1 to 3 paragraphs, each under 600 characters |
+| `tb` | optional: `[title, [2 to 4 column names], [2 to 8 rows]]`. Each row is a list of texts, as long as the column names. The first column name may be `""` |
+| `pq` | optional: 1 to 5 past questions, written as `pastq.py` prints them, such as `2026-71` or `CDS 2026 II-12` |
+
+An entry in `extra`: `id` starting `x-`, `on` the date it was in the news, `k` its kind (`scheme`, `report`, `heritage`, `place`), `n` its name, `w` and `r` two short texts under 220 characters, `src` a list of `[name, https link]`.
+
+| `k` | `n` | `w` | `r` |
+|---|---|---|---|
+| `scheme` | the scheme or policy | what it does | what to remember: amount, years, ministry |
+| `report` | the report and its publisher | its main finding on India | what to remember: rank, what it measures |
+| `heritage` | the site, craft or custom | what happened | what to remember |
+| `place` | the place | where it is, with a sea, river or border | why it was in the news |
 
 A question: `id` starting `n-`, `t` one topic id, `z` the trap it uses (`swap`, `near`, `reverse`, `scope`, `exception`, `extreme`, `infer`, `case`, `fact`; see `TR` in `deep.js`), `y` one of `Direct`, `Statements`, `Pairs`, `Reasoning`, `Case`, `q` the question, `s` its statements if it has any, `o` four options, `a` the correct option counted from 0, `w` why, `r` where to check it.
 

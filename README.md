@@ -13,10 +13,11 @@ A study site for the UPSC Civil Services Prelims (General Studies Paper 1): orig
 - `guide.js`: syllabus, books and cut-offs for the study guide pages
 - `pyq.js`: past-paper links, a topic and theme for each of 1,000 past questions, and the concepts that link them to news
 - `pyqx.js`: the same index for 1,705 questions from 14 CAPF, CDS and APFC papers
-- `magazine.js`, `magazine-view.js`: extra material for a monthly issue (background, tables, schemes, reports, places), and its folding stories
+- `magazine.js`, `magazine-view.js`: extra material for December 2026 (later stories carry theirs in `news.json`), and the folding stories of an issue
 - `library.js`: the study library and the one-year plan (links to NCERT and official sources)
 - `news.json`: news stories, their questions and the reading room
 - `exams.json`: UPSC exam dates, taken only from upsc.gov.in
+- `pastq.py`: searches the past-question themes, for the daily agent
 - `UPDATER.md`: rules for the AI agent that updates `news.json` and `exams.json` every morning
 - `build.js`: writes the search-friendly pages and `sitemap.xml` into `_site` (run `node build.js`). Nothing in `_site` is edited by hand
 - `feedback.js`: which Google Form receives feedback. The form must not collect email addresses
