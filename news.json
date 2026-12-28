@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27",
- "lead": "seats",
+ "updated": "2026-12-28",
+ "lead": "india-eu-fta",
  "stories": [
   {
    "id": "seats",
@@ -1136,6 +1136,54 @@
      "https://www.downtoearth.org.in/climate-change/exceptional-el-ni%C3%B1o-to-peak-in-january-impacts-to-persist-well-into-2027-wmo"
     ]
    ]
+  },
+  {
+   "id": "ecuador-floods",
+   "on": "2026-12-26",
+   "h": "Ecuador under emergency as El Niño rains cause deadly floods",
+   "sum": "Heavy rains linked to El Niño have killed more than 100 people in Ecuador, which declared a national emergency on 13 December.",
+   "t": [
+    "physical",
+    "maps",
+    "agencies"
+   ],
+   "q": [
+    "n-ecu-1",
+    "n-ecu-2"
+   ],
+   "what": [
+    "Heavy rains linked to El Niño have brought floods and landslides to Ecuador, on South America’s Pacific coast. UN News, citing the authorities’ tally published on 26 December, reported 108 people dead. The government had declared a 90-day national emergency on 13 December.",
+    "The coastal province of Esmeraldas is among the places badly hit. UN News also reported that rain caused oil to spill from a refinery there into two rivers. UN agencies are helping with food, shelter and health supplies. In neighbouring Peru, the World Meteorological Organization has reported flooding and a sharp rise in dengue."
+   ],
+   "facts": [
+    "El Niño is the unusual warming of the central and eastern equatorial Pacific. It usually brings heavy rain to the coasts of Ecuador and northern Peru.",
+    "In normal years, the cold Humboldt (Peru) Current and upwelling keep these coastal waters cool and rich in fish.",
+    "Ecuador takes its name from the equator, which crosses it. It borders Colombia and Peru and has a Pacific coast.",
+    "The Galápagos Islands belong to Ecuador.",
+    "The Integrated Food Security Phase Classification (IPC) has five phases. Phase 4 is Emergency and phase 5 is Catastrophe or Famine."
+   ],
+   "p1": "The case for early action",
+   "pro": "El Niño can be forecast months ahead. Clearing drains, placing relief stocks and preparing health services before the rains can save lives and limit disease.",
+   "p2": "Why it is hard",
+   "con": "A forecast cannot say exactly where the worst rain will fall. Poorer provinces may lack money, sound roads and water systems, so warnings alone do not protect them.",
+   "m": "El Niño affects different parts of the world in opposite ways. Explain with reference to South America and South Asia. (150 words)",
+   "mp": [
+    "Normal Pacific circulation: trade winds, warm water in the west, upwelling off South America.",
+    "El Niño: weaker trade winds and warm water shifting east, with heavy rain in coastal Ecuador and Peru.",
+    "South Asia: higher risk of a weak south-west monsoon, though not a certainty.",
+    "Effects on fisheries, farming, health and infrastructure.",
+    "Preparedness suited to each region, driven by early warnings."
+   ],
+   "src": [
+    [
+     "UN News: El Niño rains in Ecuador",
+     "https://news.un.org/en/story/2026/12/1169077"
+    ],
+    [
+     "WMO: El Niño nears its peak",
+     "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
+    ]
+   ]
   }
  ],
  "questions": [
@@ -1538,6 +1586,47 @@
    "a": 1,
    "w": "Statement 2 is wrong: El Niño raises the risk of a weak monsoon, but some El Niño years, such as 1997, had normal rainfall. Statements 1 and 3 are correct.",
    "r": "WMO El Niño updates; India Meteorological Department"
+  },
+  {
+   "id": "n-ecu-1",
+   "t": "physical",
+   "z": "infer",
+   "y": "Reasoning",
+   "q": "Consider these two statements about El Niño.",
+   "s": [
+    "Fish catches off the coast of Peru tend to fall during a strong El Niño.",
+    "The upwelling of cold, nutrient-rich water off that coast weakens during El Niño."
+   ],
+   "o": [
+    "Both are correct, and 2 explains 1",
+    "Both are correct, but 2 does not explain 1",
+    "1 is correct, but 2 is incorrect",
+    "1 is incorrect, but 2 is correct"
+   ],
+   "a": 0,
+   "w": "Weaker upwelling brings fewer nutrients to the surface, so there is less plankton for fish to feed on. That is why catches fall.",
+   "r": "NCERT Class XI Geography, ocean currents; WMO El Niño updates"
+  },
+  {
+   "id": "n-ecu-2",
+   "t": "maps",
+   "z": "near",
+   "y": "Statements",
+   "q": "Consider the following statements about Ecuador:",
+   "s": [
+    "The equator passes through it.",
+    "It shares a land border with Brazil.",
+    "The Galápagos Islands are part of it."
+   ],
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "Statement 2 is wrong: Ecuador borders only Colombia and Peru. Chile and Ecuador are the two South American countries that do not touch Brazil.",
+   "r": "Any school atlas"
   }
  ],
  "articles": [
@@ -1948,6 +2037,50 @@
     "Why might 2027 be warmer than 2026?"
    ],
    "on": "2026-12-22"
+  },
+  {
+   "id": "r-un-ecu",
+   "s": "geo",
+   "n": "ecuador-floods",
+   "p": "UN News",
+   "k": "Report",
+   "h": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+   "u": "https://news.un.org/en/story/2026/12/1169077",
+   "g": "Shows how a climate event turns into problems of health, water, food and pollution, with places worth finding on a map.",
+   "a": [
+    "Which part of Ecuador is described as badly hit, and why is it vulnerable?",
+    "What risks remain after the water recedes?"
+   ],
+   "on": "2026-12-27"
+  },
+  {
+   "id": "r-dte-nino",
+   "s": "env",
+   "n": "elnino-peak",
+   "p": "Down To Earth",
+   "k": "Analysis",
+   "h": "El Niño is coming. Is India prepared for the challenges ahead?",
+   "u": "https://www.downtoearth.org.in/natural-disasters/el-ni%C3%B1o-is-coming-is-india-prepared-for-the-challenges-ahead",
+   "g": "Turns the El Niño forecast into practical questions on farming, water, crop insurance and heat for India.",
+   "a": [
+    "How should a forecast reach a farmer in time to change a decision?",
+    "Which existing programmes could be better coordinated?"
+   ],
+   "on": "2026-12-26"
+  },
+  {
+   "id": "r-dd-chagos",
+   "s": "int",
+   "p": "DD News",
+   "k": "Analysis",
+   "h": "A 500-year-old letter sparks a new diplomatic storm over the Chagos Islands",
+   "u": "https://ddnews.gov.in/en/a-500-year-old-letter-sparks-a-new-diplomatic-storm-over-the-chagos-islands/",
+   "g": "Useful background on the Chagos dispute, Diego Garcia and the competing claims in the Indian Ocean, a likely map and relations topic.",
+   "a": [
+    "What did the ICJ advise in 2019, and is that opinion binding?",
+    "Why does Diego Garcia matter to India’s neighbourhood?"
+   ],
+   "on": "2026-12-27"
   }
  ]
 }
