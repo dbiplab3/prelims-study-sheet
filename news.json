@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "lead": "india-eu-fta",
  "stories": [
   {
@@ -544,9 +544,9 @@
   },
   {
    "id": "gst-bills",
-   "on": "2026-12-24",
-   "h": "Lok Sabha passes three bills to end arrest powers under GST",
-   "sum": "The amendments, which would also raise the threshold for prosecution, have still to complete the parliamentary process.",
+   "on": "2026-12-28",
+   "h": "Parliament passes three bills to end arrest powers under GST",
+   "sum": "The amendments, which also raise the threshold for prosecution, cleared Parliament on 28 December and await the President’s assent.",
    "t": [
     "money"
    ],
@@ -557,22 +557,22 @@
    ],
    "what": [
     "On 24 December the Lok Sabha passed, by voice vote, bills to amend the Central, Integrated and Union Territory GST Acts. The Finance Minister had introduced them on 21 December. They give effect to changes recommended by the GST Council at its 57th meeting on 8 October.",
-    "The changes would remove officers’ power of arrest, soften punishments and change rules on refunds, input tax credit and registration. The bills had not become law when checked on 25 December."
+    "The changes remove officers’ power of arrest, soften punishments and change rules on refunds, input tax credit and registration. On 28 December the Rajya Sabha returned the bills to the Lok Sabha, completing their passage. They had not become law when checked on 29 December."
    ],
    "facts": [
-    "The bill would omit Section 69 of the CGST Act, 2017, which gives the power of arrest.",
-    "Jail would apply only above ₹5 crore. The present limit is ₹2 crore for most tax offences and ₹1 crore for fake invoices.",
-    "No notice would be issued where the tax amount is below ₹10,000.",
-    "Provisional refunds of 90% would extend to claims arising from an inverted duty structure.",
-    "The central bill is to take effect on 1 April 2027, if enacted."
+    "The amendment omits Section 69 of the CGST Act, 2017, which gives the power of arrest.",
+    "Jail will apply only above ₹5 crore. The earlier limit was ₹2 crore for most tax offences and ₹1 crore for fake invoices.",
+    "No notice will be issued where the tax amount is below ₹10,000.",
+    "Provisional refunds of 90% will extend to claims arising from an inverted duty structure.",
+    "The central and Union Territory changes are to take effect on 1 April 2027."
    ],
    "p1": "The case for the changes",
    "p2": "Points to watch",
    "pro": "Honest mistakes would be less likely to bring criminal action. Small demands would be dropped, and faster refunds would free up working capital. The Tribune’s editorial welcomes this as a move towards trust-based taxation.",
    "con": "Without arrest powers and with a higher threshold, deterrence against fake invoicing has to rest more on prosecution, penalties and data checks. Several reliefs depend on conditions that rules will set later.",
-   "m": "Tax compliance depends on trust as much as on deterrence. Discuss in the light of the proposed GST amendments of 2026. (250 words)",
+   "m": "Tax compliance depends on trust as much as on deterrence. Discuss in the light of the GST amendments of 2026. (250 words)",
    "mp": [
-    "State the status: passed by the Lok Sabha, not yet law.",
+    "State the status: passed by Parliament, assent awaited when checked.",
     "Explain the changes to arrest, prosecution and notices.",
     "Show the gains for small taxpayers and working capital.",
     "Weigh the risk of fraud through fake invoices.",
@@ -594,6 +594,10 @@
     [
      "ThePrint: Lok Sabha passage",
      "https://theprint.in/india/ls-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/3135501/"
+    ],
+    [
+     "ThePrint: Parliament approves the bills",
+     "https://theprint.in/india/parliament-approves-3-gst-amendment-bills/3138573/"
     ]
    ]
   },
@@ -1192,6 +1196,290 @@
      "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027"
     ]
    ]
+  },
+  {
+   "id": "cuba-strike",
+   "on": "2026-12-28",
+   "h": "US air strikes hit Havana; Security Council called to meet",
+   "sum": "The US says it destroyed drones and missiles in Cuba, Cuba denies having offensive weapons, and the UN chief says the attack broke international law.",
+   "t": [
+    "world",
+    "security",
+    "agencies"
+   ],
+   "q": [
+    "n-cuba-1",
+    "n-cuba-2"
+   ],
+   "what": [
+    "On 28 December US aircraft bombed military facilities in Havana. President Donald Trump said they destroyed a military facility and a naval shipyard used for drones, missiles and underwater weapons that threatened the US. Cuba denies having offensive weapons. It reported one person injured and damage to a facility linked to its armed forces.",
+    "Cuba cut diplomatic relations with the US and asked for emergency meetings of the Security Council and the General Assembly. Russia and China requested a Council meeting, set for 29 December in New York. UN Secretary-General António Guterres condemned the strike. India urged restraint, respect for sovereignty and territorial integrity, and a return to dialogue."
+   ],
+   "facts": [
+    "The UN Charter bans the threat or use of force against the territorial integrity or political independence of any state.",
+    "Cuba’s capital is Havana.",
+    "The US runs a naval station at Guantanamo Bay, on Cuba’s south-eastern coast.",
+    "On 28 October 2026 the General Assembly voted 130 to 17, with 25 abstentions, to end the US embargo on Cuba, which has lasted over six decades.",
+    "Russia and China, both permanent members of the Security Council, asked for the meeting on the strike."
+   ],
+   "p1": "What the US says",
+   "pro": "Washington says Cuba was secretly developing and testing attack drones and other weapons that could threaten US territory and shipping. Secretary of State Marco Rubio said the President has a duty to keep the country safe.",
+   "p2": "What Cuba and critics say",
+   "con": "Cuba calls it unprovoked aggression that broke international law and the UN Charter. Russia and Iran back that view, and the UN chief also said the strike violated international law. Some US lawmakers asked why Congress had not approved it.",
+   "m": "The ban on the use of force is only as strong as the institutions that uphold it. Discuss with reference to recent events. (250 words)",
+   "mp": [
+    "State the Charter’s ban on the threat or use of force.",
+    "Set out the US claim of a threat and Cuba’s denial.",
+    "Explain how a permanent member’s veto limits the Security Council.",
+    "Assess the role of the General Assembly and the Secretary-General.",
+    "India’s stand: sovereignty, restraint and dialogue."
+   ],
+   "src": [
+    [
+     "UN News: the UN chief on the strike",
+     "https://news.un.org/en/story/2026/12/1169081"
+    ],
+    [
+     "ThePrint: the US strikes",
+     "https://theprint.in/world/us-strikes-cuban-military-targets-in-long-threatened-operation/3138340/"
+    ],
+    [
+     "The Tribune: Security Council meeting",
+     "https://www.tribuneindia.com/news/cuba-military-strikes/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint"
+    ],
+    [
+     "DD News: India’s response",
+     "https://ddnews.gov.in/en/india-expresses-concern-over-us-military-strike-on-cuba-calls-for-restraint-and-dialogue/"
+    ],
+    [
+     "DD News: Rubio on the strikes",
+     "https://ddnews.gov.in/en/trumps-cuba-strikes-were-targeted-and-precise-says-marco-rubio/"
+    ],
+    [
+     "ThePrint: the retaliation that did not come",
+     "https://theprint.in/world/us-prepared-for-cuba-retaliation-that-never-came/3138798/"
+    ]
+   ],
+   "mag": {
+    "one": "US struck Havana on 28 December 2026; India urged restraint and respect for sovereignty.",
+    "why": "Prelims can test Guantanamo Bay, Havana and UN bodies. Mains can ask about the use of force, the veto and India’s balancing.",
+    "gs": "GS 2",
+    "bg": [
+     "The UN Charter bars states from using or threatening force against another state’s territory or political independence. The UN chief relied on this rule in condemning the strike.",
+     "The US has kept an economic embargo on Cuba for over six decades. Before the strike it had cut off the island’s fuel supply, which deepened an economic crisis. In October 2026 the General Assembly voted by a wide margin to end the embargo."
+    ],
+    "tb": [
+     "The two accounts",
+     [
+      "",
+      "United States",
+      "Cuba"
+     ],
+     [
+      [
+       "Target",
+       "A military facility and naval shipyard",
+       "A facility linked to the armed forces"
+      ],
+      [
+       "Weapons",
+       "Drones, missiles and underwater weapons",
+       "Denies having offensive weapons"
+      ],
+      [
+       "Legal view",
+       "A needed response to a threat",
+       "Aggression that breaks the UN Charter"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "rail-bill",
+   "on": "2026-12-28",
+   "h": "Rajya Sabha passes bill to prepare railway law for bullet trains",
+   "sum": "The Railways (Amendment) Bill creates separate rules for high-speed and other notified railways and tightens passenger safety provisions.",
+   "t": [
+    "parliament",
+    "trade"
+   ],
+   "q": [
+    "n-rail-1",
+    "n-rail-2"
+   ],
+   "what": [
+    "On 28 December the Rajya Sabha passed the Railways (Amendment) Bill, 2026, which amends the Railways Act, 1989 and the National Investigation Agency Act, 2008. It had not yet passed the Lok Sabha. Opposition members wanted a parliamentary committee to examine it first.",
+    "The bill lets the Centre notify a railway, exempt it from provisions of the Act and make separate rules for it. It also sets new penalties for offences such as stone-pelting. The Opposition fears a route to privatisation. The Railway Minister rejected this and said bullet trains would be government-run."
+   ],
+   "facts": [
+    "A new section 2C would let the Centre notify a railway and prescribe separate rules for it.",
+    "Under an amendment to section 5, the Centre may notify an authority or body as safety Commissioner for a notified or public-private railway.",
+    "The maximum jail term under section 153, on endangering safety, would fall from five years to three.",
+    "Stone-pelting would draw a ₹3,000 penalty, and jail of up to one year if it causes damage or injury.",
+    "Malicious train-wrecking under section 150(2) would be added to the Schedule of the NIA Act, 2008.",
+    "The Mumbai–Ahmedabad high-speed corridor is 508 km long."
+   ],
+   "p1": "The case for the bill",
+   "pro": "The first high-speed corridor is nearing operation and the 1989 Act has no framework for it. A general framework can also cover maglev and hyperloop later, and clearer penalties can protect passengers and trains.",
+   "p2": "Concerns",
+   "con": "The Centre gets wide power to exempt notified railways from the Act and set its own rules. PRS also notes that the wider meaning of “railway” applies to the past. Critics wanted committee scrutiny and fear private control.",
+   "m": "Wide rule-making power for new technologies trades scrutiny for flexibility. Discuss with reference to railway law reform. (150 words)",
+   "mp": [
+    "Why high-speed rail needs a legal framework.",
+    "The notified railway category and exemption power.",
+    "Safety oversight and passenger protection.",
+    "Concerns: delegated power, committee scrutiny, privatisation.",
+    "Safeguards: laying rules before Parliament, independent safety checks."
+   ],
+   "src": [
+    [
+     "DD News: Rajya Sabha passage",
+     "https://ddnews.gov.in/en/rajya-sabha-passes-railways-amendment-bill-2026-vaishnaw-rules-out-bullet-train-privatisation-claims/"
+    ],
+    [
+     "The Tribune: passage and objections",
+     "https://www.tribuneindia.com/news/india/rajya-sabha-passes-railway-amendment-bill-amid-opposition-protests-vaishnaw-dismisses-privatisation-fears/"
+    ],
+    [
+     "PRS: the bill",
+     "https://prsindia.org/billtrack/the-railways-amendment-bill-2026"
+    ],
+    [
+     "PRS: bill text",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2026/Railways_(Amendment)_Bill_2026.pdf"
+    ],
+    [
+     "The Tribune: the first bullet train",
+     "https://www.tribuneindia.com/news/india/indias-first-bullet-train-to-hit-tracks-in-2027-surat-vapi-to-get-first-service-vaishnaw"
+    ]
+   ],
+   "mag": {
+    "one": "Rajya Sabha passed a bill giving high-speed rail its own rules; Lok Sabha yet to pass it.",
+    "why": "Prelims can test the Acts amended, the safety Commissioner and the NIA link. Mains can ask about delegated law-making and rail safety.",
+    "gs": "GS 2 and GS 3",
+    "bg": [
+     "The Railways Act, 1989 is the main law on building and running railways. Under section 5 the Centre may appoint the Chief Commissioner and Commissioners of Railway Safety.",
+     "India’s first high-speed corridor runs 508 km from Mumbai to Ahmedabad, mostly on raised viaducts. The Tribune reports that the first passenger service, between Surat and Vapi, is expected in late 2027. The government says operating it needs a new legal framework."
+    ],
+    "tb": [
+     "Some proposed penalties",
+     [
+      "Act",
+      "Consequence"
+     ],
+     [
+      [
+       "Stone-pelting",
+       "₹3,000 penalty"
+      ],
+      [
+       "Stone-pelting causing damage or injury",
+       "Up to 1 year in jail, ₹5,000 fine, or both, plus damages"
+      ],
+      [
+       "Taking away railway linen or other items",
+       "₹2,000 penalty"
+      ],
+      [
+       "Damaging seats or fittings",
+       "₹3,000 penalty"
+      ],
+      [
+       "Obstructing trains with a vehicle left on the track",
+       "Up to 3 years in jail and a fine"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "iip-nov",
+   "on": "2026-12-28",
+   "h": "Industrial growth slows to 2.8% in November",
+   "sum": "Industrial output grew far more slowly than in October, with mining shrinking and fewer working days after a shift in the festive season.",
+   "t": [
+    "trade"
+   ],
+   "q": [
+    "n-iip-1",
+    "n-iip-2"
+   ],
+   "what": [
+    "The Index of Industrial Production (IIP) grew 2.8% in November 2026 over November 2025, according to data released on 28 December. The Tribune reports that October’s growth was 14.2%, revised up from 13.2%, and that economists had expected 4 to 5% for November.",
+    "Manufacturing grew 2.8% and electricity and gas supply 9.8%, while mining fell 4.7%. The statistics ministry linked the slowdown partly to a shift in the festival calendar, which left fewer working days. DD News reports growth of 7.1% for April to November."
+   ],
+   "facts": [
+    "The IIP is released by the Ministry of Statistics and Programme Implementation.",
+    "Its base year is 2022-23. The new series replaced the 2011-12 base in 2026.",
+    "It covers mining, manufacturing, electricity and gas supply, and water supply, sewerage and waste management.",
+    "Manufacturing has the largest weight, 76.06%.",
+    "Use-based groups are primary, capital, intermediate and infrastructure or construction goods, and consumer durables and non-durables."
+   ],
+   "p1": "Reasons not to worry",
+   "pro": "The ministry points to the calendar: the festive season shifted, cutting working days. Growth for April to November, 7.1%, is well above the 4.1% of a year earlier.",
+   "p2": "Reasons for caution",
+   "con": "The figure missed forecasts. Mining shrank, and both consumer durables and non-durables fell, which may point to weaker demand. One month’s data cannot settle which reading is right.",
+   "m": "A single month’s index can mislead policy. Discuss the uses and limits of the Index of Industrial Production. (150 words)",
+   "mp": [
+    "What the IIP measures and who releases it.",
+    "Sector and use-based classification.",
+    "Base year revision and why it matters.",
+    "Limits: volatility, base effect, calendar effect, revisions.",
+    "Read it with other indicators."
+   ],
+   "src": [
+    [
+     "DD News: November figures",
+     "https://ddnews.gov.in/en/indias-industrial-production-growth-at-2-8-in-november-2026/"
+    ],
+    [
+     "The Tribune: growth slows",
+     "https://www.tribuneindia.com/news/business/industrial-output-tanks-to-2-8-down-from-14-2-in-october/"
+    ],
+    [
+     "DD News: the new IIP series",
+     "https://ddnews.gov.in/en/industrial-production-grows-4-9-in-april-as-india-unveils-new-iip-series-with-2022-23-base-year/"
+    ]
+   ],
+   "mag": {
+    "one": "IIP growth was 2.8% in November 2026; mining fell 4.7%. The base year is 2022-23.",
+    "why": "Prelims can test who releases the IIP, its base year and sectors. Mains can ask what short-term indicators say about growth.",
+    "gs": "GS 3",
+    "bg": [
+     "The IIP is a monthly measure of industrial output. Each item and sector carries a weight, and growth is usually reported against the same month a year earlier.",
+     "In 2026 the statistics ministry moved the base year from 2011-12 to 2022-23. The new series updated the weights and added water supply, sewerage and waste management as a sector."
+    ],
+    "tb": [
+     "November 2026 growth, year on year",
+     [
+      "Sector",
+      "Growth"
+     ],
+     [
+      [
+       "Electricity and gas supply",
+       "9.8%"
+      ],
+      [
+       "Water supply and waste management",
+       "5.1%"
+      ],
+      [
+       "Manufacturing",
+       "2.8%"
+      ],
+      [
+       "Mining and quarrying",
+       "-4.7%"
+      ],
+      [
+       "Overall IIP",
+       "2.8%"
+      ]
+     ]
+    ]
+   }
   }
  ],
  "questions": [
@@ -1635,6 +1923,117 @@
    "a": 2,
    "w": "Statement 2 is wrong: Ecuador borders only Colombia and Peru. Chile and Ecuador are the two South American countries that do not touch Brazil.",
    "r": "Any school atlas"
+  },
+  {
+   "id": "n-cuba-1",
+   "t": "maps",
+   "z": "near",
+   "y": "Direct",
+   "q": "The US naval station at Guantanamo Bay is located in which of the following?",
+   "o": [
+    "Puerto Rico",
+    "Cuba",
+    "Panama",
+    "The Bahamas"
+   ],
+   "a": 1,
+   "w": "Guantanamo Bay is on the south-eastern coast of Cuba, where the US keeps a naval station.",
+   "r": "Any school atlas"
+  },
+  {
+   "id": "n-cuba-2",
+   "t": "world",
+   "z": "swap",
+   "y": "Statements",
+   "q": "Consider the following statements about the US strikes on Cuba in December 2026:",
+   "s": [
+    "Russia and China asked for a Security Council meeting on the strikes.",
+    "The UN Secretary-General said the strike violated international law.",
+    "India’s official statement condemned the United States by name."
+   ],
+   "o": [
+    "1 and 3 only",
+    "2 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "Russia and China requested the Council meeting, and the Secretary-General said the strike violated international law. India expressed concern and urged restraint but did not condemn the United States, so statement 3 is wrong.",
+   "r": "UN News and DD News, 28 December 2026"
+  },
+  {
+   "id": "n-rail-1",
+   "t": "parliament",
+   "z": "reverse",
+   "y": "Statements",
+   "q": "Consider the following statements about the Railways (Amendment) Bill, 2026, as introduced in the Rajya Sabha:",
+   "s": [
+    "It allows the Central Government to exempt a notified railway from provisions of the Railways Act, 1989.",
+    "It amends the Schedule of the National Investigation Agency Act, 2008.",
+    "It raises the maximum jail term under section 153, on endangering safety, from three years to five."
+   ],
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "Statements 1 and 2 are correct. Statement 3 reverses the change: the maximum under section 153 falls from five years to three.",
+   "r": "PRS India, the Railways (Amendment) Bill, 2026"
+  },
+  {
+   "id": "n-rail-2",
+   "t": "parliament",
+   "z": "fact",
+   "y": "Direct",
+   "q": "Under section 5 of the Railways Act, 1989, who may appoint the Chief Commissioner of Railway Safety?",
+   "o": [
+    "The President on the advice of the UPSC",
+    "The Chairman of the Railway Board",
+    "The Comptroller and Auditor General",
+    "The Central Government"
+   ],
+   "a": 3,
+   "w": "Section 5 lets the Central Government appoint the Chief Commissioner and Commissioners of Railway Safety.",
+   "r": "Railways Act, 1989, Section 5"
+  },
+  {
+   "id": "n-iip-1",
+   "t": "trade",
+   "z": "fact",
+   "y": "Statements",
+   "q": "Consider the following statements about the Index of Industrial Production (IIP) series introduced in 2026:",
+   "s": [
+    "It is released by the Ministry of Statistics and Programme Implementation.",
+    "Its base year is 2022-23.",
+    "Manufacturing has the largest weight in it."
+   ],
+   "o": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 3,
+   "w": "All three are correct. The statistics ministry releases the index, the new series uses 2022-23, and manufacturing carries about 76% of the weight.",
+   "r": "Ministry of Statistics and Programme Implementation, IIP releases"
+  },
+  {
+   "id": "n-iip-2",
+   "t": "trade",
+   "z": "near",
+   "y": "Direct",
+   "q": "Which of the following was newly included as a sector in the IIP series with base year 2022-23?",
+   "o": [
+    "Water supply, sewerage and waste management",
+    "Mining and quarrying",
+    "Manufacturing",
+    "Construction"
+   ],
+   "a": 0,
+   "w": "Water supply, sewerage and waste management is the new sector. Mining and manufacturing were already covered, and construction is not an IIP sector.",
+   "r": "Ministry of Statistics and Programme Implementation, IIP releases"
   }
  ],
  "articles": [
@@ -2089,7 +2488,70 @@
     "Why does Diego Garcia matter to India’s neighbourhood?"
    ],
    "on": "2026-12-27"
+  },
+  {
+   "id": "r-un-cuba",
+   "s": "int",
+   "n": "cuba-strike",
+   "p": "UN News",
+   "k": "Report",
+   "h": "US military attack on Cuba violates international law says UN chief",
+   "u": "https://news.un.org/en/story/2026/12/1169081",
+   "g": "It sets the strike against the Charter’s rule on force and Cuba’s humanitarian crisis.",
+   "a": [
+    "Which principle of the Charter does the Secretary-General rely on?",
+    "How does the existing crisis in Cuba raise the stakes?"
+   ],
+   "on": "2026-12-28"
+  },
+  {
+   "id": "r-prs-rail",
+   "s": "pol",
+   "n": "rail-bill",
+   "p": "PRS Legislative Research",
+   "k": "Analysis",
+   "h": "The Railways (Amendment) Bill, 2026",
+   "u": "https://prsindia.org/billtrack/the-railways-amendment-bill-2026",
+   "g": "A short neutral account of what the bill changes and the questions it raises.",
+   "a": [
+    "What may the Centre do for a notified railway?",
+    "Which offences and penalties are new?"
+   ],
+   "on": "2026-12-28"
   }
  ],
- "extra": []
+ "extra": [
+  {
+   "id": "x-chad-lake",
+   "on": "2026-12-28",
+   "k": "place",
+   "n": "Lake Province, Chad",
+   "w": "A province of Chad, in central Africa, near the border with Niger.",
+   "r": "Chad’s army reported heavy fighting with Boko Haram at Ligui 3 on 24 December. India condemned the attack.",
+   "src": [
+    [
+     "The Tribune: India on the Chad attack",
+     "https://www.tribuneindia.com/news/world/india-strongly-condemns-chad-terrorist-attack-urges-concerted-action-by-international-community"
+    ],
+    [
+     "DD News: India on the Chad attack",
+     "https://ddnews.gov.in/en/india-strongly-condemns-terrorist-attack-in-chad-calls-for-concerted-international-action/"
+    ]
+   ]
+  },
+  {
+   "id": "x-jjm",
+   "on": "2026-12-28",
+   "k": "scheme",
+   "n": "Jal Jeevan Mission (Har Ghar Jal)",
+   "w": "Gives rural households a tap water connection. 82.76% had one by 15 December 2026, against 17% at its launch.",
+   "r": "Launched August 2019, under the Jal Shakti Ministry. Jal Jeevan Mission 2.0 was approved in March 2026.",
+   "src": [
+    [
+     "DD News: tap water coverage",
+     "https://ddnews.gov.in/en/jal-jeevan-mission-provides-tap-water-connections-to-82-76-of-rural-households/"
+    ]
+   ]
+  }
+ ]
 }
