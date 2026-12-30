@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "lead": "india-eu-fta",
  "stories": [
   {
@@ -1200,7 +1200,7 @@
   {
    "id": "cuba-strike",
    "on": "2026-12-28",
-   "h": "US air strikes hit Havana; Security Council called to meet",
+   "h": "US air strikes hit Havana; Security Council meets but takes no action",
    "sum": "The US says it destroyed drones and missiles in Cuba, Cuba denies having offensive weapons, and the UN chief says the attack broke international law.",
    "t": [
     "world",
@@ -1213,7 +1213,7 @@
    ],
    "what": [
     "On 28 December US aircraft bombed military facilities in Havana. President Donald Trump said they destroyed a military facility and a naval shipyard used for drones, missiles and underwater weapons that threatened the US. Cuba denies having offensive weapons. It reported one person injured and damage to a facility linked to its armed forces.",
-    "Cuba cut diplomatic relations with the US and asked for emergency meetings of the Security Council and the General Assembly. Russia and China requested a Council meeting, set for 29 December in New York. UN Secretary-General António Guterres condemned the strike. India urged restraint, respect for sovereignty and territorial integrity, and a return to dialogue."
+    "Cuba cut diplomatic relations with the US and asked for emergency meetings of the Security Council and the General Assembly. Russia and China requested a Council meeting, held on 29 December. It ended without a resolution or vote. UN Secretary-General António Guterres urged maximum restraint, the US defended the strike, and Russia and China condemned it. India had urged restraint, respect for sovereignty and a return to dialogue."
    ],
    "facts": [
     "The UN Charter bans the threat or use of force against the territorial integrity or political independence of any state.",
@@ -1258,6 +1258,10 @@
     [
      "ThePrint: the retaliation that did not come",
      "https://theprint.in/world/us-prepared-for-cuba-retaliation-that-never-came/3138798/"
+    ],
+    [
+     "UN News: the Security Council meeting",
+     "https://news.un.org/en/story/2026/12/1169085"
     ]
    ],
    "mag": {
@@ -1476,6 +1480,261 @@
       [
        "Overall IIP",
        "2.8%"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "gi-bill",
+   "on": "2026-12-28",
+   "h": "Bill to make GI tags permanent comes to the Rajya Sabha",
+   "sum": "The government wants GI registrations to last without renewal and every genuine producer to be able to use and defend the tag.",
+   "t": [
+    "trade",
+    "culture"
+   ],
+   "q": [
+    "n-gi-1",
+    "n-gi-2"
+   ],
+   "what": [
+    "On 28 December Commerce and Industry Minister Piyush Goyal introduced the Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026 in the Rajya Sabha. It was listed for consideration and passing there on 29 December. It amends the GI Act of 1999.",
+    "The Bill makes registration permanent unless cancelled, lets genuine producers use a GI and act against misuse without registering as authorised users, and adds new offences. It becomes law only after both Houses pass it and the President assents."
+   ],
+   "facts": [
+    "A GI identifies goods whose quality, reputation or other feature is due to their place of origin.",
+    "The GI Registry is in Chennai and covers all of India.",
+    "Under the 1999 Act a registration lasts ten years and can be renewed. The Bill would end the need to renew.",
+    "The Bill cuts the time to oppose a registration from three months to two, with a possible one-month extension.",
+    "Darjeeling Tea was India’s first GI.",
+    "GIs are recognised under the Paris Convention and the WTO’s TRIPS Agreement."
+   ],
+   "p1": "Why change the law",
+   "pro": "Producers would no longer need separate registration to defend their product, tags would not lapse for want of renewal, and protection against imitations with words like style or type would cover all GIs.",
+   "p2": "Points to watch",
+   "con": "Permanent registration leaves cancellation as the way to remove a tag that no longer fits. Wider use of a tag also makes checking quality important, and certification under the Bill is voluntary.",
+   "m": "Geographical indications can raise rural incomes only if they are enforced. Discuss. (150 words)",
+   "mp": [
+    "What a GI is and how it differs from a trade mark.",
+    "The 1999 Act: registry, proprietor and authorised user.",
+    "What the 2026 Bill changes.",
+    "Gaps: awareness, quality control, marketing and protection abroad.",
+    "Way forward."
+   ],
+   "src": [
+    [
+     "PRS: the Bill",
+     "https://prsindia.org/billtrack/the-geographical-indications-of-goods-registration-and-protection-amendment-bill-2026"
+    ],
+    [
+     "DD News: Bill listed in Rajya Sabha",
+     "https://ddnews.gov.in/en/rajya-sabha-to-consider-bill-for-stronger-protection-of-indias-gi-tagged-products-today/"
+    ],
+    [
+     "PIB: background on GI tags",
+     "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc202684942501.pdf"
+    ]
+   ],
+   "mag": {
+    "one": "GI Bill, 2026: registration would be permanent unless cancelled. GI Registry: Chennai.",
+    "why": "Prelims can test the GI Act, the registry and which products hold tags. Mains can ask how GIs help artisans and farmers.",
+    "gs": "GS 3",
+    "bg": [
+     "A geographical indication is a form of intellectual property that ties a product to a place, such as Darjeeling Tea or Channapatna toys. India’s 1999 law became operational in 2003, and registrations began in 2004–05.",
+     "Under that law an association or body representing producers holds the registration, and individual producers register separately as authorised users."
+    ],
+    "tb": [
+     "What the Bill changes",
+     [
+      "",
+      "1999 Act",
+      "2026 Bill"
+     ],
+     [
+      [
+       "Validity",
+       "Ten years, renewable",
+       "Until cancelled"
+      ],
+      [
+       "Time to oppose",
+       "Three months",
+       "Two months, extendable by one"
+      ],
+      [
+       "Who can enforce",
+       "Registered users and proprietor",
+       "All genuine producers, and notified agencies"
+      ]
+     ]
+    ],
+    "pq": [
+     "2018-26"
+    ]
+   }
+  },
+  {
+   "id": "rbi-trend",
+   "on": "2026-12-28",
+   "h": "Bad loans of banks fall to 1.5%, says RBI’s annual banking report",
+   "sum": "The RBI’s report on 2025-26 finds banks well capitalised and profitable, with gross bad loans at a multi-decade low.",
+   "t": [
+    "money"
+   ],
+   "q": [
+    "n-rbit-1",
+    "n-rbit-2"
+   ],
+   "what": [
+    "On 28 December the RBI released its Report on Trend and Progress of Banking in India 2025-26. The gross non-performing asset (NPA) ratio of scheduled commercial banks fell to 1.7% at end-March 2026 and 1.5% at end-September 2026. The net NPA ratio was 0.3% in September.",
+    "Their capital to risk-weighted assets ratio (CRAR) was 17.6% at end-September. In 2025-26 the return on assets was 1.4% and the return on equity 13.2%. NBFCs also saw double-digit credit growth with sound asset quality."
+   ],
+   "facts": [
+    "The Report on Trend and Progress of Banking in India is an annual RBI publication.",
+    "Gross NPA ratio of scheduled commercial banks: 1.5% at end-September 2026.",
+    "CRAR: 17.7% at end-March 2026 and 17.6% at end-September 2026.",
+    "At end-March 2026 the gross NPA ratio was 1.9% for public sector banks and 1.5% for private banks.",
+    "A term loan is generally an NPA when interest or principal is overdue for more than 90 days."
+   ],
+   "p1": "Signs of strength",
+   "pro": "Bad loans are at a multi-decade low, capital buffers are large and profits rose. The RBI calls the banking sector sound and resilient despite global uncertainty.",
+   "p2": "Read with care",
+   "con": "A low ratio partly reflects write-offs, reported at ₹1.44 lakh crore in 2025-26, as well as recoveries. Fast loan growth can also lower the ratio before new loans have had time to turn bad.",
+   "m": "A low bad-loan ratio is not by itself proof of a healthy banking system. Discuss. (150 words)",
+   "mp": [
+    "Gross and net NPA, and CRAR.",
+    "The recent trend from the RBI report.",
+    "Recoveries, upgrades and write-offs.",
+    "Risks: rapid credit growth, write-offs and new kinds of fraud.",
+    "What regulators should watch."
+   ],
+   "src": [
+    [
+     "RBI: the report",
+     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263"
+    ],
+    [
+     "The Tribune: bad loans at 1.5%",
+     "https://www.tribuneindia.com/news/business/banks-share-of-bad-loans-falls-to-1-5-by-september-2026-rbi"
+    ],
+    [
+     "RBI: rules on NPAs",
+     "https://www.rbi.org.in/commonperson/English/scripts/Notification.aspx?Id=889"
+    ]
+   ],
+   "mag": {
+    "one": "Banks’ gross NPA ratio: 1.5% and CRAR 17.6% at end-September 2026.",
+    "why": "Prelims can test NPA, CRAR and which RBI report is which. Mains can ask what made banks healthier and what risks remain.",
+    "gs": "GS 3",
+    "bg": [
+     "A bank’s loan turns into a non-performing asset when it stops earning as agreed, generally after more than 90 days overdue. The gross ratio counts all such loans. The net ratio is what is left after the money set aside for losses.",
+     "CRAR compares a bank’s capital with its assets weighted by risk. A higher figure means a larger cushion against losses."
+    ],
+    "tb": [
+     "Scheduled commercial banks",
+     [
+      "Measure",
+      "End-March 2026",
+      "End-September 2026"
+     ],
+     [
+      [
+       "Gross NPA ratio",
+       "1.7%",
+       "1.5%"
+      ],
+      [
+       "CRAR",
+       "17.7%",
+       "17.6%"
+      ]
+     ]
+    ],
+    "pq": [
+     "2018-16"
+    ]
+   }
+  },
+  {
+   "id": "hasina-return",
+   "on": "2026-12-28",
+   "h": "Hasina’s failed return puts extradition back between India and Bangladesh",
+   "sum": "Former Prime Minister Sheikh Hasina was stopped at the Petrapole–Benapole crossing, and Dhaka again asked India to extradite her.",
+   "t": [
+    "world",
+    "security"
+   ],
+   "q": [
+    "n-bd-1",
+    "n-bd-2"
+   ],
+   "what": [
+    "On 28 December Sheikh Hasina, Bangladesh’s former Prime Minister, tried to return home from India through the Petrapole crossing in West Bengal. She did not get in and went back. India says the Bangladeshi gates were locked and there was stone-pelting and firing from that side.",
+    "Bangladesh accused India of helping to stage the event, called her a fugitive and asked for her extradition under the treaty. India rejected the allegations on 29 December. It says she chose to return, and that the extradition request is a separate matter to be examined at several levels."
+   ],
+   "facts": [
+    "Petrapole in West Bengal faces Benapole in Bangladesh.",
+    "India and Bangladesh signed an extradition treaty in 2013 and amended it in 2016.",
+    "The treaty lets a state refuse extradition for an offence of a political character, but murder and terrorism charges are excluded from that exception.",
+    "Article 8 of the treaty also allows refusal if an accusation is not made in good faith in the interests of justice.",
+    "Hasina has been in India since August 2024. A Bangladesh tribunal sentenced her to death in absentia in November 2025."
+   ],
+   "p1": "What Bangladesh says",
+   "pro": "Dhaka says Hasina is a fugitive convicted of crimes against humanity and must come back through extradition. It links the episode to deadly violence by supporters of her banned party, the Awami League.",
+   "p2": "What India says",
+   "con": "New Delhi says she wished to return of her own will and it passed her letter to Dhaka. It acted for her safety, and asks Bangladesh to protect Indian diplomatic premises, staff and nationals.",
+   "m": "Extradition is both a legal process and a diplomatic choice. Discuss with reference to India and its neighbours. (250 words)",
+   "mp": [
+    "What extradition is and the role of treaties.",
+    "Terms of the 2013 treaty and its grounds for refusal.",
+    "Positions of the two governments.",
+    "Stakes: border, trade, security and minorities.",
+    "A balanced way forward."
+   ],
+   "src": [
+    [
+     "The Tribune: India’s response",
+     "https://www.tribuneindia.com/news/india/india-says-hasinas-return-bid-was-voluntary-flags-border-firing-diplomats-safety"
+    ],
+    [
+     "DD News: return and extradition",
+     "https://ddnews.gov.in/en/india-says-hasina-sought-voluntary-return-to-bangladesh-extradition-a-separate-matter/"
+    ],
+    [
+     "DD News: India rejects allegations",
+     "https://ddnews.gov.in/en/india-rejects-bangladeshs-baseless-allegations-over-hasinas-attempt-to-return/"
+    ],
+    [
+     "The Tribune: the 2013 treaty",
+     "https://www.tribuneindia.com/news/world/dhaka-seeks-extradition-of-hasina-cites-13-treaty/"
+    ]
+   ],
+   "mag": {
+    "one": "India–Bangladesh extradition treaty: signed 2013, amended 2016; political offences can be refused.",
+    "why": "Prelims can test border crossings and the treaty. Mains can ask how India should handle ties with Bangladesh.",
+    "gs": "GS 2",
+    "bg": [
+     "Extradition is the handing over of an accused or convicted person by one state to another, usually under a treaty. Treaties list the offences covered and the grounds on which a request may be refused.",
+     "Hasina left Bangladesh in August 2024 after a student-led uprising ended her 15-year rule. India says she arrived at Dhaka’s request, and it has described the extradition request as a legal matter."
+    ],
+    "tb": [
+     "The two accounts",
+     [
+      "",
+      "Bangladesh",
+      "India"
+     ],
+     [
+      [
+       "The border event",
+       "Staged with India’s help",
+       "Her own decision to return"
+      ],
+      [
+       "What next",
+       "Extradition under the treaty",
+       "Separate process, judicial and other"
       ]
      ]
     ]
@@ -2034,6 +2293,117 @@
    "a": 0,
    "w": "Water supply, sewerage and waste management is the new sector. Mining and manufacturing were already covered, and construction is not an IIP sector.",
    "r": "Ministry of Statistics and Programme Implementation, IIP releases"
+  },
+  {
+   "id": "n-gi-1",
+   "t": "trade",
+   "z": "reverse",
+   "y": "Statements",
+   "q": "Consider the following statements about the GI of Goods Amendment Bill, 2026, as introduced:",
+   "s": [
+    "It removes the need to renew a GI registration periodically.",
+    "It lets producers enforce a GI without registering as authorised users.",
+    "It lengthens the period for opposing a registration from two months to three."
+   ],
+   "o": [
+    "2 and 3 only",
+    "1 and 3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "a": 2,
+   "w": "Statements 1 and 2 are correct. Statement 3 reverses the change: the period falls from three months to two.",
+   "r": "PRS India, the GI Amendment Bill, 2026"
+  },
+  {
+   "id": "n-gi-2",
+   "t": "culture",
+   "z": "near",
+   "y": "Direct",
+   "q": "Where is India’s Geographical Indications Registry located?",
+   "o": [
+    "Mumbai",
+    "New Delhi",
+    "Kolkata",
+    "Chennai"
+   ],
+   "a": 3,
+   "w": "The Geographical Indications Registry is in Chennai and has jurisdiction over all of India.",
+   "r": "PIB backgrounder on GI tags, 2026"
+  },
+  {
+   "id": "n-rbit-1",
+   "t": "money",
+   "z": "swap",
+   "y": "Statements",
+   "q": "According to the RBI’s Report on Trend and Progress of Banking in India 2025-26, consider the following about scheduled commercial banks:",
+   "s": [
+    "Their gross NPA ratio was lower at end-September 2026 than at end-March 2026.",
+    "At end-March 2026, private banks had a higher gross NPA ratio than public sector banks.",
+    "Their net NPA ratio was 0.3% at end-September 2026."
+   ],
+   "o": [
+    "1 and 2 only",
+    "1 and 3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 1,
+   "w": "The ratio fell from 1.7% to 1.5%, and the net ratio was 0.3%. Statement 2 swaps the groups: public sector banks were at 1.9% and private banks at 1.5%.",
+   "r": "RBI, Report on Trend and Progress of Banking in India 2025-26"
+  },
+  {
+   "id": "n-rbit-2",
+   "t": "money",
+   "z": "fact",
+   "y": "Direct",
+   "q": "Under RBI’s general rule, a term loan becomes a non-performing asset when interest or principal stays overdue for more than how many days?",
+   "o": [
+    "30",
+    "60",
+    "90",
+    "180"
+   ],
+   "a": 2,
+   "w": "The general norm is more than 90 days. Some farm loans follow crop seasons instead.",
+   "r": "RBI master circular on asset classification"
+  },
+  {
+   "id": "n-bd-1",
+   "t": "world",
+   "z": "exception",
+   "y": "Statements",
+   "q": "Consider the following statements about the India–Bangladesh extradition treaty:",
+   "s": [
+    "It was signed in 2013 and amended in 2016.",
+    "It allows refusal when the offence is of a political character.",
+    "A charge of murder is treated as a political offence under it."
+   ],
+   "o": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "a": 0,
+   "w": "Statements 1 and 2 are correct. Murder is excluded from the political offence exception, so statement 3 is wrong.",
+   "r": "India–Bangladesh Extradition Treaty, 2013"
+  },
+  {
+   "id": "n-bd-2",
+   "t": "maps",
+   "z": "near",
+   "y": "Direct",
+   "q": "The Petrapole land crossing, opposite Benapole in Bangladesh, is in which Indian state?",
+   "o": [
+    "Assam",
+    "West Bengal",
+    "Tripura",
+    "Meghalaya"
+   ],
+   "a": 1,
+   "w": "Petrapole is in West Bengal and faces Benapole across the border.",
+   "r": "Any detailed atlas"
   }
  ],
  "articles": [
@@ -2518,6 +2888,51 @@
     "Which offences and penalties are new?"
    ],
    "on": "2026-12-28"
+  },
+  {
+   "id": "r-prs-gi",
+   "s": "eco",
+   "n": "gi-bill",
+   "p": "PRS Legislative Research",
+   "k": "Analysis",
+   "h": "The Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026",
+   "u": "https://prsindia.org/billtrack/the-geographical-indications-of-goods-registration-and-protection-amendment-bill-2026",
+   "g": "A neutral account of what the Bill changes in the 1999 law.",
+   "a": [
+    "Who may enforce a GI under the Bill?",
+    "Which new offences does it create?"
+   ],
+   "on": "2026-12-28"
+  },
+  {
+   "id": "r-rbi-trend",
+   "s": "eco",
+   "n": "rbi-trend",
+   "p": "Reserve Bank of India",
+   "k": "Report",
+   "h": "Report on Trend and Progress of Banking in India 2025-26",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
+   "g": "The official summary of the year in banking, with a link to the full report.",
+   "a": [
+    "What happened to asset quality and capital?",
+    "How did co-operative banks and NBFCs perform?"
+   ],
+   "on": "2026-12-28"
+  },
+  {
+   "id": "r-tr-hasina",
+   "s": "int",
+   "n": "hasina-return",
+   "p": "The Tribune",
+   "k": "Report",
+   "h": "India says Hasina’s return bid was voluntary; flags border firing, diplomats’ safety",
+   "u": "https://www.tribuneindia.com/news/india/india-says-hasinas-return-bid-was-voluntary-flags-border-firing-diplomats-safety",
+   "g": "Sets the two governments’ accounts side by side.",
+   "a": [
+    "What does each government claim?",
+    "Why does India treat extradition as a separate matter?"
+   ],
+   "on": "2026-12-29"
   }
  ],
  "extra": [
@@ -2550,6 +2965,48 @@
     [
      "DD News: tap water coverage",
      "https://ddnews.gov.in/en/jal-jeevan-mission-provides-tap-water-connections-to-82-76-of-rural-households/"
+    ]
+   ]
+  },
+  {
+   "id": "x-nppa-cancer",
+   "on": "2026-12-29",
+   "k": "scheme",
+   "n": "Trade margin cap on anti-cancer drugs",
+   "w": "Caps the trade margin on 137 non-scheduled anti-cancer drugs at 30% of the maximum retail price.",
+   "r": "NPPA order of 17 October 2026. Drug prices are regulated under the Drugs (Prices Control) Order, 2013.",
+   "src": [
+    [
+     "DD News: the margin cap",
+     "https://ddnews.gov.in/en/nppa-caps-trade-margins-of-137-anti-cancer-drugs-at-30-of-mrp/"
+    ]
+   ]
+  },
+  {
+   "id": "x-isp",
+   "on": "2026-12-29",
+   "k": "report",
+   "n": "Trial Index of Services Production (statistics ministry)",
+   "w": "Services output in October 2026 was 9.9% higher than a year earlier, with 14 of 22 sub-sectors growing in double digits.",
+   "r": "A trial, experimental index from MoSPI with base year 2024-25.",
+   "src": [
+    [
+     "DD News: services output",
+     "https://ddnews.gov.in/en/services-sector-output-grows-9-9-pc-in-october-14-sub-sectors-record-double-digit-growth/"
+    ]
+   ]
+  },
+  {
+   "id": "x-majuli",
+   "on": "2026-12-29",
+   "k": "place",
+   "n": "Majuli, Assam",
+   "w": "A river island district in the Brahmaputra, in Assam.",
+   "r": "A winter count on 22–23 December found 3,837 birds of 109 species in four of its wetlands. Greylag Goose was most numerous.",
+   "src": [
+    [
+     "DD News: Majuli bird count",
+     "https://ddnews.gov.in/en/assam-3837-birds-of-109-species-recorded-in-majuli-wetlands-during-winter-count/"
     ]
    ]
   }
