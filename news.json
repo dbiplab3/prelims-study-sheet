@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "lead": "india-eu-fta",
  "stories": [
   {
@@ -1739,6 +1739,181 @@
      ]
     ]
    }
+  },
+  {
+   "id": "fsr-dec26",
+   "on": "2026-12-30",
+   "h": "RBI stability report: banks are sound, but global and cyber risks remain",
+   "sum": "The December 2026 Financial Stability Report says stress tests keep bank capital well above the required minimum.",
+   "t": [
+    "money"
+   ],
+   "q": [
+    "n-fsr-1",
+    "n-fsr-2"
+   ],
+   "what": [
+    "The Reserve Bank of India released its Financial Stability Report on 30 December. It finds the economy and the financial system strong despite global headwinds. Banks and non-banking lenders have adequate capital and cash buffers, better asset quality and steady profits.",
+    "It also warns of risks from geopolitical shocks and from cyber threats linked to artificial intelligence. Its stress tests show bank capital staying well above the required minimum even in adverse scenarios."
+   ],
+   "facts": [
+    "The Reserve Bank of India publishes the Financial Stability Report.",
+    "It reflects the assessment of a Sub-Committee of the Financial Stability and Development Council (FSDC).",
+    "The FSDC was set up by a government notification in December 2010 and is chaired by the Union Finance Minister.",
+    "The RBI Governor heads the FSDC Sub-Committee.",
+    "As PTI reports, the gross bad loan ratio is projected at 1.6% in March 2028 in the baseline case, and 2.9% or 3.8% in two adverse cases."
+   ],
+   "p1": "Signs of strength",
+   "pro": "Lenders hold adequate capital and liquidity, asset quality has improved and profits are steady. The stress tests find that capital stays above the minimum even if conditions turn much worse.",
+   "p2": "Points to watch",
+   "con": "Geopolitical shocks, high energy prices and pressure on the exchange rate could raise bad loans. PTI reports setbacks in loans to some small businesses and in gold loans. Cyber and AI-related risks are emerging.",
+   "m": "What is financial stability, and why is a sound banking system not enough to secure it? Discuss with reference to India. (250 words)",
+   "mp": [
+    "Meaning of financial stability.",
+    "Role of the RBI, the FSDC and other regulators.",
+    "Strength of banks: capital and asset quality.",
+    "Outside risks: geopolitics, markets, cyber and AI.",
+    "Safeguards: stress tests, supervision and coordination."
+   ],
+   "src": [
+    [
+     "RBI: the report is released",
+     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288"
+    ],
+    [
+     "ThePrint: the RBI’s assessment",
+     "https://theprint.in/economy/indian-economy-shows-resilience-remains-exposed-to-ai-related-risks-rbi/3140218/"
+    ],
+    [
+     "ThePrint: the stress tests",
+     "https://theprint.in/economy/bad-loans-in-indian-banking-system-to-stay-stable-in-march-2028-rbi/3140222/"
+    ],
+    [
+     "RBI: the Financial Stability and Development Council",
+     "https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=632"
+    ]
+   ],
+   "mag": {
+    "one": "RBI’s December 2026 stability report: banks pass stress tests; cyber and AI risks flagged.",
+    "why": "Prelims can test who publishes the report and who chairs the FSDC. Mains can ask about risks to financial stability.",
+    "gs": "GS 3",
+    "bg": [
+     "The Financial Stability and Development Council brings financial regulators and the Finance Ministry together. The Finance Minister chairs it. Its Sub-Committee, under the RBI Governor, replaced an earlier high-level coordination committee on financial markets. The Council is not a statutory body.",
+     "A stress test asks how lenders would cope if conditions turned bad. It applies imagined shocks and checks whether their capital would stay above the required minimum."
+    ],
+    "tb": [
+     "Core equity capital of 46 banks, as reported by PTI",
+     [
+      "Case",
+      "Ratio"
+     ],
+     [
+      [
+       "September 2026, actual",
+       "15.6%"
+      ],
+      [
+       "March 2028, baseline",
+       "14.1%"
+      ],
+      [
+       "March 2028, first adverse case",
+       "12.2%"
+      ],
+      [
+       "March 2028, second adverse case",
+       "11.5%"
+      ],
+      [
+       "Required minimum",
+       "5.5%"
+      ]
+     ]
+    ],
+    "pq": [
+     "2016-56",
+     "2016-75",
+     "2018-16",
+     "2026-99"
+    ]
+   }
+  },
+  {
+   "id": "ebola-drc",
+   "on": "2026-12-28",
+   "h": "Ebola deaths pass 7,000 in DR Congo’s worst outbreak",
+   "sum": "The Bundibugyo Ebola outbreak has passed 14,000 confirmed cases, with no vaccine licensed specifically for it.",
+   "t": [
+    "biology",
+    "agencies",
+    "world"
+   ],
+   "q": [
+    "n-ebola-1",
+    "n-ebola-2"
+   ],
+   "what": [
+    "Congolese health authorities have confirmed more than 14,000 Ebola cases and 7,184 deaths in eight provinces, according to UN News. Ituri, in the east, is the centre of the outbreak, and North Kivu is also badly hit.",
+    "The outbreak was declared in May 2026 and is caused by the Bundibugyo species. Insecurity, displacement, strikes by health workers and resistance to treatment centres are slowing the response."
+   ],
+   "facts": [
+    "The current outbreak is caused by the Bundibugyo species of Ebola virus.",
+    "The World Health Organization declared it a Public Health Emergency of International Concern in May 2026.",
+    "No vaccine is licensed specifically for Bundibugyo. Ervebo, licensed against the Zaire species, was recommended for testing in a trial.",
+    "Ebola was first recognised in 1976 in what is now DR Congo and is named after a river there.",
+    "It spreads through contact with the body fluids of infected people. Fruit bats are considered the likely natural host."
+   ],
+   "p1": "The response",
+   "pro": "Rapid response teams supported by WHO are working in the affected provinces, and a vaccine trial is under way in Ituri. WHO’s chief has said peace is needed to stop the disease.",
+   "p2": "The obstacles",
+   "con": "Violence hampers care and tracing, and health workers have been infected and attacked. There is no approved vaccine or treatment for this species, and about half of those infected have died.",
+   "m": "Why are disease outbreaks harder to control in conflict zones? Suggest how the international response can be strengthened. (250 words)",
+   "mp": [
+    "Conflict breaks surveillance, contact tracing and care.",
+    "Displacement and mistrust spread infection.",
+    "Role of WHO and the International Health Regulations.",
+    "Vaccine research and fair access.",
+    "Community trust and protection of health workers."
+   ],
+   "src": [
+    [
+     "UN News: the outbreak passes 14,000 cases",
+     "https://news.un.org/en/story/2026/12/1169090"
+    ],
+    [
+     "ThePrint: death toll tops 7,000",
+     "https://theprint.in/world/congo-says-ebola-outbreak-death-toll-tops-7000/3136957/"
+    ],
+    [
+     "UN News: the emergency and the vaccine trial",
+     "https://news.un.org/en/story/2026/08/1168100"
+    ],
+    [
+     "Down To Earth: all about Ebola",
+     "https://www.downtoearth.org.in/environment/all-about-ebola-45728"
+    ],
+    [
+     "Down To Earth: WHO declares an emergency",
+     "https://www.downtoearth.org.in/health/what-you-need-to-know-about-the-ebola-outbreak-that-has-the-who-concerned"
+    ],
+    [
+     "UN News: new vaccine candidates join the trial",
+     "https://news.un.org/en/audio/2026/11/1168755"
+    ]
+   ],
+   "mag": {
+    "one": "DR Congo’s Ebola outbreak is the Bundibugyo species, with no licensed vaccine of its own.",
+    "why": "Prelims can test the virus, its spread and WHO emergency status. Mains can ask about global health security.",
+    "gs": "GS 2 and GS 3",
+    "bg": [
+     "Ebola is a viral disease first recognised in 1976. It passes from wild animals to people and then between people through body fluids and contaminated surfaces. Close contact during burials can spread it. Several species of the virus are known.",
+     "WHO declares a Public Health Emergency of International Concern for a serious, unexpected outbreak that needs an international response. This is DR Congo’s 17th Ebola outbreak. It is second in size only to the West African epidemic of 2014 to 2016."
+    ],
+    "pq": [
+     "2025-49",
+     "2021-65"
+    ]
+   }
   }
  ],
  "questions": [
@@ -2404,6 +2579,78 @@
    "a": 1,
    "w": "Petrapole is in West Bengal and faces Benapole across the border.",
    "r": "Any detailed atlas"
+  },
+  {
+   "id": "n-fsr-1",
+   "t": "money",
+   "z": "swap",
+   "y": "Statements",
+   "q": "Consider the following statements:",
+   "s": [
+    "The Financial Stability Report is published by the Reserve Bank of India.",
+    "The Financial Stability and Development Council is chaired by the Governor of the Reserve Bank of India."
+   ],
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "The RBI publishes the report. The Union Finance Minister chairs the Council; the RBI Governor heads its Sub-Committee.",
+   "r": "RBI"
+  },
+  {
+   "id": "n-fsr-2",
+   "t": "money",
+   "z": "near",
+   "y": "Direct",
+   "q": "In banking, a stress test is mainly used to find out which of these?",
+   "o": [
+    "The interest rate a bank should pay on deposits",
+    "The share of loans going to priority sectors",
+    "Whether lenders could withstand severe but hypothetical shocks",
+    "The number of branches a bank may open"
+   ],
+   "a": 2,
+   "w": "A stress test applies imagined adverse conditions and checks whether capital stays adequate.",
+   "r": "RBI Financial Stability Report"
+  },
+  {
+   "id": "n-ebola-1",
+   "t": "biology",
+   "z": "fact",
+   "y": "Statements",
+   "q": "Consider the following statements about Ebola disease:",
+   "s": [
+    "It is caused by a bacterium.",
+    "It can spread through contact with the body fluids of an infected person."
+   ],
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "Ebola is caused by a virus, so statement 1 is wrong. Statement 2 is correct.",
+   "r": "World Health Organization"
+  },
+  {
+   "id": "n-ebola-2",
+   "t": "agencies",
+   "z": "swap",
+   "y": "Direct",
+   "q": "A Public Health Emergency of International Concern is declared under which of these?",
+   "o": [
+    "The Biological Weapons Convention",
+    "The Codex Alimentarius",
+    "The Cartagena Protocol on Biosafety",
+    "The International Health Regulations"
+   ],
+   "a": 3,
+   "w": "The Director-General of WHO declares it under the International Health Regulations (2005).",
+   "r": "International Health Regulations (2005)"
   }
  ],
  "articles": [
@@ -2933,6 +3180,36 @@
     "Why does India treat extradition as a separate matter?"
    ],
    "on": "2026-12-29"
+  },
+  {
+   "id": "r-rbi-fsr",
+   "on": "2026-12-30",
+   "s": "eco",
+   "n": "fsr-dec26",
+   "p": "Reserve Bank of India",
+   "k": "Report",
+   "h": "RBI releases the Financial Stability Report, December 2026",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+   "g": "The RBI’s own short summary of the report.",
+   "a": [
+    "Which risks does the RBI name?",
+    "What do the stress tests show?"
+   ]
+  },
+  {
+   "id": "r-un-ebola",
+   "on": "2026-12-30",
+   "s": "sci",
+   "n": "ebola-drc",
+   "p": "UN News",
+   "k": "Report",
+   "h": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+   "u": "https://news.un.org/en/story/2026/12/1169090",
+   "g": "Latest figures and the obstacles to the response.",
+   "a": [
+    "Which provinces are worst hit?",
+    "What is slowing the response?"
+   ]
   }
  ],
  "extra": [
