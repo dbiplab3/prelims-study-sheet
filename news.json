@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31",
- "lead": "india-eu-fta",
+ "updated": "2027-01-01",
+ "lead": "delim-commission",
  "stories": [
   {
    "id": "seats",
@@ -1914,6 +1914,286 @@
      "2021-65"
     ]
    }
+  },
+  {
+   "id": "delim-commission",
+   "on": "2026-12-30",
+   "h": "Delimitation Commission set up to redraw Lok Sabha and assembly seats",
+   "sum": "A retired Supreme Court judge, Satish Chandra Sharma, will head the Commission, which has two years to finish its work.",
+   "t": [
+    "parliament",
+    "federal",
+    "bodies"
+   ],
+   "q": [
+    "n-delim-1",
+    "n-delim-2"
+   ],
+   "what": [
+    "The Law Ministry constituted a Delimitation Commission by a notification of 30 December under the Delimitation Act, 2026. Justice Satish Chandra Sharma, a retired Supreme Court judge, is its chairperson. The Chief Election Commissioner, Gyanesh Kumar, and the State Election Commissioner of the state concerned are ex officio members.",
+    "The Commission has two years. It will fix seat numbers and draw constituency boundaries. It will publish draft proposals, invite objections, hold hearings and then issue its final orders."
+   ],
+   "facts": [
+    "Article 82 provides for readjustment of Lok Sabha seats and constituencies after each census; Article 170 covers state assemblies.",
+    "Shares of Lok Sabha seats among states stay based on the 1971 Census. Boundaries inside states will use the 2011 Census.",
+    "Each state has five Lok Sabha MPs and five MLAs as associate members, nominated by the respective Speakers. They cannot vote.",
+    "Article 81, Lok Sabha maximum: 850. Article 170, state assembly maximum: 650.",
+    "Article 329(a) bars courts from questioning a delimitation law made under Article 327 or 328.",
+    "The existing House and assemblies are not affected until they are dissolved."
+   ],
+   "p1": "Why do it now",
+   "p2": "The concerns",
+   "pro": "Seats have grown very unequal in size. A fresh exercise moves each vote closer to equal weight, and the government links it to starting women’s reservation by the 2029 elections.",
+   "con": "Opposition parties fear gerrymandering, meaning lines drawn to favour one side. The final orders also get very limited review in court.",
+   "m": "The fairness of delimitation depends on the process as much as on the arithmetic. Discuss. (150 words)",
+   "mp": [
+    "Define delimitation and cite Articles 82 and 170.",
+    "Give the Commission’s composition and the role of associate members.",
+    "Explain the limits on court review under Article 329(a) and later case law.",
+    "Discuss gerrymandering concerns and the gap between states.",
+    "Suggest open data, wide public hearings and reasoned orders."
+   ],
+   "src": [
+    [
+     "DD News: the Commission is constituted",
+     "https://ddnews.gov.in/en/centre-constitutes-delimitation-commission-under-justice-satish-chandra-sharma-cec-gyanesh-kumar-named-ex-officio-member/"
+    ],
+    [
+     "The Tribune: notification and mandate",
+     "https://www.tribuneindia.com/news/india/govt-set-up-delimitation-commission-names-former-sc-judge-as-chief/"
+    ],
+    [
+     "ThePrint: the task before the panel",
+     "https://theprint.in/india/delimitation-panel-faces-task-of-redrawing-constituencies-resolving-seat-arithmetic-ahead-of-2029-polls/3140960/"
+    ],
+    [
+     "PRS: Delimitation (Second) Bill, 2026",
+     "https://prsindia.org/billtrack/the-delimitation-second-bill-2026"
+    ],
+    [
+     "Supreme Court Observer: courts and delimitation",
+     "https://www.scobserver.in/journal/judicial-review-of-delimitation-the-law-and-the-limits/"
+    ]
+   ],
+   "mag": {
+    "one": "The new Delimitation Commission, under Justice S. C. Sharma, has two years to redraw constituencies.",
+    "why": "Prelims can test who sits on the Commission and Articles 82, 170 and 329. Mains can ask about equal votes and federal balance.",
+    "gs": "GS 2",
+    "bg": [
+     "Delimitation means fixing the number of seats and drawing constituency boundaries. Earlier countrywide Commissions worked in 1952, 1963, 1973 and 2002. The one set up in 2002 was headed by Justice Kuldip Singh, and its work applied from the 2009 general election.",
+     "Published orders of a Commission have the force of law. In Meghraj Kothari (1966), a Constitution Bench held that Article 329(a) protects them from challenge. In Kishorchandra Rathod (2024), a two-judge Bench said review is still possible if an order is manifestly arbitrary and against constitutional values."
+    ],
+    "tb": [
+     "Who is on the Commission",
+     [
+      "Member",
+      "Role"
+     ],
+     [
+      [
+       "Justice Satish Chandra Sharma",
+       "Chairperson"
+      ],
+      [
+       "Chief Election Commissioner",
+       "Ex officio member"
+      ],
+      [
+       "State Election Commissioner concerned",
+       "Ex officio member"
+      ],
+      [
+       "5 MPs and 5 MLAs per state",
+       "Associate members, no vote"
+      ]
+     ]
+    ],
+    "pq": [
+     "2024-71",
+     "CDS 2026 II-18"
+    ]
+   }
+  },
+  {
+   "id": "unsc-2027",
+   "on": "2027-01-01",
+   "h": "Five new members begin Security Council terms; Kyrgyzstan is a first",
+   "sum": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe start two-year terms on the UN Security Council.",
+   "t": [
+    "world",
+    "agencies",
+    "security"
+   ],
+   "q": [
+    "n-unsc-1",
+    "n-unsc-2"
+   ],
+   "what": [
+    "The two-year terms of Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe as non-permanent members of the Security Council begin on 1 January 2027. The General Assembly elected them on 3 June 2026.",
+    "They replace Denmark, Greece, Pakistan, Panama and Somalia. Kyrgyzstan sits on the Council for the first time, after beating the Philippines in the fourth round of voting. Germany also stood and was not elected."
+   ],
+   "facts": [
+    "The Council has 15 members: five permanent and ten elected for two-year terms.",
+    "The five permanent members are China, France, Russia, the United Kingdom and the United States.",
+    "The General Assembly elects five members each year by secret ballot. A winner needs a two-thirds majority.",
+    "Bahrain, Colombia, DR Congo, Latvia and Liberia continue until the end of 2027.",
+    "A member cannot be re-elected immediately after its term.",
+    "India has served eight terms, the latest in 2021–22, and is seeking a seat for 2028–29."
+   ],
+   "p1": "What elected seats offer",
+   "p2": "Their limits",
+   "pro": "Elected members give each region a voice, chair the Council for a month in turn and can shape drafts. The Council’s decisions can bind all member states.",
+   "con": "Only the five permanent members hold a veto, which can stop a substantive resolution that most members support. Elected members serve briefly and cannot return at once.",
+   "m": "How far can elected members influence the UN Security Council? Discuss with reference to India’s interest in reform. (150 words)",
+   "mp": [
+    "Set out the Council’s composition and the election method.",
+    "Explain the veto and its effect on elected members.",
+    "Note the ways elected members matter: presidency, drafting, regional voice.",
+    "Bring in India’s eight terms and its 2028–29 bid.",
+    "Conclude on the case for enlarging both categories of seats."
+   ],
+   "src": [
+    [
+     "UN: General Assembly election",
+     "https://press.un.org/en/2026/ga12762.doc.htm"
+    ],
+    [
+     "UN News: Kyrgyzstan wins a first seat",
+     "https://news.un.org/en/story/2026/06/1167636"
+    ],
+    [
+     "UN News: how the Council works",
+     "https://news.un.org/en/story/2026/01/1166697"
+    ],
+    [
+     "UN: debate noting the re-election bar",
+     "https://press.un.org/en/1998/19981120.ga9509.html"
+    ],
+    [
+     "The Tribune: India’s 2028–29 campaign",
+     "https://www.tribuneindia.com/news/india/india-launches-campaign-for-unsc-non-permanent-seat-jaishankar-highlights-peacekeeping-record-shanti-vision"
+    ]
+   ],
+   "mag": {
+    "one": "Kyrgyzstan joins the UN Security Council for the first time, among five new members from 2027.",
+    "why": "Prelims can test the current members, the voting rule and term length. Mains can ask about Council reform and India’s claim.",
+    "gs": "GS 2",
+    "bg": [
+     "The Security Council has five permanent members with a veto and ten members elected for two years. Elected seats are shared among regional groups, and half of them change every January.",
+     "India has held an elected seat eight times, starting with 1950–51. It has launched a campaign for the 2028–29 term."
+    ],
+    "tb": [
+     "The 2027 Council",
+     [
+      "Group",
+      "Members"
+     ],
+     [
+      [
+       "Permanent",
+       "China, France, Russia, UK, US"
+      ],
+      [
+       "Joined 2027",
+       "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe"
+      ],
+      [
+       "Continuing",
+       "Bahrain, Colombia, DR Congo, Latvia, Liberia"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "fiscal-nov26",
+   "on": "2026-12-31",
+   "h": "Fiscal deficit reaches 63.2% of the year’s target by November",
+   "sum": "The Centre’s deficit for April to November 2026 was ₹10.71 lakh crore, a slightly higher share of the target than a year earlier.",
+   "t": [
+    "trade"
+   ],
+   "q": [
+    "n-fd-1",
+    "n-fd-2"
+   ],
+   "what": [
+    "Data from the Controller General of Accounts put the Centre’s fiscal deficit for April to November 2026 at ₹10.71 lakh crore. That is 63.2% of the Budget estimate for 2026-27, against 62.3% of the estimate at the same point a year earlier.",
+    "Net tax revenue was about ₹15.06 lakh crore, or 52.5% of the estimate. Total spending was about ₹32 lakh crore. The accounts office cautioned that monthly figures may not show where the full year will end."
+   ],
+   "facts": [
+    "The 2026-27 fiscal deficit target is 4.3% of GDP, about ₹16.96 lakh crore.",
+    "Fiscal deficit shows how much the government must borrow to finance its spending.",
+    "Primary deficit is fiscal deficit minus interest payments.",
+    "Revenue deficit is revenue expenditure minus revenue receipts.",
+    "The Controller General of Accounts publishes the Centre’s monthly accounts."
+   ],
+   "p1": "Reassuring signs",
+   "p2": "Reasons for care",
+   "pro": "Net tax revenue has reached a larger share of its estimate than a year earlier, and capital spending was reported about 14.6% higher.",
+   "con": "The deficit is about 9.7% larger in rupees than a year earlier, with four months of the year still to go.",
+   "m": "Why has the Centre moved its attention from annual deficit targets to a debt-to-GDP target? Discuss. (150 words)",
+   "mp": [
+    "Define fiscal, revenue and primary deficit.",
+    "Note the FRBM Act, 2003 and what it requires.",
+    "State the aim of debt near 50% of GDP by March 2031.",
+    "Weigh flexibility against clear yearly limits.",
+    "Suggest transparent reporting and a credible yearly path."
+   ],
+   "src": [
+    [
+     "ThePrint: CGA data to November",
+     "https://theprint.in/economy/fiscal-deficit-touches-63-2-pc-of-full-year-target-at-nov-end-cga-data/3141106/"
+    ],
+    [
+     "The Tribune: revenue and spending figures",
+     "https://www.tribuneindia.com/news/budget-target-india/indias-fiscal-deficit-reaches-63-2-of-annual-target-in-april-november-up-from-62-3-last-year"
+    ],
+    [
+     "PRS: Union Budget 2026-27 analysis",
+     "https://prsindia.org/files/budget/budget_parliament/2026/Union_Budget_Analysis-2026-27.pdf"
+    ]
+   ],
+   "mag": {
+    "one": "Fiscal deficit by November 2026: ₹10.71 lakh crore, 63.2% of a target of 4.3% of GDP.",
+    "why": "Prelims often tests the meaning of each kind of deficit. Mains can ask about fiscal rules and public debt.",
+    "gs": "GS 3",
+    "bg": [
+     "The Fiscal Responsibility and Budget Management Act, 2003 requires the Centre to reduce its debt and deficits over time. The Budget now aims to bring outstanding liabilities to around 50% of GDP, within 1 point either way, by March 2031.",
+     "For 2026-27 the Budget set the fiscal deficit at 4.3% of GDP, down from a revised 4.4% for 2025-26. Outstanding liabilities were estimated at 55.6% of GDP."
+    ],
+    "tb": [
+     "Three deficits, 2026-27 Budget",
+     [
+      "Deficit",
+      "Meaning",
+      "% of GDP"
+     ],
+     [
+      [
+       "Fiscal",
+       "Borrowing needed to finance spending",
+       "4.3"
+      ],
+      [
+       "Revenue",
+       "Revenue spending minus revenue receipts",
+       "1.5"
+      ],
+      [
+       "Primary",
+       "Fiscal deficit minus interest",
+       "0.7"
+      ]
+     ]
+    ],
+    "pq": [
+     "2025-65",
+     "CAPF 2023-65",
+     "CDS 2026 II-45",
+     "2016-3"
+    ]
+   }
   }
  ],
  "questions": [
@@ -2651,6 +2931,114 @@
    "a": 3,
    "w": "The Director-General of WHO declares it under the International Health Regulations (2005).",
    "r": "International Health Regulations (2005)"
+  },
+  {
+   "id": "n-delim-1",
+   "t": "bodies",
+   "z": "swap",
+   "y": "Statements",
+   "q": "Consider the following statements about the Delimitation Commission set up under the Delimitation Act, 2026:",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 1,
+   "w": "The chairperson is a person who is or has been a Supreme Court judge; the Chief Election Commissioner is an ex officio member. So 1 is wrong. Associate members have no vote.",
+   "r": "Delimitation (Second) Bill, 2026",
+   "s": [
+    "The Chief Election Commissioner is its chairperson.",
+    "Its associate members from a state cannot vote."
+   ]
+  },
+  {
+   "id": "n-delim-2",
+   "t": "parliament",
+   "z": "near",
+   "y": "Direct",
+   "q": "Which article of the Constitution bars courts from questioning the validity of a law on the delimitation of constituencies made under Article 327?",
+   "o": [
+    "Article 324",
+    "Article 326",
+    "Article 329",
+    "Article 331"
+   ],
+   "a": 2,
+   "w": "Article 329(a) contains the bar.",
+   "r": "Constitution of India, Article 329"
+  },
+  {
+   "id": "n-unsc-1",
+   "t": "agencies",
+   "z": "fact",
+   "y": "Direct",
+   "q": "Which of these countries begins its first ever term on the UN Security Council in January 2027?",
+   "o": [
+    "Austria",
+    "Portugal",
+    "Zimbabwe",
+    "Kyrgyzstan"
+   ],
+   "a": 3,
+   "w": "Austria, Portugal and Zimbabwe have served before.",
+   "r": "United Nations General Assembly, June 2026"
+  },
+  {
+   "id": "n-unsc-2",
+   "t": "agencies",
+   "z": "extreme",
+   "y": "Statements",
+   "q": "Consider the following statements about non-permanent members of the UN Security Council:",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 0,
+   "w": "They are elected by the General Assembly by a two-thirds majority. A retiring member cannot be re-elected immediately, so 2 is wrong.",
+   "r": "Charter of the United Nations",
+   "s": [
+    "They are elected by the General Assembly.",
+    "A retiring member can be re-elected for the very next term."
+   ]
+  },
+  {
+   "id": "n-fd-1",
+   "t": "trade",
+   "z": "swap",
+   "y": "Direct",
+   "q": "Primary deficit is equal to which of these?",
+   "o": [
+    "Fiscal deficit minus interest payments",
+    "Revenue deficit minus interest payments",
+    "Fiscal deficit minus capital expenditure",
+    "Revenue expenditure minus revenue receipts"
+   ],
+   "a": 0,
+   "w": "It shows borrowing other than for interest. The last option defines revenue deficit.",
+   "r": "PRS, Union Budget analysis"
+  },
+  {
+   "id": "n-fd-2",
+   "t": "trade",
+   "z": "scope",
+   "y": "Statements",
+   "q": "Consider the following statements:",
+   "o": [
+    "1 only",
+    "2 only",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "a": 2,
+   "w": "Both are correct. The Act is of 2003, and fiscal deficit indicates the government’s borrowing.",
+   "r": "PRS, Union Budget 2026-27 analysis",
+   "s": [
+    "The FRBM Act, 2003 requires the central government to reduce its debt and deficits progressively.",
+    "Fiscal deficit indicates how much the government borrows to finance its spending."
+   ]
   }
  ],
  "articles": [
@@ -3210,6 +3598,51 @@
     "Which provinces are worst hit?",
     "What is slowing the response?"
    ]
+  },
+  {
+   "id": "r-tp-delim",
+   "on": "2026-12-31",
+   "s": "pol",
+   "n": "delim-commission",
+   "p": "ThePrint",
+   "k": "Analysis",
+   "h": "Delimitation panel faces task of redrawing constituencies, resolving seat arithmetic ahead of 2029 polls",
+   "u": "https://theprint.in/india/delimitation-panel-faces-task-of-redrawing-constituencies-resolving-seat-arithmetic-ahead-of-2029-polls/3140960/",
+   "g": "Sets out the practical problems, including seat numbers that do not divide neatly.",
+   "a": [
+    "Why do some states get fractional seats?",
+    "What concerns have opposition parties raised?"
+   ]
+  },
+  {
+   "id": "r-sco-delim",
+   "on": "2026-12-04",
+   "s": "pol",
+   "n": "delim-commission",
+   "p": "Supreme Court Observer",
+   "k": "Analysis",
+   "h": "Judicial review of delimitation: the law and the limits",
+   "u": "https://www.scobserver.in/journal/judicial-review-of-delimitation-the-law-and-the-limits/",
+   "g": "The main cases on when a court can examine delimitation.",
+   "a": [
+    "What did Meghraj Kothari decide?",
+    "What opening did the 2024 ruling leave?"
+   ]
+  },
+  {
+   "id": "r-un-unsc",
+   "on": "2027-01-01",
+   "s": "int",
+   "n": "unsc-2027",
+   "p": "UN News",
+   "k": "Report",
+   "h": "Kyrgyzstan wins seat on UN Security Council for first time ever",
+   "u": "https://news.un.org/en/story/2026/06/1167636",
+   "g": "How the June 2026 election went, including the four-round contest.",
+   "a": [
+    "How are the elected seats shared among regions?",
+    "Why did one contest need four ballots?"
+   ]
   }
  ],
  "extra": [
@@ -3284,6 +3717,24 @@
     [
      "DD News: Majuli bird count",
      "https://ddnews.gov.in/en/assam-3837-birds-of-109-species-recorded-in-majuli-wetlands-during-winter-count/"
+    ]
+   ]
+  },
+  {
+   "id": "x-gurez",
+   "on": "2026-12-31",
+   "k": "place",
+   "n": "Gurez, Jammu and Kashmir",
+   "w": "A high mountain valley in Bandipora district, north Kashmir, near the Line of Control. The Kishanganga river flows through it.",
+   "r": "An avalanche buried the village of Gund Gul Sheikh there in late December.",
+   "src": [
+    [
+     "Down To Earth: Gurez avalanche",
+     "https://www.downtoearth.org.in/natural-disasters/kashmir-avalanche-leaves-gurez-village-buried-dozens-feared-dead"
+    ],
+    [
+     "The Tribune: rescue in Gurez",
+     "https://www.tribuneindia.com/news/india/31-dead-30-feared-missing-as-massive-avalanche-buries-remote-gurez-village/"
     ]
    ]
   }
