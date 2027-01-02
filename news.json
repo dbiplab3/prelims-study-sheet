@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "lead": "delim-commission",
  "stories": [
   {
@@ -1890,7 +1890,7 @@
    ],
    "what": [
     "Congolese health authorities have confirmed more than 14,000 Ebola cases and 7,184 deaths in eight provinces, according to UN News. Ituri, in the east, is the centre of the outbreak, and North Kivu is also badly hit.",
-    "The outbreak was declared in May 2026 and is caused by the Bundibugyo species. Insecurity, displacement, strikes by health workers and resistance to treatment centres are slowing the response."
+    "The outbreak was declared in May 2026 and is caused by the Bundibugyo species. Insecurity, displacement, strikes by health workers and resistance to treatment centres are slowing the response. On 31 December, the government and a rebel group, the Front for the Refoundation of the Nation, agreed a one-month humanitarian pause that can be renewed."
    ],
    "facts": [
     "The current outbreak is caused by the Bundibugyo species of Ebola virus.",
@@ -1935,6 +1935,10 @@
     [
      "UN News: new vaccine candidates join the trial",
      "https://news.un.org/en/audio/2026/11/1168755"
+    ],
+    [
+     "UN News: a one-month humanitarian pause",
+     "https://news.un.org/en/story/2027/01/1169099"
     ]
    ],
    "mag": {
@@ -2406,6 +2410,279 @@
     "pq": [
      "CAPF 2023-48",
      "2022-86"
+    ]
+   }
+  },
+  {
+   "id": "nuke-lists-2027",
+   "on": "2027-01-01",
+   "h": "India and Pakistan swap nuclear site lists for the 36th time",
+   "sum": "Despite strained ties, the two countries exchanged lists of nuclear installations, and also lists of prisoners and fishermen.",
+   "t": [
+    "security",
+    "world"
+   ],
+   "q": [
+    "n-pak-nuke-1",
+    "n-pak-nuke-2"
+   ],
+   "what": [
+    "On 1 January 2027, India and Pakistan exchanged lists of their nuclear installations through diplomatic channels in New Delhi and Islamabad. It was the 36th such exchange in a row.",
+    "The same day they swapped prisoner lists. India asked for the release of 196 Indian fishermen and civil prisoners who have served their sentences, and for consular access to 16 others."
+   ],
+   "facts": [
+    "The Agreement on the Prohibition of Attack against Nuclear Installations and Facilities was signed on 31 December 1988 and came into force on 27 January 1991.",
+    "Lists are exchanged every 1 January. The first exchange was on 1 January 1992.",
+    "It covers sites such as nuclear power and research reactors, fuel fabrication, uranium enrichment and reprocessing plants.",
+    "Under the 2008 Agreement on Consular Access, prisoner lists are exchanged twice a year, on 1 January and 1 July."
+   ],
+   "p1": "Why it matters",
+   "pro": "The exchange has continued through wars and crises, including the military clashes of May 2025. It is one of the few steady channels of trust between two nuclear-armed neighbours.",
+   "p2": "Its limits",
+   "con": "The pact has no system to verify the lists, and what counts as a nuclear facility remains loosely defined. It does not limit either country’s nuclear weapons.",
+   "m": "How useful are confidence-building measures between India and Pakistan when political ties are frozen? (250 words)",
+   "mp": [
+    "Name the measures: the 1988 nuclear installations pact and the 2008 consular access agreement.",
+    "They survive crises and help people, such as detained fishermen.",
+    "Limits: no verification, no effect on terrorism or arsenals.",
+    "Contrast with the Indus Waters Treaty, which India put in abeyance in 2025.",
+    "Suggest humanitarian steps and working crisis hotlines."
+   ],
+   "src": [
+    [
+     "ThePrint: lists exchanged",
+     "https://theprint.in/india/india-pakistan-exchange-lists-of-nuclear-sites-prisoners-mea-seeks-consular-access-for-16-indians/3142098/"
+    ],
+    [
+     "The Tribune: prisoner and nuclear lists",
+     "https://www.tribuneindia.com/news/world/india-exchanges-prisoners-and-nuclear-installation-lists-with-pakistan-presses-for-early-repatriation"
+    ],
+    [
+     "ThePrint: the 1988 pact explained",
+     "https://theprint.in/defence/whats-the-india-pakistan-civil-nuclear-facilities-non-attack-pact-that-has-endured-armed-hostilities/2624049/"
+    ],
+    [
+     "The Tribune: the pact held in 2025",
+     "https://www.tribuneindia.com/news/india/india-pak-uphold-pact-on-not-hitting-each-others-nuclear-installations/"
+    ]
+   ],
+   "mag": {
+    "one": "Nuclear site lists every 1 January under the 1988 pact; prisoner lists on 1 January and 1 July.",
+    "why": "Prelims can test the year of the pact and the dates of exchange. Mains can ask whether such measures can steady India–Pakistan ties.",
+    "gs": "GS 2",
+    "bg": [
+     "Israel’s strike on Iraq’s Osirak reactor in 1981 worried Pakistan, and India too feared for its growing nuclear facilities. In 1988 the two agreed not to attack each other’s nuclear installations.",
+     "Ties worsened after the Pahalgam terror attack of April 2025. India put the Indus Waters Treaty in abeyance and the two fought for four days in May, but the nuclear pact held."
+    ],
+    "tb": [
+     "Prisoner lists, 1 January 2027",
+     [
+      "",
+      "Civil prisoners",
+      "Fishermen"
+     ],
+     [
+      [
+       "Held by India, Pakistani or believed so",
+       "375",
+       "50"
+      ],
+      [
+       "Held by Pakistan, Indian or believed so",
+       "55",
+       "197"
+      ]
+     ]
+    ],
+    "pq": [
+     "CDS 2024 II-40",
+     "APFC 2026-75",
+     "CDS 2025 I-89"
+    ]
+   }
+  },
+  {
+   "id": "ccts-steel",
+   "on": "2026-12-29",
+   "h": "Iron and steel units get emission targets under India’s carbon market",
+   "sum": "Targets for 255 iron and steel units take the Indian Carbon Market’s compliance coverage to 745 entities.",
+   "t": [
+    "climate",
+    "envlaw"
+   ],
+   "q": [
+    "n-ccts-1",
+    "n-ccts-2"
+   ],
+   "what": [
+    "On 29 December, the government notified greenhouse gas emission intensity targets for 255 iron and steel entities under the Carbon Credit Trading Scheme.",
+    "Units that beat their targets can earn carbon credit certificates. Units that miss them must surrender certificates for the shortfall. The targets are for 2026-27, measured against 2023-24."
+   ],
+   "facts": [
+    "The Carbon Credit Trading Scheme was notified in 2023 under the Energy Conservation Act, 2001. The 2022 amendment added the power in Section 14(w), and Section 14AA covers the certificates.",
+    "Emission intensity means emissions for each unit of output. It is not a cap on total emissions.",
+    "The Bureau of Energy Efficiency administers the scheme. The Central Electricity Regulatory Commission regulates trading, and the Grid Controller of India is the registry.",
+    "The scheme has two parts: compliance for obligated entities and offset for voluntary projects.",
+    "A unit that does not comply pays environmental compensation of twice the average price of a certificate."
+   ],
+   "p1": "The case for it",
+   "pro": "It puts a price on emissions in a hard-to-clean sector and rewards efficient plants, while letting output grow. It supports India’s commitments under the Paris Agreement.",
+   "p2": "The concerns",
+   "con": "A Down To Earth analysis of the draft targets warned that they may bring mainly cheap efficiency gains and not change long-term investment in coal-based steelmaking.",
+   "m": "Can an intensity-based carbon market cut industrial emissions in India? Discuss with reference to the steel sector. (250 words)",
+   "mp": [
+    "Explain the Carbon Credit Trading Scheme and intensity targets.",
+    "Steel is coal-heavy and growing fast.",
+    "Strengths: price signal, flexibility, rewards for efficiency.",
+    "Weaknesses: total emissions can still rise; modest targets; verification.",
+    "Suggest tighter targets over time, cleaner processes and finance."
+   ],
+   "src": [
+    [
+     "DD News: targets for iron and steel",
+     "https://ddnews.gov.in/en/centre-notifies-greenhouse-gas-emission-targets-for-iron-and-steel-sector-brings-255-entities-under-carbon-market/"
+    ],
+    [
+     "The Tribune: 255 entities covered",
+     "https://www.tribuneindia.com/news/business/govt-sets-emission-intensity-targets-for-255-iron-and-steel-entities-under-carbon-trading-scheme"
+    ],
+    [
+     "ThePrint: targets notified",
+     "https://theprint.in/india/environment-ministry-notifies-targets-to-curb-emissions-from-iron-and-steel-sector/3141362/"
+    ],
+    [
+     "PRS: how the scheme works",
+     "https://prsindia.org/policy/monthly-policy-review/june-2023"
+    ],
+    [
+     "PRS: Energy Conservation (Amendment) Act, 2022",
+     "https://prsindia.org/files/bills_acts/bills_parliament/2022/The%20Energy%20Conservation%20(Amendment)%20Act,%202022.pdf"
+    ]
+   ],
+   "mag": {
+    "one": "Carbon market compliance now covers 745 entities, after 255 iron and steel units were added.",
+    "why": "Prelims can test who runs, regulates and records the scheme. Mains can ask whether carbon markets can cut industrial emissions.",
+    "gs": "GS 3",
+    "bg": [
+     "A carbon market lets firms trade credits for emissions. India’s 2022 amendment to the Energy Conservation Act gave the Centre the power to set up such a scheme, and it was notified in 2023. The Environment Ministry sets the emission intensity targets.",
+     "Targets came in stages. Steel joins aluminium, cement, chlor-alkali, pulp and paper, petroleum refining, petrochemicals and textiles."
+    ],
+    "tb": [
+     "Who got targets and when",
+     [
+      "Notified",
+      "Sectors",
+      "Entities"
+     ],
+     [
+      [
+       "October 2025",
+       "Aluminium, cement, chlor-alkali, pulp and paper",
+       "282"
+      ],
+      [
+       "January 2026",
+       "Secondary aluminium, petroleum refinery, petrochemicals, textiles",
+       "208"
+      ],
+      [
+       "December 2026",
+       "Iron and steel",
+       "255"
+      ]
+     ]
+    ],
+    "pq": [
+     "2023-23",
+     "CAPF 2025-32",
+     "2025-38"
+    ]
+   }
+  },
+  {
+   "id": "rbi-fraud-pay",
+   "on": "2027-01-01",
+   "h": "New RBI rules bring part-payment for small digital fraud losses",
+   "sum": "From 1 January, eligible individuals can get back 85% of a small fraud loss, up to ₹25,000, once in a lifetime.",
+   "t": [
+    "money",
+    "digital"
+   ],
+   "q": [
+    "n-fraud-1",
+    "n-fraud-2"
+   ],
+   "what": [
+    "New Reserve Bank of India rules on customers’ liability for fraudulent electronic transactions apply from 1 January 2027. They were issued in June 2026.",
+    "A new, limited scheme pays individuals, including sole proprietors, 85% of the net loss or ₹25,000, whichever is lower, if the gross loss is not above ₹50,000. The victim must report within five calendar days."
+   ],
+   "facts": [
+    "Compensation can be claimed only once in a customer’s lifetime.",
+    "The fraud must be reported within five calendar days to the bank and to the National Cyber Crime Reporting Portal or helpline 1930.",
+    "A customer has zero liability if the fraud is due to the bank’s negligence or deficiency.",
+    "Zero liability also applies in specified third-party breaches reported within five calendar days.",
+    "The bank has to prove that the customer is liable."
+   ],
+   "p1": "What customers gain",
+   "pro": "Victims of small frauds get a defined route to partial relief, and the burden of proving a customer’s fault lies on the bank. Quick reporting is rewarded.",
+   "p2": "What it leaves out",
+   "con": "It is not cover for every scam. Large losses and late reports fall outside the payout, and one analysis notes that transfers made by a deceived customer are not expressly addressed.",
+   "m": "Who should bear the cost of digital payment fraud: the customer, the bank or the system? Discuss. (250 words)",
+   "mp": [
+    "Growth of digital payments and social engineering fraud.",
+    "RBI’s approach: zero liability cases, burden of proof, limited compensation.",
+    "Fairness versus moral hazard.",
+    "Role of beneficiary banks and mule accounts.",
+    "Suggest fast reporting, fraud detection and digital literacy."
+   ],
+   "src": [
+    [
+     "ThePrint: RBI rules from 1 January",
+     "https://theprint.in/economy/new-rbi-rules-from-jan-1-key-changes-for-bank-customers-and-borrowers/3141436/"
+    ],
+    [
+     "The Tribune: compensation for small losses",
+     "https://www.tribuneindia.com/news/business/rbis-new-rules-effective-january-1-banks-to-compensate-small-cyber-fraud-losses/"
+    ],
+    [
+     "TaxGuru: the directions compared",
+     "https://taxguru.in/finance/digital-payment-fraud-bank-liability-victim-recovery-india-uk-singapore.html"
+    ],
+    [
+     "TaxGuru: the earlier 2017 rules",
+     "https://taxguru.in/rbi/rbi-proposes-overhaul-digital-fraud-liability-framework-key.html"
+    ]
+   ],
+   "mag": {
+    "one": "Small fraud loss: 85% back, up to ₹25,000, once in a lifetime; report within 5 days.",
+    "why": "Prelims can test the limits and who bears the burden of proof. Mains can ask about consumer protection in digital payments.",
+    "gs": "GS 3",
+    "bg": [
+     "RBI sets rules on how much a bank customer loses when money leaves an account through an unauthorised electronic transaction. Under the 2017 framework, a customer had zero liability for a third-party breach reported within three working days.",
+     "Draft changes came in March 2026 and final directions for commercial banks on 24 June 2026. Alongside, banks must send SMS alerts for transactions above ₹500."
+    ],
+    "tb": [
+     "Old and new",
+     [
+      "",
+      "2017 rules",
+      "From 2027"
+     ],
+     [
+      [
+       "Zero liability window for third-party breach",
+       "3 working days",
+       "5 calendar days"
+      ],
+      [
+       "Set payout for small losses",
+       "No such scheme",
+       "85% of net loss, up to ₹25,000"
+      ]
+     ]
+    ],
+    "pq": [
+     "2020-60"
     ]
    }
   }
@@ -3321,6 +3598,117 @@
    "a": 3,
    "w": "The principles concern nuclear weapons only. Japan uses nuclear energy for peaceful purposes.",
    "r": "Japan’s Three Non-Nuclear Principles"
+  },
+  {
+   "id": "n-pak-nuke-1",
+   "t": "security",
+   "z": "fact",
+   "y": "Statements",
+   "q": "How many of these statements about the India–Pakistan pact on nuclear installations are correct?",
+   "s": [
+    "It was signed in 1988.",
+    "The two sides exchange lists of installations every 1 January.",
+    "It sets up a joint body to inspect the listed sites."
+   ],
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 1,
+   "w": "It was signed in 1988, and lists are exchanged every 1 January. The pact has no verification system of its own, so the third statement is wrong.",
+   "r": "Agreement on the Prohibition of Attack against Nuclear Installations and Facilities, 1988"
+  },
+  {
+   "id": "n-pak-nuke-2",
+   "t": "security",
+   "z": "near",
+   "y": "Direct",
+   "q": "How often do India and Pakistan exchange prisoner lists under the 2008 Agreement on Consular Access?",
+   "o": [
+    "Once a year, on 1 January",
+    "Every three months",
+    "Twice a year, on 1 January and 1 July",
+    "Once in two years"
+   ],
+   "a": 2,
+   "w": "Prisoner lists go twice a year. The nuclear installation lists, under the 1988 pact, go only on 1 January.",
+   "r": "Agreement on Consular Access, 2008"
+  },
+  {
+   "id": "n-ccts-1",
+   "t": "climate",
+   "z": "swap",
+   "y": "Pairs",
+   "q": "Under India’s Carbon Credit Trading Scheme, how many of these pairs are correctly matched?",
+   "s": [
+    "Bureau of Energy Efficiency: administrator of the scheme",
+    "Central Electricity Regulatory Commission: registry of the scheme",
+    "Grid Controller of India: regulator of certificate trading"
+   ],
+   "o": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "a": 0,
+   "w": "Only the first pair is right. The Commission regulates trading and the Grid Controller of India keeps the registry.",
+   "r": "Carbon Credit Trading Scheme, 2023"
+  },
+  {
+   "id": "n-ccts-2",
+   "t": "climate",
+   "z": "near",
+   "y": "Direct",
+   "q": "The compliance targets under India’s Carbon Credit Trading Scheme are set as",
+   "o": [
+    "a cap on each sector’s total yearly emissions",
+    "a fixed tax on every tonne of carbon dioxide",
+    "a minimum area of forest each unit must plant",
+    "greenhouse gas emissions per unit of output"
+   ],
+   "a": 3,
+   "w": "The targets are intensity targets. A unit can produce more and emit more in total while still meeting its target.",
+   "r": "Greenhouse Gases Emission Intensity Target Rules, 2025"
+  },
+  {
+   "id": "n-fraud-1",
+   "t": "money",
+   "z": "scope",
+   "y": "Statements",
+   "q": "Consider these statements about RBI’s rules on fraudulent electronic transactions from 2027. Which are correct?",
+   "s": [
+    "The small-loss compensation can be claimed only once in a lifetime.",
+    "The compensation covers the full loss up to ₹50,000.",
+    "The burden of proving a customer’s liability lies on the bank."
+   ],
+   "o": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "a": 3,
+   "w": "The payout is 85% of net loss, capped at ₹25,000, so it does not cover the full loss. The other two statements are correct.",
+   "r": "RBI Responsible Business Conduct Third Amendment Directions, 2026"
+  },
+  {
+   "id": "n-fraud-2",
+   "t": "money",
+   "z": "case",
+   "y": "Case",
+   "q": "In 2027 an individual loses ₹40,000 to a fraud that qualifies for RBI’s compensation scheme, and recovers none of it. The claim meets every condition. What is the most the scheme pays?",
+   "o": [
+    "₹25,000",
+    "₹34,000",
+    "₹40,000",
+    "₹20,000"
+   ],
+   "a": 0,
+   "w": "85% of ₹40,000 is ₹34,000, but the payout is capped at ₹25,000, and the lower figure applies.",
+   "r": "RBI Responsible Business Conduct Third Amendment Directions, 2026"
   }
  ],
  "articles": [
@@ -3925,6 +4313,51 @@
     "How are the elected seats shared among regions?",
     "Why did one contest need four ballots?"
    ]
+  },
+  {
+   "id": "r-nuke-pact",
+   "on": "2025-05-13",
+   "s": "int",
+   "n": "nuke-lists-2027",
+   "p": "ThePrint",
+   "k": "Analysis",
+   "h": "What’s the India-Pakistan civil nuclear facilities ‘non-attack’ pact that has endured armed hostilities",
+   "u": "https://theprint.in/defence/whats-the-india-pakistan-civil-nuclear-facilities-non-attack-pact-that-has-endured-armed-hostilities/2624049/",
+   "g": "Background on why the pact was made and what it covers. Written in 2025.",
+   "a": [
+    "What fears led to the pact?",
+    "What does it not require of either side?"
+   ]
+  },
+  {
+   "id": "r-ccts-steel",
+   "on": "2026-07-14",
+   "s": "env",
+   "n": "ccts-steel",
+   "p": "Down To Earth",
+   "k": "Analysis",
+   "h": "India’s iron and steel sector moves closer to CCTS compliance: Will larger decarbonisation follow?",
+   "u": "https://www.downtoearth.org.in/economy/indias-iron-and-steel-sector-moves-closer-to-ccts-compliance-will-larger-decarbonisation-follow",
+   "g": "Weighs the draft targets for steel, published before the final notification.",
+   "a": [
+    "Why might intensity targets not change long-term investment?",
+    "What is meant by carbon lock-in?"
+   ]
+  },
+  {
+   "id": "r-fraud-liability",
+   "on": "2026-11-12",
+   "s": "eco",
+   "n": "rbi-fraud-pay",
+   "p": "TaxGuru",
+   "k": "Analysis",
+   "h": "Digital Payment Fraud: Bank Liability and Victim Recovery in India, UK and Singapore",
+   "u": "https://taxguru.in/finance/digital-payment-fraud-bank-liability-victim-recovery-india-uk-singapore.html",
+   "g": "Compares how three countries share the loss from payment fraud.",
+   "a": [
+    "Which frauds does India’s payout cover?",
+    "How does India’s approach differ from the United Kingdom’s?"
+   ]
   }
  ],
  "extra": [
@@ -4067,6 +4500,52 @@
     [
      "DD News: India at the conference",
      "https://ddnews.gov.in/en/un-water-conference-abu-dhabi-jal-shakti-minister-c-r-patil-to-lead-indian-delegation/"
+    ]
+   ]
+  },
+  {
+   "id": "x-ecommerce-rules-2027",
+   "on": "2027-01-01",
+   "k": "scheme",
+   "n": "Consumer Protection (E-Commerce) Amendment Rules, 2026",
+   "w": "Amends the 2020 e-commerce rules: marked sponsored listings, no misleading search manipulation and a yearly self-audit against dark patterns.",
+   "r": "In force 1 January 2027. A price cut must show the prior price: the lowest in the previous 30 days. Parent law: Consumer Protection Act, 2019.",
+   "src": [
+    [
+     "DD News: e-commerce rules tightened",
+     "https://ddnews.gov.in/en/government-tightens-e-commerce-rules-to-boost-consumer-protection-and-transparency/"
+    ]
+   ]
+  },
+  {
+   "id": "x-kcc-2026",
+   "on": "2027-01-01",
+   "k": "scheme",
+   "n": "Kisan Credit Card Directions, 2026",
+   "w": "RBI’s directions put crop loans, allied activities and investment credit into one composite facility with a six-year tenure.",
+   "r": "For loans from 1 January 2027. Flexi KCC for marginal farmers: ₹10,000 to ₹50,000. No collateral for farm loans up to ₹2 lakh.",
+   "src": [
+    [
+     "ThePrint: RBI rules from 1 January",
+     "https://theprint.in/economy/new-rbi-rules-from-jan-1-key-changes-for-bank-customers-and-borrowers/3141436/"
+    ],
+    [
+     "TaxGuru: the new KCC directions",
+     "https://taxguru.in/rbi/rbi-issues-kcc-directions-expand-credit-access-farmers-allied-activities.html"
+    ]
+   ]
+  },
+  {
+   "id": "x-ganga-sagar",
+   "on": "2026-12-27",
+   "k": "heritage",
+   "n": "Ganga Sagar Mela, West Bengal",
+   "w": "The Prime Minister spoke of preparations for it in the December Mann Ki Baat, along with the Haridwar Kumbh Mela.",
+   "r": "Held where the Ganga meets the sea, with a holy dip on Makar Sankranti. The 2027 fair runs from 10 to 17 January.",
+   "src": [
+    [
+     "DD News: Mann Ki Baat",
+     "https://ddnews.gov.in/en/mann-ki-baat-pm-modi-highlights-haridwar-kumbh-and-ganga-sagar-mela-preparations/"
     ]
    ]
   }
